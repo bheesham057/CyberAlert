@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<title>Hardware Scanner | CyberAlert</title>
+
+<link rel="stylesheet" href="assets/css/tailwind.css">
+<link rel="stylesheet" href="assets/css/dashboard-extras.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen overflow-x-hidden font-['Inter',sans-serif] text-[#f1f5ff]">
+<div class="flex min-h-screen">
+
+<!-- SIDEBAR -->
+<aside class="fixed inset-y-0 left-0 z-10 flex w-[255px] min-w-[255px] flex-col border-r border-white/[.09] bg-[#0a0e1d]/80 px-[18px] py-[27px] backdrop-blur-[22px] max-[1100px]:w-[215px] max-[1100px]:min-w-[215px] max-[700px]:w-[68px] max-[700px]:min-w-[68px] max-[700px]:px-2.5 max-[700px]:py-5">
+  <div class="mb-[42px] flex items-center gap-3 px-[7px] max-[700px]:justify-center max-[700px]:px-0">
+    <div class="grid h-[43px] w-[43px] min-w-[43px] place-items-center rounded-[13px] bg-gradient-to-br from-[#286de7] to-[#884ce9] text-[22px] shadow-[0_0_25px_rgba(76,117,255,.3)]">🛡</div>
+    <div class="max-[700px]:hidden">
+      <h2 class="text-lg font-extrabold tracking-[-0.5px]">Cyber<span class="text-[#39d5ff]">Alert</span></h2>
+      <small class="mt-1 block text-[9px] tracking-[2px] text-[#8993aa]">SPOILER ALERT</small>
+    </div>
+  </div>
+  <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">MAIN MENU</div>
+  <nav class="flex flex-col gap-1.5">
+        <a href="index.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌂</span><span class="max-[700px]:hidden">Dashboard</span></a>
+        <a href="assets/scanners/message.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌕</span><span class="max-[700px]:hidden">Message Scanner</span></a>
+        <a href="assets/scanners/website.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◎</span><span class="max-[700px]:hidden">Website Scanner</span></a>
+        <a href="assets/scanners/qr.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">▦</span><span class="max-[700px]:hidden">QR Scanner</span></a>
+        <a href="assets/scanners/phone.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">♧</span><span class="max-[700px]:hidden">Phone Checker</span></a>
+        <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden mt-7">TOOLS &amp; MORE</div>
+        <a href="securitylearn.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◈</span><span class="max-[700px]:hidden">Security Learning</span></a>
+        <a href="assets/scanners/history.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◷</span><span class="max-[700px]:hidden">Scan History</span></a>
+        <a href="../../about.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">ⓘ</span><span class="max-[700px]:hidden">About CyberAlert</span></a>
+        <a href="hardware.html" class="flex items-center gap-[13px] rounded-[10px] border border-[#5d8bff]/[.22] bg-gradient-to-r from-[#417eff]/[.23] to-[#7353e0]/[.12] px-[13px] py-3 text-xs font-medium text-white shadow-[inset_3px_0_0_#5795ff] transition duration-300 max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌘</span><span class="max-[700px]:hidden">Hardware Monitor</span></a>
+        </nav>
+  <div class="mt-auto max-[700px]:hidden">
+    <div class="rounded-[13px] border border-white/[.09] bg-gradient-to-br from-[#456bbe]/15 to-[#774db7]/10 p-4">
+      <div class="mb-[9px] text-xl">💡</div>
+      <h4 class="mb-[7px] text-xs">Cyber Safety Tip</h4>
+      <p class="text-[10px] leading-[1.7] text-[#8993aa]">Never share your OTP or password with anyone.</p>
+    </div>
+    <div class="mt-[23px] px-1 text-[10px] text-[#66718a]"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Interface v1.0</div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="ml-[255px] w-[calc(100%-255px)] min-w-0 max-[1100px]:ml-[215px] max-[1100px]:w-[calc(100%-215px)] max-[700px]:ml-[68px] max-[700px]:w-[calc(100%-68px)]">
+
+  <header class="sticky top-0 z-[5] flex h-[77px] items-center justify-between border-b border-white/[.09] bg-[#0a0e1d]/35 px-[35px] backdrop-blur-[15px] max-[700px]:h-[65px] max-[700px]:px-[15px]">
+    <div class="text-xs text-[#8993aa]"><span>Pages</span><span class="px-[9px] text-[#53617b]">/</span><strong class="text-[#f1f5ff]">Hardware Monitor</strong></div>
+    <div class="flex items-center gap-3 max-[700px]:gap-2">
+      <span class="device-tag rounded-full border border-[#22d3ee]/25 px-[15px] py-[9px] text-xs tracking-[1px] text-[#42cfff] max-[1100px]:hidden">ESP32 DevKit V1 DEVICE</span>
+      <button id="hardwareDemoBtn" type="button" class="cursor-pointer rounded-lg border border-[#22d3ee]/40 bg-[#22d3ee]/[.12] px-4 py-2.5 text-xs font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-[#22d3ee]/[.28]">Run Demo</button>
+      <div class="ml-2 flex items-center gap-2.5 max-[700px]:hidden">
+        <div class="grid h-[37px] w-[37px] place-items-center rounded-full bg-gradient-to-br from-[#387de9] to-[#8953dc] font-bold">G</div>
+        <div class="max-[1100px]:hidden"><strong class="block text-[11px]">Guest User</strong><small class="mt-1 block text-[9px] text-[#8993aa]">Security Dashboard</small></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-[1550px] animate-[fadeUp_.5s_ease_both] px-[35px] py-8 max-[1100px]:px-[22px] max-[1100px]:py-[25px] max-[700px]:px-3.5 max-[700px]:py-5">
+
+    <!-- INTRO -->
+    <section class="hw-intro mb-[30px] flex items-center justify-between gap-5 rounded-[18px] border border-white/[.09] bg-gradient-to-r from-[#1e40af]/20 to-[#5b21b6]/[.13] p-7 backdrop-blur-[18px] max-[700px]:p-5">
+      <div>
+        <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">HARDWARE SECURITY UNIT</span>
+        <h1 class="my-3 text-[clamp(25px,3vw,36px)] font-bold leading-[1.25]">Hardware <span class="text-[#60a5fa]">Monitor</span></h1>
+        <p class="max-w-[650px] text-[13px] leading-[1.8] text-[#a6b1c7]">Monitor your ESP32 DevKit V1 security alert device.</p>
+      </div>
+      <div class="grid h-[100px] w-[100px] shrink-0 place-items-center rounded-[25px] border border-[#60a5fa]/20 bg-[#3b82f6]/[.13] text-[43px] text-[#60a5fa] max-[700px]:h-[65px] max-[700px]:w-[65px] max-[700px]:text-[28px] max-[450px]:hidden">⌘</div>
+    </section>
+
+    <!-- Device Overview -->
+    <section class="device-overview mb-[25px] flex items-center gap-5 rounded-[18px] border border-white/[.09] glass p-[25px] max-[600px]:flex-wrap">
+
+      <div class="device-icon grid h-[65px] w-[65px] shrink-0 place-items-center rounded-2xl bg-[#00c8ff]/[.12] text-[38px] text-[#36cfff]">⌁</div>
+
+      <div class="device-info min-w-0 flex-1">
+        <h2 class="mb-[5px] text-[19px] font-bold">CyberAlert ESP32 DevKit V1</h2>
+        <p class="text-[13px] text-[#a6b1c7]">Hardware Security Alert Unit</p>
+        <span class="offline-badge mt-2.5 inline-flex items-center gap-[7px] text-xs text-[#ff7373]">
+          <span class="status-dot h-2 w-2 rounded-full bg-[#ff6262]"></span>
+          Offline
+        </span>
+      </div>
+
+      <div class="connection-info text-right max-[600px]:w-full max-[600px]:text-left">
+        <p class="text-[13px] text-[#a6b1c7]">Last Connection</p>
+        <h3 class="mt-2 text-[15px] font-bold">Not connected yet</h3>
+      </div>
+
+    </section>
+
+    <!-- Status Cards -->
+    <section class="hardware-grid mb-[25px] grid grid-cols-4 gap-[18px] max-[1100px]:grid-cols-2 max-[600px]:grid-cols-1">
+
+      <div class="hardware-card rounded-2xl border border-white/[.09] glass p-[22px]">
+        <div class="card-heading flex items-center justify-between text-sm text-[#aeb5c8]">
+          <span>LED Indicator</span>
+          <span class="card-icon text-xl">💡</span>
+        </div>
+        <h2 class="mb-[7px] mt-[22px] text-[23px] font-bold">OFF</h2>
+        <p class="text-xs text-[#a6b1c7]">Current LED status</p>
+        <span class="status-label mt-4 inline-block text-xs text-[#a0a8bb]">Inactive</span>
+      </div>
+
+      <div class="hardware-card rounded-2xl border border-white/[.09] glass p-[22px]">
+        <div class="card-heading flex items-center justify-between text-sm text-[#aeb5c8]">
+          <span>Buzzer</span>
+          <span class="card-icon text-xl">🔔</span>
+        </div>
+        <h2 class="mb-[7px] mt-[22px] text-[23px] font-bold">OFF</h2>
+        <p class="text-xs text-[#a6b1c7]">Sound alert status</p>
+        <span class="status-label mt-4 inline-block text-xs text-[#a0a8bb]">Inactive</span>
+      </div>
+
+      <div class="hardware-card rounded-2xl border border-white/[.09] glass p-[22px]">
+        <div class="card-heading flex items-center justify-between text-sm text-[#aeb5c8]">
+          <span>Communication</span>
+          <span class="card-icon text-xl">📡</span>
+        </div>
+        <h2 class="mb-[7px] mt-[22px] text-[23px] font-bold">Disconnected</h2>
+        <p class="text-xs text-[#a6b1c7]">ESP32 DevKit V1 communication</p>
+        <span class="status-label mt-4 inline-block text-xs text-[#a0a8bb]">Waiting for device</span>
+      </div>
+
+      <div class="hardware-card rounded-2xl border border-white/[.09] glass p-[22px]">
+        <div class="card-heading flex items-center justify-between text-sm text-[#aeb5c8]">
+          <span>Device Health</span>
+          <span class="card-icon text-xl">⚙️</span>
+        </div>
+        <h2 class="mb-[7px] mt-[22px] text-[23px] font-bold">Unknown</h2>
+        <p class="text-xs text-[#a6b1c7]">Hardware health status</p>
+        <span class="status-label mt-4 inline-block text-xs text-[#a0a8bb]">No data received</span>
+      </div>
+
+    </section>
+
+    <!-- Last Security Alert -->
+    <section class="monitor-section mb-[22px] rounded-[17px] border border-white/[.09] glass p-6 max-[450px]:p-[17px]">
+      <div class="section-heading mb-[22px] flex items-center justify-between gap-3 max-[600px]:items-start">
+        <div>
+          <h2 class="text-[19px] font-bold">Last Security Alert</h2>
+          <p class="mt-1.5 text-[13px] text-[#a6b1c7]">Latest alert sent to the ESP32 DevKit V1 device.</p>
+        </div>
+        <span class="alert-tag shrink-0 rounded-full bg-white/[.07] px-3 py-[7px] text-[11px] text-[#aeb5c8]">NO ALERT</span>
+      </div>
+
+      <div class="alert-content flex items-center gap-4 rounded-xl bg-white/[.035] p-[18px]">
+        <div class="alert-symbol grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#ffbe3c]/[.12] text-[22px] text-[#ffc45d]">!</div>
+        <div class="min-w-0">
+          <h3 class="text-sm font-bold">No security alert received</h3>
+          <p class="mt-[7px] text-[13px] leading-[1.6] text-[#a6b1c7]">When the backend sends a security alert, its category, risk level and time will appear here.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Communication Details -->
+    <section class="monitor-section mb-[22px] rounded-[17px] border border-white/[.09] glass p-6 max-[450px]:p-[17px]">
+      <div class="section-heading mb-[22px] flex items-center justify-between gap-3 max-[600px]:items-start">
+        <div>
+          <h2 class="text-[19px] font-bold">Device Communication</h2>
+          <p class="mt-1.5 text-[13px] text-[#a6b1c7]">Connection and data exchange information.</p>
+        </div>
+      </div>
+
+      <div class="communication-list flex flex-col">
+        <div class="communication-item flex justify-between gap-[15px] border-b border-white/[.07] px-1 py-4 text-[13px] last:border-b-0 max-[600px]:text-xs">
+          <span class="text-[#a6b1c7]">Device ID</span>
+          <strong class="text-right">ESP32 DevKit V1</strong>
+        </div>
+
+        <div class="communication-item flex justify-between gap-[15px] border-b border-white/[.07] px-1 py-4 text-[13px] last:border-b-0 max-[600px]:text-xs">
+          <span class="text-[#a6b1c7]">Connection Type</span>
+          <strong class="text-right">USB Cable / HTTP API</strong>
+        </div>
+
+        <div class="communication-item flex justify-between gap-[15px] border-b border-white/[.07] px-1 py-4 text-[13px] last:border-b-0 max-[600px]:text-xs">
+          <span class="text-[#a6b1c7]">Last Data Received</span>
+          <strong class="text-right">Not available</strong>
+        </div>
+
+        <div class="communication-item flex justify-between gap-[15px] border-b border-white/[.07] px-1 py-4 text-[13px] last:border-b-0 max-[600px]:text-xs">
+          <span class="text-[#a6b1c7]">Communication Status</span>
+          <strong class="waiting-text text-right text-[#ffc45d]">Waiting</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="info-panel rounded-xl border-l-[3px] border-[#27c5ff] bg-[#27c5ff]/[.06] p-[22px]">
+      <h3 class="text-sm font-bold">How Hardware Monitoring Works</h3>
+      <p class="mt-2.5 text-[13px] leading-[1.7] text-[#aeb5c8]">The ESP32 DevKit V1 sends its connection and device status to the backend. The dashboard displays the received information, including LED state, buzzer state and security alerts.</p>
+    </section>
+
+    <footer class="page-footer mt-[35px] border-t border-white/[.09] pt-5 text-center text-xs text-[#737c91]">
+      CyberAlert Hardware Monitor · UI Preview
+    </footer>
+  </div>
+</main>
+</div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/hardware.js"></script>
+</body>
+</html> 

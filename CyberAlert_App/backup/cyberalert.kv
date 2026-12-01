@@ -1,0 +1,869 @@
+#:import hex kivy.utils.get_color_from_hex
+
+# ==========================================
+# REUSABLE PIECES
+# ==========================================
+<TextLabel@MDLabel>:
+    theme_text_color: "Custom"
+    theme_font_size: "Custom"
+    text_color: 1, 1, 1, 1
+    font_size: "14sp"
+
+<GlassCard>:
+    style: "outlined"
+    theme_bg_color: "Custom"
+    theme_line_color: "Custom"
+    md_bg_color: 1, 1, 1, 0.05
+    line_color: 1, 1, 1, 0.1
+    line_width: 1
+    radius: [20, ]
+
+<ScreenHeader@MDBoxLayout>:
+    title: ""
+    size_hint_y: None
+    height: "70dp"
+    padding: "10dp"
+    MDIconButton:
+        icon: "arrow-left"
+        theme_icon_color: "Custom"
+        icon_color: 1, 1, 1, 1
+        pos_hint: {"center_y": .5}
+        on_release: app.go("dashboard")
+    TextLabel:
+        text: root.title
+        font_size: "20sp"
+        bold: True
+
+<ScannerTile@GlassCard>:
+    icon: ""
+    label: ""
+    screen: ""
+    accent: 1, 1, 1, 1
+    orientation: "vertical"
+    padding: "12dp"
+    spacing: "6dp"
+    ripple_behavior: True
+    on_release: app.go(root.screen)
+    size_hint_y: None
+    height: "110dp"
+    MDIcon:
+        icon: root.icon
+        theme_text_color: "Custom"
+        text_color: root.accent
+        theme_font_size: "Custom"
+        font_size: "38sp"
+        halign: "center"
+    TextLabel:
+        text: root.label
+        halign: "center"
+        bold: True
+        size_hint_y: None
+        height: "24dp"
+
+<RecentItem@GlassCard>:
+    icon: ""
+    title: ""
+    subtitle: ""
+    accent: 1, 1, 1, 1
+    size_hint_y: None
+    height: "64dp"
+    padding: "14dp"
+    spacing: "14dp"
+    MDIcon:
+        icon: root.icon
+        theme_text_color: "Custom"
+        text_color: root.accent
+        theme_font_size: "Custom"
+        font_size: "26sp"
+        size_hint_x: None
+        width: "34dp"
+        pos_hint: {"center_y": .5}
+    MDBoxLayout:
+        orientation: "vertical"
+        pos_hint: {"center_y": .5}
+        TextLabel:
+            text: root.title
+            font_size: "14sp"
+            bold: True
+        TextLabel:
+            text: root.subtitle
+            font_size: "11sp"
+            text_color: 0.6, 0.6, 0.6, 1
+
+<DeviceItem@GlassCard>:
+    dev_name: ""
+    dev_address: ""
+    ripple_behavior: True
+    on_release: app.connect_device(root.dev_address, root.dev_name)
+    size_hint_y: None
+    height: "70dp"
+    padding: "14dp"
+    spacing: "14dp"
+    MDIcon:
+        icon: "chip"
+        theme_text_color: "Custom"
+        text_color: hex('#39d5ff')
+        theme_font_size: "Custom"
+        font_size: "30sp"
+        size_hint_x: None
+        width: "36dp"
+        pos_hint: {"center_y": .5}
+    MDBoxLayout:
+        orientation: "vertical"
+        pos_hint: {"center_y": .5}
+        TextLabel:
+            text: root.dev_name
+            font_size: "15sp"
+            bold: True
+        TextLabel:
+            text: root.dev_address
+            font_size: "11sp"
+            text_color: 0.6, 0.6, 0.6, 1
+    TextLabel:
+        text: "CONNECT"
+        halign: "right"
+        font_size: "12sp"
+        text_color: hex('#a47bff')
+        size_hint_x: None
+        width: "80dp"
+
+<LinkCard@GlassCard>:
+    icon: ""
+    label: ""
+    value: ""
+    url: ""
+    accent: 1, 1, 1, 1
+    ripple_behavior: True
+    on_release: app.open_url(root.url)
+    size_hint_y: None
+    height: "70dp"
+    padding: "14dp"
+    spacing: "14dp"
+    MDIcon:
+        icon: root.icon
+        theme_text_color: "Custom"
+        text_color: root.accent
+        theme_font_size: "Custom"
+        font_size: "30sp"
+        size_hint_x: None
+        width: "36dp"
+        pos_hint: {"center_y": .5}
+    MDBoxLayout:
+        orientation: "vertical"
+        pos_hint: {"center_y": .5}
+        TextLabel:
+            text: root.label
+            font_size: "12sp"
+            text_color: 0.6, 0.6, 0.6, 1
+        TextLabel:
+            text: root.value
+            font_size: "15sp"
+            bold: True
+
+<DeveloperCard>:
+    ripple_behavior: True
+    on_release: app.go("developer")
+    size_hint_y: None
+    height: "80dp"
+    padding: "10dp"
+    spacing: "15dp"
+    FitImage:
+        source: app.dev_image
+        radius: [10, ]
+        size_hint: None, 1
+        width: "60dp"
+    MDBoxLayout:
+        orientation: "vertical"
+        pos_hint: {"center_y": .5}
+        TextLabel:
+            text: "Dev by: Bheesham Shastri"
+            font_size: "16sp"
+            bold: True
+        TextLabel:
+            text: "@bheesham057"
+            font_size: "12sp"
+            text_color: hex('#a47bff')
+
+# ==========================================
+# ROOT
+# ==========================================
+RootLayout:
+    md_bg_color: 0.03, 0.04, 0.08, 1
+    MDNavigationLayout:
+        MDScreenManager:
+            id: screen_manager
+            LoaderScreen:
+                name: "loader"
+            DashboardScreen:
+                name: "dashboard"
+            MessageScreen:
+                name: "message"
+            WebsiteScreen:
+                name: "website"
+            QRScreen:
+                name: "qr"
+            PhoneScreen:
+                name: "phone"
+            DeviceScreen:
+                name: "device"
+            DeveloperScreen:
+                name: "developer"
+
+        MDNavigationDrawer:
+            id: nav_drawer
+            radius: 0, 20, 20, 0
+            theme_bg_color: "Custom"
+            md_bg_color: 0.03, 0.04, 0.08, 1
+
+            MDNavigationDrawerMenu:
+
+                MDBoxLayout:
+                    size_hint_y: None
+                    height: "90dp"
+                    padding: "15dp"
+                    spacing: "15dp"
+                    FitImage:
+                        source: app.dev_image
+                        radius: [40, ]
+                        size_hint: None, None
+                        size: "60dp", "60dp"
+                        pos_hint: {"center_y": .5}
+                    MDBoxLayout:
+                        orientation: "vertical"
+                        pos_hint: {"center_y": .5}
+                        TextLabel:
+                            text: "CyberAlert"
+                            font_size: "18sp"
+                            bold: True
+                            text_color: hex('#a47bff')
+                        TextLabel:
+                            text: "Dev by: Bheesham Shastri"
+                            font_size: "12sp"
+                            text_color: 0.7, 0.7, 0.7, 1
+
+                MDNavigationDrawerDivider:
+
+                MDNavigationDrawerItem:
+                    on_release: app.go("dashboard")
+                    MDNavigationDrawerItemLeadingIcon:
+                        icon: "view-dashboard"
+                    MDNavigationDrawerItemText:
+                        text: "Dashboard"
+                MDNavigationDrawerItem:
+                    on_release: app.go("message")
+                    MDNavigationDrawerItemLeadingIcon:
+                        icon: "message-text"
+                    MDNavigationDrawerItemText:
+                        text: "Message Scanner"
+                MDNavigationDrawerItem:
+                    on_release: app.go("website")
+                    MDNavigationDrawerItemLeadingIcon:
+                        icon: "web"
+                    MDNavigationDrawerItemText:
+                        text: "Website Scanner"
+                MDNavigationDrawerItem:
+                    on_release: app.go("qr")
+                    MDNavigationDrawerItemLeadingIcon:
+                        icon: "qrcode"
+                    MDNavigationDrawerItemText:
+                        text: "QR Scanner"
+                MDNavigationDrawerItem:
+                    on_release: app.go("phone")
+                    MDNavigationDrawerItemLeadingIcon:
+                        icon: "phone"
+                    MDNavigationDrawerItemText:
+                        text: "Phone Checker"
+                MDNavigationDrawerItem:
+                    on_release: app.go("device")
+                    MDNavigationDrawerItemLeadingIcon:
+                        icon: "bluetooth"
+                    MDNavigationDrawerItemText:
+                        text: "ESP32 Device"
+
+                MDNavigationDrawerDivider:
+
+                MDNavigationDrawerItem:
+                    on_release: app.go("developer")
+                    MDNavigationDrawerItemLeadingIcon:
+                        icon: "account"
+                    MDNavigationDrawerItemText:
+                        text: "Developer Profile"
+
+# ==========================================
+# SCREENS
+# ==========================================
+<LoaderScreen>:
+    md_bg_color: 0.03, 0.04, 0.08, 1
+    MDBoxLayout:
+        orientation: "vertical"
+        spacing: "10dp"
+        pos_hint: {"center_x": .5, "center_y": .5}
+        size_hint: None, None
+        width: "260dp"
+        height: "220dp"
+        MDIcon:
+            id: loader_icon
+            icon: "shield-lock"
+            halign: "center"
+            theme_text_color: "Custom"
+            text_color: hex('#a47bff')
+            theme_font_size: "Custom"
+            font_size: "90sp"
+            size_hint_y: None
+            height: "100dp"
+        TextLabel:
+            text: "CyberAlert"
+            halign: "center"
+            font_size: "28sp"
+            bold: True
+            text_color: hex('#a47bff')
+            size_hint_y: None
+            height: "40dp"
+        TextLabel:
+            text: "Initializing security..."
+            halign: "center"
+            text_color: 0.7, 0.7, 0.7, 1
+            size_hint_y: None
+            height: "24dp"
+
+# ---------------- DASHBOARD ----------------
+<DashboardScreen>:
+    OrbBackground:
+        orientation: "vertical"
+        md_bg_color: 0.03, 0.04, 0.08, 1
+
+        MDBoxLayout:
+            size_hint_y: None
+            height: "70dp"
+            padding: "10dp"
+            MDIconButton:
+                icon: "menu"
+                theme_icon_color: "Custom"
+                icon_color: 1, 1, 1, 1
+                pos_hint: {"center_y": .5}
+                on_release: app.toggle_drawer()
+            TextLabel:
+                text: "CyberAlert"
+                font_size: "20sp"
+                bold: True
+            MDIconButton:
+                icon: "refresh"
+                theme_icon_color: "Custom"
+                icon_color: hex('#a47bff')
+                pos_hint: {"center_y": .5}
+                on_release: app.refresh()
+
+        ScrollView:
+            MDBoxLayout:
+                orientation: "vertical"
+                padding: "20dp", "0dp", "20dp", "20dp"
+                spacing: "18dp"
+                size_hint_y: None
+                height: self.minimum_height
+
+                # --- hero status ---
+                GlassCard:
+                    size_hint_y: None
+                    height: "110dp"
+                    padding: "18dp"
+                    spacing: "16dp"
+                    md_bg_color: 0.55, 0.32, 1, 0.15
+                    MDIcon:
+                        id: hero_icon
+                        icon: "shield-check"
+                        theme_text_color: "Custom"
+                        text_color: hex('#36d99a')
+                        theme_font_size: "Custom"
+                        font_size: "56sp"
+                        size_hint_x: None
+                        width: "64dp"
+                        pos_hint: {"center_y": .5}
+                    MDBoxLayout:
+                        orientation: "vertical"
+                        pos_hint: {"center_y": .5}
+                        TextLabel:
+                            text: "Protection Status"
+                            font_size: "12sp"
+                            text_color: 0.7, 0.7, 0.7, 1
+                        TextLabel:
+                            id: system_status
+                            text: "Connecting..."
+                            font_size: "22sp"
+                            bold: True
+                            text_color: hex('#36d99a')
+                        TextLabel:
+                            text: "ESP32: " + app.bt_status_text
+                            font_size: "12sp"
+                            text_color: 0.8, 0.8, 0.8, 1
+
+                # --- stats ---
+                MDGridLayout:
+                    cols: 3
+                    spacing: "12dp"
+                    size_hint_y: None
+                    height: "100dp"
+                    GlassCard:
+                        orientation: "vertical"
+                        padding: "12dp"
+                        TextLabel:
+                            text: "Scans"
+                            font_size: "12sp"
+                            text_color: 0.6, 0.6, 0.6, 1
+                        TextLabel:
+                            id: total_scans
+                            text: "0"
+                            font_size: "28sp"
+                            bold: True
+                            text_color: hex('#39d5ff')
+                    GlassCard:
+                        orientation: "vertical"
+                        padding: "12dp"
+                        TextLabel:
+                            text: "High Risk"
+                            font_size: "12sp"
+                            text_color: 0.6, 0.6, 0.6, 1
+                        TextLabel:
+                            id: high_risk
+                            text: "0"
+                            font_size: "28sp"
+                            bold: True
+                            text_color: hex('#ff6378')
+                    GlassCard:
+                        orientation: "vertical"
+                        padding: "12dp"
+                        TextLabel:
+                            text: "Alerts"
+                            font_size: "12sp"
+                            text_color: 0.6, 0.6, 0.6, 1
+                        TextLabel:
+                            text: str(app.alert_count)
+                            font_size: "28sp"
+                            bold: True
+                            text_color: hex('#ffb454')
+
+                # --- security tip ---
+                GlassCard:
+                    size_hint_y: None
+                    height: "84dp"
+                    padding: "16dp"
+                    spacing: "14dp"
+                    md_bg_color: 1, 0.7, 0.3, 0.08
+                    MDIcon:
+                        icon: "lightbulb-on"
+                        theme_text_color: "Custom"
+                        text_color: hex('#ffb454')
+                        theme_font_size: "Custom"
+                        font_size: "28sp"
+                        size_hint_x: None
+                        width: "34dp"
+                        pos_hint: {"center_y": .5}
+                    TextLabel:
+                        id: tip_label
+                        text: ""
+                        font_size: "12sp"
+                        text_color: 0.85, 0.85, 0.85, 1
+                        text_size: self.width, None
+                        valign: "middle"
+
+                # --- scanners ---
+                TextLabel:
+                    text: "Scanners"
+                    font_size: "18sp"
+                    bold: True
+                    size_hint_y: None
+                    height: "28dp"
+
+                MDGridLayout:
+                    cols: 2
+                    spacing: "12dp"
+                    size_hint_y: None
+                    adaptive_height: True
+                    ScannerTile:
+                        icon: "message-text"
+                        label: "Message"
+                        screen: "message"
+                        accent: hex('#39d5ff')
+                    ScannerTile:
+                        icon: "web"
+                        label: "Website"
+                        screen: "website"
+                        accent: hex('#a47bff')
+                    ScannerTile:
+                        icon: "qrcode"
+                        label: "QR Code"
+                        screen: "qr"
+                        accent: hex('#36d99a')
+                    ScannerTile:
+                        icon: "phone"
+                        label: "Phone"
+                        screen: "phone"
+                        accent: hex('#ffb454')
+
+                # --- ESP32 card ---
+                GlassCard:
+                    ripple_behavior: True
+                    on_release: app.go("device")
+                    size_hint_y: None
+                    height: "80dp"
+                    padding: "16dp"
+                    spacing: "14dp"
+                    MDIcon:
+                        icon: "bluetooth-connect" if app.bt_connected else "bluetooth"
+                        theme_text_color: "Custom"
+                        text_color: hex('#36d99a') if app.bt_connected else hex('#39d5ff')
+                        theme_font_size: "Custom"
+                        font_size: "32sp"
+                        size_hint_x: None
+                        width: "40dp"
+                        pos_hint: {"center_y": .5}
+                    MDBoxLayout:
+                        orientation: "vertical"
+                        pos_hint: {"center_y": .5}
+                        TextLabel:
+                            text: "ESP32 Device"
+                            font_size: "16sp"
+                            bold: True
+                        TextLabel:
+                            text: app.bt_status_text
+                            font_size: "12sp"
+                            text_color: 0.7, 0.7, 0.7, 1
+
+                # --- recent activity ---
+                TextLabel:
+                    text: "Recent Activity"
+                    font_size: "18sp"
+                    bold: True
+                    size_hint_y: None
+                    height: "28dp"
+                MDBoxLayout:
+                    id: recent_box
+                    orientation: "vertical"
+                    spacing: "10dp"
+                    size_hint_y: None
+                    height: self.minimum_height
+
+                DeveloperCard:
+
+                TextLabel:
+                    text: "© 2026 Cyber Alert"
+                    font_size: "12sp"
+                    halign: "center"
+                    size_hint_y: None
+                    height: "30dp"
+                    text_color: 0.5, 0.5, 0.5, 1
+
+# ---------------- SHARED SCANNER LAYOUT ----------------
+<ScanScreen>:
+    OrbBackground:
+        orientation: "vertical"
+        md_bg_color: 0.03, 0.04, 0.08, 1
+
+        ScreenHeader:
+            title: root.title
+
+        MDBoxLayout:
+            orientation: "vertical"
+            padding: "20dp"
+            spacing: "20dp"
+
+            TextLabel:
+                text: root.description
+                size_hint_y: None
+                height: "30dp"
+                text_color: 0.7, 0.7, 0.7, 1
+
+            GlassCard:
+                size_hint_y: None
+                height: "150dp" if root.multiline else "80dp"
+                padding: "10dp"
+                MDTextField:
+                    id: input_field
+                    mode: "outlined"
+                    multiline: root.multiline
+                    line_color_focus: root.accent
+                    text_color_normal: 1, 1, 1, 1
+                    text_color_focus: 1, 1, 1, 1
+                    MDTextFieldHintText:
+                        text: root.hint
+
+            MDBoxLayout:
+                adaptive_size: True
+                spacing: "12dp"
+                pos_hint: {"center_x": .5}
+                MDButton:
+                    style: "outlined"
+                    on_release: root.paste()
+                    MDButtonText:
+                        text: "PASTE"
+                MDButton:
+                    style: "filled"
+                    theme_bg_color: "Custom"
+                    md_bg_color: root.accent
+                    on_release: root.scan()
+                    MDButtonText:
+                        text: root.button_text
+
+            MDBoxLayout:
+                id: qr_tools
+                adaptive_size: True
+                spacing: "12dp"
+                pos_hint: {"center_x": .5}
+                MDButton:
+                    style: "tonal"
+                    on_release: root.scan_camera()
+                    MDButtonText:
+                        text: "CAMERA"
+                MDButton:
+                    style: "tonal"
+                    on_release: root.scan_photo()
+                    MDButtonText:
+                        text: "UPLOAD PHOTO"
+
+            GlassCard:
+                id: result_card
+                opacity: 0
+                size_hint_y: None
+                height: "120dp"
+                padding: "20dp"
+                md_bg_color: 1, 1, 1, 0.08
+                TextLabel:
+                    id: result_label
+                    text: "Waiting..."
+                    halign: "center"
+                    valign: "middle"
+                    bold: True
+                    font_size: "20sp"
+
+            Widget:
+
+<MessageScreen>:
+    title: "Message Scanner"
+    description: "Analyze suspicious messages before you click."
+    hint: "Paste suspicious message here..."
+    button_text: "ANALYZE MESSAGE"
+    accent: hex('#8C52FF')
+    multiline: True
+
+<WebsiteScreen>:
+    title: "Website Scanner"
+    description: "Check URLs for potential phishing indicators."
+    hint: "example.com"
+    button_text: "SCAN WEBSITE"
+    accent: hex('#a47bff')
+
+<QRScreen>:
+    title: "QR Scanner"
+    description: "Scan with camera, upload a photo, or paste the QR text."
+    hint: "https://example.com"
+    button_text: "ANALYZE QR"
+    accent: hex('#36d99a')
+    multiline: True
+
+<PhoneScreen>:
+    title: "Phone Checker"
+    description: "Validate phone numbers and check details."
+    hint: "+923001234567"
+    button_text: "CHECK NUMBER"
+    accent: hex('#ffb454')
+
+# ---------------- ESP32 DEVICE ----------------
+<DeviceScreen>:
+    OrbBackground:
+        orientation: "vertical"
+        md_bg_color: 0.03, 0.04, 0.08, 1
+        ScreenHeader:
+            title: "ESP32 Device"
+        ScrollView:
+            MDBoxLayout:
+                orientation: "vertical"
+                padding: "20dp", "0dp", "20dp", "20dp"
+                spacing: "16dp"
+                size_hint_y: None
+                height: self.minimum_height
+
+                GlassCard:
+                    size_hint_y: None
+                    height: "100dp"
+                    padding: "16dp"
+                    spacing: "16dp"
+                    MDIcon:
+                        icon: "bluetooth-connect" if app.bt_connected else "bluetooth-off"
+                        theme_text_color: "Custom"
+                        text_color: hex('#36d99a') if app.bt_connected else hex('#ff6378')
+                        theme_font_size: "Custom"
+                        font_size: "48sp"
+                        size_hint_x: None
+                        width: "56dp"
+                        pos_hint: {"center_y": .5}
+                    MDBoxLayout:
+                        orientation: "vertical"
+                        pos_hint: {"center_y": .5}
+                        TextLabel:
+                            text: "Bluetooth Link"
+                            font_size: "12sp"
+                            text_color: 0.7, 0.7, 0.7, 1
+                        TextLabel:
+                            text: app.bt_status_text
+                            font_size: "17sp"
+                            bold: True
+
+                MDBoxLayout:
+                    adaptive_size: True
+                    spacing: "12dp"
+                    pos_hint: {"center_x": .5}
+                    MDButton:
+                        style: "filled"
+                        theme_bg_color: "Custom"
+                        md_bg_color: hex('#8C52FF')
+                        on_release: root.refresh_devices()
+                        MDButtonText:
+                            text: "REFRESH LIST"
+                    MDButton:
+                        style: "outlined"
+                        on_release: app.open_bt_settings()
+                        MDButtonText:
+                            text: "BT SETTINGS"
+
+                TextLabel:
+                    text: "Paired devices (tap to connect)"
+                    font_size: "16sp"
+                    bold: True
+                    size_hint_y: None
+                    height: "28dp"
+                MDBoxLayout:
+                    id: device_box
+                    orientation: "vertical"
+                    spacing: "10dp"
+                    size_hint_y: None
+                    height: self.minimum_height
+
+                GlassCard:
+                    size_hint_y: None
+                    height: "90dp"
+                    padding: "10dp"
+                    spacing: "10dp"
+                    MDTextField:
+                        id: cmd_input
+                        mode: "outlined"
+                        text_color_normal: 1, 1, 1, 1
+                        text_color_focus: 1, 1, 1, 1
+                        MDTextFieldHintText:
+                            text: "Command (e.g. PING)"
+                    MDButton:
+                        style: "filled"
+                        theme_bg_color: "Custom"
+                        md_bg_color: hex('#36d99a')
+                        pos_hint: {"center_y": .5}
+                        on_release: root.send_command()
+                        MDButtonText:
+                            text: "SEND"
+
+                TextLabel:
+                    text: "Live data from ESP32"
+                    font_size: "16sp"
+                    bold: True
+                    size_hint_y: None
+                    height: "28dp"
+                GlassCard:
+                    size_hint_y: None
+                    height: "240dp"
+                    padding: "12dp"
+                    ScrollView:
+                        TextLabel:
+                            text: app.log_text
+                            font_size: "12sp"
+                            halign: "left"
+                            valign: "top"
+                            size_hint_y: None
+                            height: self.texture_size[1]
+                            text_size: self.width, None
+
+                MDButton:
+                    style: "outlined"
+                    pos_hint: {"center_x": .5}
+                    on_release: app.disconnect_device()
+                    MDButtonText:
+                        text: "DISCONNECT"
+
+# ---------------- DEVELOPER ----------------
+<DeveloperScreen>:
+    OrbBackground:
+        orientation: "vertical"
+        md_bg_color: 0.03, 0.04, 0.08, 1
+        ScreenHeader:
+            title: "Developer Profile"
+        ScrollView:
+            MDBoxLayout:
+                orientation: "vertical"
+                padding: "20dp", "0dp", "20dp", "20dp"
+                spacing: "16dp"
+                size_hint_y: None
+                height: self.minimum_height
+
+                FloatLayout:
+                    size_hint_y: None
+                    height: "130dp"
+                    MDIcon:
+                        icon: "account-circle"
+                        theme_text_color: "Custom"
+                        text_color: hex('#a47bff')
+                        theme_font_size: "Custom"
+                        font_size: "100sp"
+                        halign: "center"
+                        opacity: 0 if app.dev_image else 1
+                        pos_hint: {"center_x": .5, "center_y": .5}
+                    FitImage:
+                        source: app.dev_image
+                        radius: [60, ]
+                        size_hint: None, None
+                        size: "120dp", "120dp"
+                        opacity: 1 if app.dev_image else 0
+                        pos_hint: {"center_x": .5, "center_y": .5}
+
+                TextLabel:
+                    text: "Dev by: Bheesham Shastri"
+                    font_size: "22sp"
+                    bold: True
+                    halign: "center"
+                    size_hint_y: None
+                    height: "34dp"
+                TextLabel:
+                    text: "@bheesham057"
+                    font_size: "16sp"
+                    halign: "center"
+                    text_color: hex('#a47bff')
+                    size_hint_y: None
+                    height: "26dp"
+                TextLabel:
+                    text: "Project Lead & Full Stack Developer"
+                    font_size: "14sp"
+                    halign: "center"
+                    text_color: hex('#39d5ff')
+                    size_hint_y: None
+                    height: "26dp"
+                TextLabel:
+                    text: "Built with KivyMD, Flask, and ESP32. Dedicated to making cybersecurity accessible to everyone."
+                    halign: "center"
+                    text_size: self.width, None
+                    size_hint_y: None
+                    height: self.texture_size[1] + dp(10)
+                    text_color: 0.7, 0.7, 0.7, 1
+
+                LinkCard:
+                    icon: "account-group"
+                    label: "Facebook"
+                    value: "@bheesham057"
+                    url: "https://www.facebook.com/bheesham057"
+                    accent: hex('#39d5ff')
+                LinkCard:
+                    icon: "music-note"
+                    label: "TikTok"
+                    value: "@bheesham057"
+                    url: "https://www.tiktok.com/@bheesham057"
+                    accent: hex('#ff6378')
+                LinkCard:
+                    icon: "email"
+                    label: "Mail"
+                    value: "bheesham057@gmail.com"
+                    url: "mailto:bheesham057@gmail.com"
+                    accent: hex('#ffb454')

@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b16">
+
+    <title>About CyberAlert | CyberAlert</title>
+
+    <link rel="stylesheet" href="assets/css/tailwind.css">
+    <link rel="stylesheet" href="assets/css/dashboard-extras.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="min-h-screen overflow-x-hidden font-['Inter',sans-serif] text-[#f1f5ff]">
+
+<div class="flex min-h-screen">
+
+<!-- SIDEBAR -->
+<aside class="fixed inset-y-0 left-0 z-10 flex w-[255px] min-w-[255px] flex-col border-r border-white/[.09] bg-[#0a0e1d]/80 px-[18px] py-[27px] backdrop-blur-[22px] max-[1100px]:w-[215px] max-[1100px]:min-w-[215px] max-[700px]:w-[68px] max-[700px]:min-w-[68px] max-[700px]:px-2.5">
+
+    <div class="mb-[42px] flex items-center gap-3 px-[7px] max-[700px]:justify-center">
+        <div class="grid h-[43px] w-[43px] min-w-[43px] place-items-center rounded-[13px] bg-gradient-to-br from-[#286de7] to-[#884ce9] text-[22px]">🛡</div>
+        <div class="max-[700px]:hidden">
+            <h2 class="text-lg font-extrabold">Cyber<span class="text-[#39d5ff]">Alert</span></h2>
+            <small class="text-[9px] tracking-[2px] text-[#8993aa]">SPOILER ALERT</small>
+        </div>
+    </div>
+
+    <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">MAIN MENU</div>
+
+    <nav class="flex flex-col gap-1.5">
+
+        <a href="index.html" class="flex items-center gap-3 rounded-[10px] px-3 py-3 text-xs text-[#9ca8c0] transition hover:bg-white/[.075] hover:text-white">
+            <span class="text-lg">⌂</span><span class="max-[700px]:hidden">Dashboard</span>
+        </a>
+
+        <a href="assets/scanners/message.html" class="flex items-center gap-3 rounded-[10px] px-3 py-3 text-xs text-[#9ca8c0] transition hover:bg-white/[.075] hover:text-white">
+            <span class="text-lg">⌕</span><span class="max-[700px]:hidden">Message Scanner</span>
+        </a>
+
+        <a href="assets/scanners/website.html" class="flex items-center gap-3 rounded-[10px] px-3 py-3 text-xs text-[#9ca8c0] transition hover:bg-white/[.075] hover:text-white">
+            <span class="text-lg">◎</span><span class="max-[700px]:hidden">Website Scanner</span>
+        </a>
+
+        <a href="assets/scanners/qr.html" class="flex items-center gap-3 rounded-[10px] px-3 py-3 text-xs text-[#9ca8c0] transition hover:bg-white/[.075] hover:text-white">
+            <span class="text-lg">▦</span><span class="max-[700px]:hidden">QR Scanner</span>
+        </a>
+
+        <a href="assets/scanners/phone.html" class="flex items-center gap-3 rounded-[10px] px-3 py-3 text-xs text-[#9ca8c0] transition hover:bg-white/[.075] hover:text-white">
+            <span class="text-lg">♧</span><span class="max-[700px]:hidden">Phone Checker</span>
+        </a>
+
+        <div class="mb-3 mt-7 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">TOOLS & MORE</div>
+
+        <a href="securitylearn.html" class="flex items-center gap-3 rounded-[10px] px-3 py-3 text-xs text-[#9ca8c0] transition hover:bg-white/[.075] hover:text-white">
+            <span class="text-lg">◈</span><span class="max-[700px]:hidden">Security Learning</span>
+        </a>
+        
+        <a href="assets/scanners/history.html" class="flex items-center gap-3 rounded-[10px] px-3 py-3 text-xs text-[#9ca8c0] transition hover:bg-white/[.075] hover:text-white">
+            <span class="text-lg">◷</span><span class="max-[700px]:hidden">History</span>
+        </a>
+        
+        <a href="about.html" class="flex items-center gap-3 rounded-[10px] border border-[#5d8bff]/[.22] bg-gradient-to-r from-[#417eff]/[.23] to-[#7353e0]/[.12] px-3 py-3 text-xs text-white shadow-[inset_3px_0_0_#5795ff]">
+            <span class="text-lg">ⓘ</span><span class="max-[700px]:hidden">About CyberAlert</span>
+        </a>    
+
+        <a href="hardware.html" class="flex items-center gap-3 rounded-[10px] px-3 py-3 text-xs text-[#9ca8c0] transition hover:bg-white/[.075] hover:text-white">
+            <span class="text-lg">⌘</span><span class="max-[700px]:hidden">Hardware Monitor</span>
+        </a>
+
+    </nav>
+
+    <div class="mt-auto max-[700px]:hidden">
+        <div class="rounded-[13px] border border-white/[.09] bg-gradient-to-br from-[#456bbe]/15 to-[#774db7]/10 p-4">
+            <div class="mb-2 text-xl">💡</div>
+            <h4 class="mb-2 text-xs">Cyber Safety Tip</h4>
+            <p class="text-[10px] leading-[1.7] text-[#8993aa]">Never share your OTP or password with anyone.</p>
+        </div>
+        <div class="mt-5 text-[10px] text-[#66718a]">● System Interface v1.0</div>
+    </div>
+
+</aside>
+
+
+<!-- MAIN -->
+<main class="ml-[255px] w-[calc(100%-255px)] min-w-0 max-[1100px]:ml-[215px] max-[1100px]:w-[calc(100%-215px)] max-[700px]:ml-[68px] max-[700px]:w-[calc(100%-68px)]">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-[5] flex h-[77px] items-center justify-between border-b border-white/[.09] bg-[#0a0e1d]/50 px-[35px] backdrop-blur-[15px] max-[700px]:px-4">
+
+        <div class="text-xs text-[#8993aa]">
+            Pages <span class="px-2">/</span>
+            <strong class="text-white">About CyberAlert</strong>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <span class="text-[11px] text-[#36d99a] max-[700px]:hidden">● System Ready</span>
+            <div class="grid h-[37px] w-[37px] place-items-center rounded-full bg-gradient-to-br from-[#387de9] to-[#8953dc] font-bold">G</div>
+            <div class="max-[700px]:hidden">
+                <strong class="block text-[11px]">Guest User</strong>
+                <small class="text-[9px] text-[#8993aa]">Security Dashboard</small>
+            </div>
+        </div>
+
+    </header>
+
+
+    <div class="mx-auto max-w-[1550px] px-[35px] py-8 max-[1100px]:px-[22px] max-[700px]:px-3.5">
+
+        <!-- HERO -->
+        <section class="relative overflow-hidden rounded-[20px] border border-white/[.09] bg-gradient-to-br from-[#102c63]/50 via-[#191b48]/40 to-[#080b16] p-9 transition duration-500 hover:border-[#3b82f6]/30 max-[700px]:p-6">
+
+            <div class="relative z-[1] max-w-[750px]">
+
+                <span class="text-[10px] font-bold tracking-[2px] text-[#22d3ee]">GET TO KNOW OUR PROJECT</span>
+
+                <h1 class="my-4 text-[clamp(30px,4vw,48px)] font-extrabold">
+                    About <span class="text-[#60a5fa]">CyberAlert</span>
+                </h1>
+
+                <p class="max-w-[650px] text-[13px] leading-[1.9] text-[#a6b1c7]">
+                    A student-developed cybersecurity awareness project designed
+                    to help people recognize suspicious digital activities,
+                    understand potential online threats and make more informed
+                    security decisions.
+                </p>
+
+                <div class="mt-6 flex flex-wrap gap-3">
+                    <a href="#mission" class="rounded-lg bg-gradient-to-r from-[#2563eb] to-[#7c3aed] px-5 py-3 text-[11px] font-bold transition hover:-translate-y-1">
+                        Explore Our Mission →
+                    </a>
+                    <a href="#team" class="rounded-lg border border-white/15 bg-white/[.04] px-5 py-3 text-[11px] font-bold transition hover:bg-white/[.09]">
+                        Meet Our Team
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="absolute right-[8%] top-1/2 -translate-y-1/2 text-[140px] opacity-15 max-[700px]:hidden">🛡</div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="mt-10">
+
+            <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">01 / INTRODUCTION</span>
+            <h2 class="mb-5 mt-2 text-[21px] font-bold">What is CyberAlert?</h2>
+
+            <div class="grid grid-cols-2 gap-5 max-[700px]:grid-cols-1">
+
+                <div class="rounded-[16px] border border-white/[.09] bg-white/[.025] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#60a5fa]/30">
+                    <div class="mb-4 text-3xl">🔐</div>
+                    <h3 class="mb-3 text-base font-bold">Our Project</h3>
+                    <p class="text-xs leading-[1.9] text-[#a6b1c7]">
+                        CyberAlert brings different security-checking tools
+                        together in one platform. It focuses on suspicious
+                        messages, websites, QR codes and phone numbers.
+                    </p>
+                </div>
+
+                <div class="rounded-[16px] border border-white/[.09] bg-white/[.025] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#60a5fa]/30">
+                    <div class="mb-4 text-3xl">🎯</div>
+                    <h3 class="mb-3 text-base font-bold">Why We Developed It</h3>
+                    <p class="text-xs leading-[1.9] text-[#a6b1c7]">
+                        Online scams and misleading information are common
+                        challenges. We developed this project to demonstrate
+                        how technology can support digital safety awareness.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- MISSION & VISION -->
+        <section id="mission" class="mt-10">
+
+            <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">02 / OUR PURPOSE</span>
+            <h2 class="mb-5 mt-2 text-[21px] font-bold">Mission & Vision</h2>
+
+            <div class="grid grid-cols-2 gap-5 max-[700px]:grid-cols-1">
+
+                <div class="rounded-[16px] border border-blue-400/20 bg-gradient-to-br from-blue-500/[.12] to-white/[.02] p-6">
+                    <div class="mb-4 text-3xl">🚀</div>
+                    <h3 class="mb-3 text-base font-bold">Our Mission</h3>
+                    <p class="text-xs leading-[1.9] text-[#a6b1c7]">
+                        Make digital security easier and more accessible
+                        through simple tools, practical demonstrations
+                        and cybersecurity awareness.
+                    </p>
+                </div>
+
+                <div class="rounded-[16px] border border-purple-400/20 bg-gradient-to-br from-purple-500/[.12] to-white/[.02] p-6">
+                    <div class="mb-4 text-3xl">🌐</div>
+                    <h3 class="mb-3 text-base font-bold">Our Vision</h3>
+                    <p class="text-xs leading-[1.9] text-[#a6b1c7]">
+                        Encourage safer digital habits and help people
+                        become more aware, careful and responsible
+                        while using technology.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+<!-- TEAM SECTION -->
+<section id="team" class="mt-10">
+    <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">03 / THE PEOPLE BEHIND IT</span>
+    <h2 class="mb-2 mt-2 text-[21px] font-bold">Meet Our Team</h2>
+
+    <p class="mb-5 text-xs leading-[1.8] text-[#8993aa]">
+        Four members with different responsibilities contributing to the CyberAlert exhibition project. 
+        <span class="text-[#22d3ee]/80">(Click on any member to view full profile)</span>
+    </p>
+
+    <div class="grid grid-cols-4 gap-4 max-[1100px]:grid-cols-2 max-[450px]:grid-cols-1">
+
+        <!-- MEMBER 1 -->
+        <div onclick="openMemberModal('bheesham')" class="group cursor-pointer rounded-[16px] border border-blue-400/25 bg-gradient-to-b from-blue-500/[.10] to-white/[.02] p-5 text-center transition duration-300 hover:-translate-y-1 hover:border-[#22d3ee]/50 hover:shadow-[0_0_25px_rgba(34,211,238,0.12)]">
+            <div class="mx-auto mb-4 h-[75px] w-[75px] overflow-hidden rounded-full border-2 border-blue-400/40 bg-blue-500/15 shadow-sm transition group-hover:scale-105 group-hover:border-[#22d3ee]">
+                <img src="assets/images/Bheesham Shastri.jpeg" alt="Bheesham Shastri" class="h-full w-full rounded-full object-cover">
+            </div>
+            <h3 class="text-[13px] font-bold group-hover:text-[#22d3ee] transition">Bheesham Shastri</h3>
+            <span class="mt-2 block text-[10px] font-semibold text-[#22d3ee]">Project Lead & Developer</span>
+            <p class="mt-3 text-[10px] leading-[1.8] text-[#8993aa]">
+                Overall project planning, software development, hardware integration and system implementation.
+            </p>
+            <span class="mt-3 inline-block text-[9px] font-medium text-blue-300/70 group-hover:text-white">View Profile →</span>
+        </div>
+
+        <!-- MEMBER 2 -->
+        <div onclick="openMemberModal('shoukat')" class="group cursor-pointer rounded-[16px] border border-white/[.09] bg-white/[.025] p-5 text-center transition duration-300 hover:-translate-y-1 hover:border-[#60a5fa]/40 hover:shadow-[0_0_25px_rgba(96,165,250,0.1)]">
+            <div class="mx-auto mb-4 h-[75px] w-[75px] overflow-hidden rounded-full border-2 border-white/10 bg-white/[.05] shadow-sm transition group-hover:scale-105 group-hover:border-[#22d3ee]/50">
+                <img src="assets/images/shoukat bajeer.jpg" alt="Shoukat Bajeer" class="h-full w-full rounded-full object-cover">
+            </div>
+            <h3 class="text-[13px] font-bold group-hover:text-[#22d3ee] transition">Shoukat Bajeer</h3>
+            <span class="mt-2 block text-[10px] font-semibold text-[#22d3ee]">Testing & Presentation</span>
+            <p class="mt-3 text-[10px] leading-[1.8] text-[#8993aa]">
+                Supporting project testing, demonstration and presentation activities.
+            </p>
+            <span class="mt-3 inline-block text-[9px] font-medium text-white/40 group-hover:text-white">View Profile →</span>
+        </div>
+
+        <!-- MEMBER 3 -->
+        <div onclick="openMemberModal('beesham_v')" class="group cursor-pointer rounded-[16px] border border-white/[.09] bg-white/[.025] p-5 text-center transition duration-300 hover:-translate-y-1 hover:border-[#60a5fa]/40 hover:shadow-[0_0_25px_rgba(96,165,250,0.1)]">
+            <div class="mx-auto mb-4 h-[75px] w-[75px] overflow-hidden rounded-full border-2 border-white/10 bg-white/[.05] shadow-sm transition group-hover:scale-105 group-hover:border-[#22d3ee]/50">
+                <img src="assets/images/beesham valasai.jpg" alt="Besham Valasai" class="h-full w-full rounded-full object-cover">
+            </div>
+            <h3 class="text-[13px] font-bold group-hover:text-[#22d3ee] transition">Besham</h3>
+            <span class="mt-2 block text-[10px] font-semibold text-[#22d3ee]">Testing & Research</span>
+            <p class="mt-3 text-[10px] leading-[1.8] text-[#8993aa]">
+                    Supporting research, reviewing project features and testing functionality.
+            </p>
+            <span class="mt-3 inline-block text-[9px] font-medium text-white/40 group-hover:text-white">View Profile →</span>
+        </div>
+
+        <!-- MEMBER 4 -->
+        <div onclick="openMemberModal('dhanveer')" class="group cursor-pointer rounded-[16px] border border-white/[.09] bg-white/[.025] p-5 text-center transition duration-300 hover:-translate-y-1 hover:border-[#60a5fa]/40 hover:shadow-[0_0_25px_rgba(96,165,250,0.1)]">
+          <div class="mx-auto mb-4 h-[75px] w-[75px] overflow-hidden rounded-full border-2 border-white/10 bg-white/[.05] shadow-sm transition group-hover:scale-105 group-hover:border-[#22d3ee]/50">
+                <img src="assets/images/dhanveer.jpg" alt="Dhanveer Kumar" class="h-full w-full rounded-full object-cover">
+            </div>
+            <h3 class="text-[13px] font-bold group-hover:text-[#22d3ee] transition">Dhanveer Kumar</h3>
+            <span class="mt-2 block text-[10px] font-semibold text-[#22d3ee]">Physical Structure Maker</span>
+            <p class="mt-3 text-[10px] leading-[1.8] text-[#8993aa]">
+                Designing and constructing the physical exhibition model and its structure.
+            </p>
+            <span class="mt-3 inline-block text-[9px] font-medium text-white/40 group-hover:text-white">View Profile →</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- TEAM MEMBER PROFILE MODAL -->
+<div id="memberModal" onclick="closeModalOnBackdrop(event)" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4 backdrop-blur-md transition-opacity duration-300">
+    
+    <!-- Modal Box -->
+    <div id="modalCard" class="relative w-full max-w-md scale-95 transform overflow-hidden rounded-[22px] border border-blue-400/30 bg-[#0d1323]/95 p-6 text-white shadow-[0_0_50px_rgba(34,211,238,0.15)] transition-all duration-300">
+        
+        <!-- Top Glow Accent -->
+        <div class="pointer-events-none absolute -top-20 left-1/2 h-40 w-40 -translate-x-1/2 rounded-full bg-[#22d3ee]/20 blur-3xl"></div>
+
+        <!-- Close Button -->
+        <button onclick="closeMemberModal()" aria-label="Close modal" class="absolute right-4 top-4 grid h-8 w-8 place-items-center rounded-full border border-white/10 bg-white/5 text-white/70 transition hover:border-red-400/50 hover:bg-red-500/20 hover:text-red-300">
+            ✕
+        </button>
+
+        <!-- Avatar & Header -->
+        <div class="flex flex-col items-center text-center">
+            <div id="modalAvatar" class="mb-3 grid h-[88px] w-[88px] place-items-center overflow-hidden rounded-full border-2 border-[#22d3ee]/60 bg-blue-500/15 text-4xl shadow-lg">
+                <!-- Image or Emoji injected via JS -->
+            </div>
+            <h3 id="modalName" class="text-lg font-bold tracking-wide text-white">Member Name</h3>
+            <span id="modalRole" class="mt-1 rounded-full border border-[#22d3ee]/30 bg-[#22d3ee]/10 px-3 py-0.5 text-[11px] font-semibold text-[#22d3ee]">Role</span>
+        </div>
+
+        <!-- Details Grid -->
+        <div class="mt-5 grid grid-cols-2 gap-2.5 rounded-2xl border border-white/[.08] bg-white/[.03] p-4 text-left text-xs">
+            <div>
+                <span class="block text-[10px] uppercase tracking-wider text-[#8993aa]">Father Name</span>
+                <span id="modalFather" class="font-medium text-white/90">-</span>
+            </div>
+            <div>
+                <span class="block text-[10px] uppercase tracking-wider text-[#8993aa]">Cast</span>
+                <span id="modalCast" class="font-medium text-white/90">-</span>
+            </div>
+            <div>
+                <span class="block text-[10px] uppercase tracking-wider text-[#8993aa]">Studying In</span>
+                <span id="modalClass" class="font-medium text-white/90">-</span>
+            </div>
+            <div>
+                <span class="block text-[10px] uppercase tracking-wider text-[#8993aa]">City / Hometown</span>
+                <span id="modalCity" class="font-medium text-white/90">-</span>
+            </div>
+            <div class="col-span-2 border-t border-white/[.06] pt-2">
+                <span class="block text-[10px] uppercase tracking-wider text-[#8993aa]">College / Institute</span>
+                <span id="modalCollege" class="font-medium text-white/90">-</span>
+            </div>
+        </div>
+
+        <!-- Skills / Expertise Tags -->
+        <div class="mt-4">
+            <span class="mb-1.5 block text-[10px] font-semibold uppercase tracking-wider text-[#8993aa]">Key Skills & Focus</span>
+            <div id="modalSkills" class="flex flex-wrap gap-1.5">
+                <!-- Tags injected via JS -->
+            </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="mt-5 border-t border-white/10 pt-4">
+            <span class="mb-2.5 block text-center text-[10px] uppercase tracking-wider text-[#8993aa]">Connect & Social Profiles</span>
+            <div id="modalSocials" class="flex items-center justify-center gap-3">
+                <!-- Social icons injected via JS -->
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+        <!-- TEAM CONTRIBUTION -->
+        <section class="mt-10">
+
+            <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">04 / PROJECT CONTRIBUTION</span>
+            <h2 class="mb-5 mt-2 text-[21px] font-bold">How This Project Was Built</h2>
+
+            <div class="rounded-[17px] border border-white/[.09] bg-white/[.025] p-6">
+
+                <div class="flex items-start gap-4 max-[450px]:flex-col">
+
+                    <div class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-blue-500/15 text-2xl">💻</div>
+
+                    <div>
+                        <h3 class="text-sm font-bold">Software & Hardware Development</h3>
+
+                        <p class="mt-3 text-xs leading-[1.9] text-[#a6b1c7]">
+                            The core software and hardware development,
+                            including the application interface, scanning
+                            features, system design and hardware integration,
+                            are primarily handled by our Project Lead,
+                            Bheesham Shastri.
+                        </p>
+
+                        <p class="mt-3 text-xs leading-[1.9] text-[#a6b1c7]">
+                            Other team members contribute through testing,
+                            research, presentation and construction of the
+                            physical exhibition structure.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="mt-6 border-t border-white/[.08] pt-5">
+
+                    <p class="text-[11px] leading-[1.9] text-[#8993aa]">
+                        We believe in transparent contributions.
+                        Every member's role is acknowledged according
+                        to their actual involvement in the project.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESPONSIBILITY & LIMITATIONS -->
+        <section id="responsibility" class="mt-10">
+
+            <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">05 / RESPONSIBILITY & TRANSPARENCY</span>
+
+            <h2 class="mb-2 mt-2 text-[21px] font-bold">Our Commitment & Limitations</h2>
+
+            <p class="mb-5 text-xs leading-[1.8] text-[#8993aa]">
+                We believe users should understand what CyberAlert
+                can do, what it cannot do and what responsibilities
+                remain with the user.
+            </p>
+
+            <div class="space-y-3">
+
+                <!-- POINT 1 -->
+                <div class="flex gap-4 rounded-[13px] border border-white/[.08] bg-white/[.025] p-5">
+                    <span class="text-xl">🔎</span>
+                    <div>
+                        <h3 class="text-xs font-bold">Informational Purpose</h3>
+                        <p class="mt-2 text-[11px] leading-[1.8] text-[#a6b1c7]">
+                            CyberAlert is a student-developed educational
+                            cybersecurity project. It is not a certified
+                            professional security service.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- POINT 2 -->
+                <div class="flex gap-4 rounded-[13px] border border-white/[.08] bg-white/[.025] p-5">
+                    <span class="text-xl">⚖️</span>
+                    <div>
+                        <h3 class="text-xs font-bold">No Guaranteed Detection</h3>
+                        <p class="mt-2 text-[11px] leading-[1.8] text-[#a6b1c7]">
+                            Our scanning tools use available checks and
+                            indicators. They may not identify every scam,
+                            malicious website, suspicious message or threat.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- POINT 3 -->
+                <div class="flex gap-4 rounded-[13px] border border-white/[.08] bg-white/[.025] p-5">
+                    <span class="text-xl">🛡️</span>
+                    <div>
+                        <h3 class="text-xs font-bold">No Absolute Safety Guarantee</h3>
+                        <p class="mt-2 text-[11px] leading-[1.8] text-[#a6b1c7]">
+                            A low-risk or safe-looking result does not mean
+                            that a website, message, QR code or phone number
+                            is completely safe.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- POINT 4 -->
+                <div class="flex gap-4 rounded-[13px] border border-white/[.08] bg-white/[.025] p-5">
+                    <span class="text-xl">👤</span>
+                    <div>
+                        <h3 class="text-xs font-bold">User Responsibility</h3>
+                        <p class="mt-2 text-[11px] leading-[1.8] text-[#a6b1c7]">
+                            Users should independently verify important
+                            information, check website addresses and make
+                            their own decisions before interacting with
+                            unknown links or services.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- POINT 5 -->
+                <div class="flex gap-4 rounded-[13px] border border-white/[.08] bg-white/[.025] p-5">
+                    <span class="text-xl">🔐</span>
+                    <div>
+                        <h3 class="text-xs font-bold">Protection of Personal Information</h3>
+                        <p class="mt-2 text-[11px] leading-[1.8] text-[#a6b1c7]">
+                            Never enter or share passwords, OTPs, banking
+                            details or confidential information on
+                            suspicious websites or messages.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- POINT 6 -->
+                <div class="flex gap-4 rounded-[13px] border border-white/[.08] bg-white/[.025] p-5">
+                    <span class="text-xl">📢</span>
+                    <div>
+                        <h3 class="text-xs font-bold">No Professional Security Advice</h3>
+                        <p class="mt-2 text-[11px] leading-[1.8] text-[#a6b1c7]">
+                            CyberAlert results should not replace
+                            professional cybersecurity investigation
+                            or advice when serious security issues arise.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- POINT 7 -->
+                <div class="flex gap-4 rounded-[13px] border border-white/[.08] bg-white/[.025] p-5">
+                    <span class="text-xl">🤝</span>
+                    <div>
+                        <h3 class="text-xs font-bold">Honest Project Representation</h3>
+                        <p class="mt-2 text-[11px] leading-[1.8] text-[#a6b1c7]">
+                            We aim to present our project's capabilities,
+                            limitations and actual contributions honestly.
+                            Features under development are not represented
+                            as fully operational services.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-5 rounded-[13px] border border-[#fbbf24]/20 bg-[#fbbf24]/[.05] p-5">
+
+                <div class="flex items-center gap-2 text-[#fbbf24]">
+                    <span>⚠️</span>
+                    <h3 class="text-xs font-bold">Important Disclaimer</h3>
+                </div>
+
+                <p class="mt-3 text-[11px] leading-[1.9] text-[#a6b1c7]">
+                    CyberAlert is provided for educational and
+                    awareness purposes. The project team does not
+                    guarantee the accuracy, completeness or reliability
+                    of every scan result. Users remain responsible for
+                    verifying information and decisions made using
+                    the platform. To the extent permitted by applicable
+                    law, the team does not accept responsibility for
+                    losses arising solely from reliance on unverified
+                    scanner results. This statement does not exclude
+                    any liability that cannot legally be excluded.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNOLOGIES -->
+        <section class="mt-10">
+
+            <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">06 / TECHNOLOGY STACK</span>
+            <h2 class="mb-2 mt-2 text-[21px] font-bold">Technologies Behind CyberAlert</h2>
+
+            <p class="mb-5 text-xs text-[#8993aa]">
+                Technologies used or planned for the project.
+            </p>
+
+            <div class="grid grid-cols-3 gap-4 max-[700px]:grid-cols-2">
+
+                <div class="rounded-[14px] border border-white/[.09] bg-white/[.025] p-5 text-center transition hover:-translate-y-1">
+                    <div class="text-3xl">🌐</div>
+                    <h3 class="mt-3 text-xs font-bold">HTML5</h3>
+                    <p class="mt-2 text-[10px] text-[#8993aa]">Application Structure</p>
+                </div>
+
+                <div class="rounded-[14px] border border-white/[.09] bg-white/[.025] p-5 text-center transition hover:-translate-y-1">
+                    <div class="text-3xl">🎨</div>
+                    <h3 class="mt-3 text-xs font-bold">CSS3</h3>
+                    <p class="mt-2 text-[10px] text-[#8993aa]">Interface Styling</p>
+                </div>
+
+                <div class="rounded-[14px] border border-white/[.09] bg-white/[.025] p-5 text-center transition hover:-translate-y-1">
+                    <div class="text-3xl">⚡</div>
+                    <h3 class="mt-3 text-xs font-bold">JavaScript</h3>
+                    <p class="mt-2 text-[10px] text-[#8993aa]">Interactive Features</p>
+                </div>
+
+                <div class="rounded-[14px] border border-white/[.09] bg-white/[.025] p-5 text-center transition hover:-translate-y-1">
+                    <div class="text-3xl">💨</div>
+                    <h3 class="mt-3 text-xs font-bold">Tailwind CSS</h3>
+                    <p class="mt-2 text-[10px] text-[#8993aa]">Responsive Design</p>
+                </div>
+
+                <div class="rounded-[14px] border border-white/[.09] bg-white/[.025] p-5 text-center transition hover:-translate-y-1">
+                    <div class="text-3xl">🐍</div>
+                    <h3 class="mt-3 text-xs font-bold">Python / Flask</h3>
+                    <p class="mt-2 text-[10px] text-[#8993aa]">Planned Backend</p>
+                </div>
+
+                <div class="rounded-[14px] border border-white/[.09] bg-white/[.025] p-5 text-center transition hover:-translate-y-1">
+                    <div class="text-3xl">🗄️</div>
+                    <h3 class="mt-3 text-xs font-bold">SQLite</h3>
+                    <p class="mt-2 text-[10px] text-[#8993aa]">Planned Database</p>
+                </div>
+
+                <div class="col-span-3 rounded-[14px] border border-blue-400/20 bg-blue-500/[.06] p-5 text-center transition hover:border-blue-400/40 max-[700px]:col-span-2">
+                    <div class="text-3xl">🔌</div>
+                    <h3 class="mt-3 text-xs font-bold">ESP32</h3>
+                    <p class="mt-2 text-[10px] text-[#8993aa]">Hardware Integration & Alert System</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACKNOWLEDGEMENT -->
+        <section class="mt-10">
+
+            <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">07 / ACKNOWLEDGEMENT</span>
+
+            <div class="mt-4 rounded-[17px] border border-white/[.09] bg-gradient-to-br from-blue-500/[.10] to-purple-500/[.08] p-7">
+
+                <h2 class="text-[22px] font-bold">Built Through Learning & Dedication.</h2>
+
+                <p class="mt-3 max-w-[750px] text-xs leading-[1.9] text-[#a6b1c7]">
+                    We sincerely acknowledge our institute, teachers
+                    and everyone who supported and encouraged this
+                    project. CyberAlert represents our learning,
+                    technical exploration and practical efforts
+                    to demonstrate cybersecurity awareness.
+                </p>
+
+                <div class="mt-6 grid grid-cols-2 gap-3 max-[700px]:grid-cols-1">
+
+                    <div class="rounded-xl border border-white/[.08] bg-black/10 p-4">
+                        <div class="text-xl">🏫</div>
+                        <h3 class="mt-2 text-xs font-bold">Our Institute</h3>
+                        <p class="mt-1 text-[10px] text-[#8993aa]">________</p>
+                    </div>
+
+                    <div class="rounded-xl border border-white/[.08] bg-black/10 p-4">
+                        <div class="text-xl">🎓</div>
+                        <h3 class="mt-2 text-xs font-bold">Project Supervisor</h3>
+                        <p class="mt-1 text-[10px] text-[#8993aa]">________</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESPONSIBLE USE -->
+        <section class="mt-10">
+
+            <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">08 / RESPONSIBLE USE</span>
+
+            <div class="mt-4 rounded-[17px] border border-white/[.09] bg-white/[.025] p-6">
+
+                <h2 class="text-lg font-bold">Terms of Use</h2>
+
+                <p class="mt-3 text-xs leading-[1.9] text-[#a6b1c7]">
+                    By using CyberAlert, users acknowledge that:
+                </p>
+
+                <ul class="mt-4 space-y-3 text-[11px] leading-[1.8] text-[#a6b1c7]">
+
+                    <li class="flex gap-3">
+                        <span class="text-[#22d3ee]">01.</span>
+                        CyberAlert is intended for lawful educational
+                        and cybersecurity awareness purposes.
+                    </li>
+
+                    <li class="flex gap-3">
+                        <span class="text-[#22d3ee]">02.</span>
+                        Scanner results are informational and must
+                        not be treated as absolute security guarantees.
+                    </li>
+
+                    <li class="flex gap-3">
+                        <span class="text-[#22d3ee]">03.</span>
+                        Users must not misuse the platform for
+                        unauthorized, harmful or unlawful activities.
+                    </li>
+
+                    <li class="flex gap-3">
+                        <span class="text-[#22d3ee]">04.</span>
+                        Users should avoid submitting confidential
+                        personal or financial information.
+                    </li>
+
+                    <li class="flex gap-3">
+                        <span class="text-[#22d3ee]">05.</span>
+                        Features, scanning methods and results may
+                        change as the project develops.
+                    </li>
+
+                </ul>
+
+                <p class="mt-5 border-t border-white/[.08] pt-4 text-[10px] leading-[1.8] text-[#68748c]">
+                    These terms describe the intended educational use
+                    and limitations of this project. They are not a
+                    substitute for applicable legal requirements.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL -->
+        <section class="mt-10 rounded-[18px] border border-[#3b82f6]/20 bg-gradient-to-r from-[#1e40af]/20 to-[#6d28d9]/15 p-8 text-center">
+
+            <div class="text-[35px]">🛡️</div>
+
+            <h2 class="mt-3 text-[25px] font-extrabold">Stay Alert. Stay Secure.</h2>
+
+            <p class="mx-auto mt-3 max-w-[550px] text-xs leading-[1.9] text-[#a6b1c7]">
+                Technology can help us identify risks,
+                but awareness and responsible decisions
+                remain our strongest protection.
+            </p>
+
+            <a href="index.html" class="mt-6 inline-block rounded-lg bg-gradient-to-r from-[#2563eb] to-[#7c3aed] px-6 py-3 text-[11px] font-bold transition hover:-translate-y-1">
+                ← Back to Dashboard
+            </a>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="mt-[35px] flex justify-between gap-3 border-t border-white/[.09] pt-5 text-[10px] text-[#68748c] max-[450px]:flex-col">
+
+            <p>CyberAlert © 2026 · About Our Project</p>
+            <p class="text-[#22d3ee]">Stay Alert. Stay Secure.</p>
+
+        </footer>
+
+    </div>
+</main>
+</div>
+
+<!-- JAVASCRIPT FOR MODAL -->
+<script>
+    const teamMembers = {
+        bheesham: {
+            name: "Bheesham Shastri",
+            role: "Project Lead & Developer",
+            avatarType: "image",
+            avatarValue: "assets/images/Bheesham Shastri.jpeg",
+            fatherName: "Mahesh Maharaj",
+            cast: "Shastri / Maharaj",
+            studyingIn: "12th Class (CS) (CS)",
+            college: "Sadique Faqeer Government Boys Degree College, Mithi",
+            city: "Mithi, Tharparkar",
+            skills: ["Content Creator", "Content Writing", "Project Planning", "Programmer", "Hardware Integration", "System Implementation"],
+            socials: {
+                facebook: "https://www.facebook.com/@bheesham057",
+                youtube: "https://youtube/bheesham057.com",
+                google: "mailto:bheesham057@gmail.com",
+                gmail: `https://google.com{encodeURIComponent("@bheesham057")}`,
+                github: "https://github.com/Bheesham-mm",
+                // linkedIn: "https://pk.linkedin.com/in/bheesham057"
+            }
+        },
+        shoukat: {
+            name: "Shoukat Bajeer",
+            role: "Testing & Presentation",
+            avatarType: "image",
+            avatarValue: "assets/images/shoukat bajeer.jpg",
+            fatherName: "Write Father Name",
+            cast: "Bajeer",
+            studyingIn: "12th Class (Pre-Engineering)",
+            college: "Sadique Faqeer Government Boys Degree College, Mithi",
+            city: "Mithi, Tharparkar",
+            skills: ["Public Speaking", "Quality Testing", "Project Demo"],
+            socials: {
+                facebook: "https://facebook.com",
+                google: "mailto:shoukat@gmail.com"
+            }
+        },
+        beesham_v: {
+            name: "Besham",
+            role: "Testing & Research",
+            avatarType: "image",
+            avatarValue: "assets/images/beesham valasai.jpg",
+            fatherName: "Ramesh kumar",
+            cast: "Meghware",
+            studyingIn: "12th Class (CS)",
+            collage: "Sadique Faqeer Government Boys Degree College, Mithi",
+            city: "Village Tooh, Tharparkar",
+            skills: ["Focusing On It"],
+            socials: {
+                facebook: "https://facebook.com",
+                youtube: "https://youtube.com"
+            }
+        },
+        dhanveer: {
+            name: "Dhanveer Kumar",
+            role: "Physical Structure Maker",
+            avatarType: "image",
+            avatarValue: "assets/images/dhanveer.jpg",
+            fatherName: "Naresh Kumar",
+            cast: "Maharaj",
+            studyingIn: "12th Class (CS)",
+            collage: "Sadique Faqeer Government Boys Degree College, Mithi",
+            city: "Mithi, Tharparkar",
+            skills: ["3D Model Crafting", "Exhibition Design"],
+            socials: {
+                facebook: "https://facebook.com",
+                google: "mailto:dhanveer@gmail.com"
+            }
+        }
+    };
+
+    const socialIcons = {
+        facebook: `<svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>`,
+        youtube: `<svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>`,
+        google: `<svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44C8.36 19.27 5 16.25 5 12c0-4.1 3.2-7.27 7.2-7.27 3.09 0 4.9 1.97 4.9 1.97L19 4.72S16.56 2 12.1 2C6.42 2 2.03 6.8 2.03 12c0 5.05 4.13 10 10.22 10 5.35 0 9.25-3.67 9.25-9.09 0-1.15-.15-1.81-.15-1.81z"/></svg>`,
+        github: `<svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>`,
+        gmail: `<svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M12 12.713l11.985-7.713H0L12 12.713zm0 2.574L0 6.5v11h24V6.5l-12 8.787z"/></svg>`,
+        linkedin: `Link`
+    };
+
+    function openMemberModal(memberId) {
+        const data = teamMembers[memberId];
+        if (!data) return;
+
+        // Avatar Set
+        const avatarContainer = document.getElementById("modalAvatar");
+        if (data.avatarType === "image") {
+            avatarContainer.innerHTML = `<img src="${data.avatarValue}" alt="${data.name}" class="h-full w-full object-cover">`;
+        } else { 
+            avatarContainer.innerHTML = data.avatarValue; 
+        }
+
+        // Basic Info
+        document.getElementById("modalName").textContent = data.name;
+        document.getElementById("modalRole").textContent = data.role;
+        document.getElementById("modalFather").textContent = data.fatherName;
+        document.getElementById("modalCast").textContent = data.cast;
+        document.getElementById("modalClass").textContent = data.studyingIn;
+        document.getElementById("modalCity").textContent = data.city;
+        document.getElementById("modalCollege").textContent = data.college;
+
+        // Skills Tags
+        const skillsContainer = document.getElementById("modalSkills");
+        skillsContainer.innerHTML = data.skills.map(skill => 
+            `<span class="rounded-md border border-blue-400/20 bg-blue-500/10 px-2.5 py-1 text-[10px] font-medium text-blue-200">${skill}</span>`
+        ).join("");
+
+        // Social Links
+        const socialsContainer = document.getElementById("modalSocials");
+        socialsContainer.innerHTML = Object.entries(data.socials).map(([platform, url]) => `
+            <a href="${url}" target="_blank" rel="noopener noreferrer" title="${platform.toUpperCase()}" 
+               class="grid h-9 w-9 place-items-center rounded-full border border-white/15 bg-white/5 text-white/80 transition hover:-translate-y-0.5 hover:border-[#22d3ee] hover:bg-[#22d3ee]/20 hover:text-[#22d3ee]">
+                ${socialIcons[platform] || platform}
+            </a>
+        `).join("");
+
+        // Show Modal with animation
+        const modal = document.getElementById("memberModal");
+        const card = document.getElementById("modalCard");
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+        setTimeout(() => {
+            card.classList.remove("scale-95");
+            card.classList.add("scale-100");
+        }, 10);
+    }
+
+    function closeMemberModal() {
+        const modal = document.getElementById("memberModal");
+        const card = document.getElementById("modalCard");
+        card.classList.remove("scale-100");
+        card.classList.add("scale-95");
+        setTimeout(() => {
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }, 150);
+    }
+
+    // Bahar (backdrop) click par close karne ke liye
+    function closeModalOnBackdrop(event) {
+        if (event.target.id === "memberModal") {
+            closeMemberModal();
+        }
+    }
+
+    // Keyboard 'Escape' button se close karne ke liye
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeMemberModal();
+    });
+</script>
+</body>
+</html>

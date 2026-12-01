@@ -1,0 +1,9 @@
+flask
+flask-cors
+zeroconf
+phonenumbers
+
+kivy
+kivymd
+requests
+plyer

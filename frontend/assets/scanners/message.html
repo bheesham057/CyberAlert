@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<title>Message Scanner | CyberAlert</title>
+
+<link rel="stylesheet" href="../css/tailwind.css">
+<link rel="stylesheet" href="../css/dashboard-extras.css">
+<link rel="stylesheet" href="../css/message.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen overflow-x-hidden font-['Inter',sans-serif] text-[#f1f5ff]">
+<div class="flex min-h-screen">
+
+<!-- SIDEBAR -->
+<aside class="fixed inset-y-0 left-0 z-10 flex w-[255px] min-w-[255px] flex-col border-r border-white/[.09] bg-[#0a0e1d]/80 px-[18px] py-[27px] backdrop-blur-[22px] max-[1100px]:w-[215px] max-[1100px]:min-w-[215px] max-[700px]:w-[68px] max-[700px]:min-w-[68px] max-[700px]:px-2.5 max-[700px]:py-5">
+  <div class="mb-[42px] flex items-center gap-3 px-[7px] max-[700px]:justify-center max-[700px]:px-0">
+    <div class="grid h-[43px] w-[43px] min-w-[43px] place-items-center rounded-[13px] bg-gradient-to-br from-[#286de7] to-[#884ce9] text-[22px] shadow-[0_0_25px_rgba(76,117,255,.3)]">🛡</div>
+    <div class="max-[700px]:hidden">
+      <h2 class="text-lg font-extrabold tracking-[-0.5px]">Cyber<span class="text-[#39d5ff]">Alert</span></h2>
+      <small class="mt-1 block text-[9px] tracking-[2px] text-[#8993aa]">SPOILER ALERT</small>
+    </div>
+  </div>
+  <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">MAIN MENU</div>
+  <nav class="flex flex-col gap-1.5">
+        <a href="../../index.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌂</span><span class="max-[700px]:hidden">Dashboard</span></a>
+        <a href="message.html" class="flex items-center gap-[13px] rounded-[10px] border border-[#5d8bff]/[.22] bg-gradient-to-r from-[#417eff]/[.23] to-[#7353e0]/[.12] px-[13px] py-3 text-xs font-medium text-white shadow-[inset_3px_0_0_#5795ff] transition duration-300 max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌕</span><span class="max-[700px]:hidden">Message Scanner</span></a>
+        <a href="website.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◎</span><span class="max-[700px]:hidden">Website Scanner</span></a>
+        <a href="qr.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">▦</span><span class="max-[700px]:hidden">QR Scanner</span></a>
+        <a href="phone.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">♧</span><span class="max-[700px]:hidden">Phone Checker</span></a>
+        <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden mt-7">TOOLS &amp; MORE</div>
+        <a href="../../securitylearn.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◈</span><span class="max-[700px]:hidden">Security Learning</span></a>
+        <a href="history.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◷</span><span class="max-[700px]:hidden">Scan History</span></a>
+        <a href="../../about.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">ⓘ</span><span class="max-[700px]:hidden">About CyberAlert</span></a>
+        <a href="../../hardware.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌘</span><span class="max-[700px]:hidden">Hardware Monitor</span></a>
+        </nav>
+  <div class="mt-auto max-[700px]:hidden">
+    <div class="rounded-[13px] border border-white/[.09] bg-gradient-to-br from-[#456bbe]/15 to-[#774db7]/10 p-4">
+      <div class="mb-[9px] text-xl">💡</div>
+      <h4 class="mb-[7px] text-xs">Cyber Safety Tip</h4>
+      <p class="text-[10px] leading-[1.7] text-[#8993aa]">Never share your OTP or password with anyone.</p>
+    </div>
+    <div class="mt-[23px] px-1 text-[10px] text-[#66718a]"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Interface v1.0</div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="ml-[255px] w-[calc(100%-255px)] min-w-0 max-[1100px]:ml-[215px] max-[1100px]:w-[calc(100%-215px)] max-[700px]:ml-[68px] max-[700px]:w-[calc(100%-68px)]">
+
+  <header class="sticky top-0 z-[5] flex h-[77px] items-center justify-between border-b border-white/[.09] bg-[#0a0e1d]/35 px-[35px] backdrop-blur-[15px] max-[700px]:h-[65px] max-[700px]:px-[15px]">
+    <div class="text-xs text-[#8993aa]"><span>Pages</span><span class="px-[9px] text-[#53617b]">/</span><strong class="text-[#f1f5ff]">Message Scanner</strong></div>
+    <div class="flex items-center gap-7 max-[700px]:gap-2.5">
+      <div class="text-[11px] text-[#b8c3d8] max-[700px]:hidden"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Ready</div>
+      <div class="flex items-center gap-2.5">
+        <div class="grid h-[37px] w-[37px] place-items-center rounded-full bg-gradient-to-br from-[#387de9] to-[#8953dc] font-bold">G</div>
+        <div class="max-[700px]:hidden"><strong class="block text-[11px]">Guest User</strong><small class="mt-1 block text-[9px] text-[#8993aa]">Security Dashboard</small></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="message-page mx-auto max-w-[1550px] animate-[fadeUp_.5s_ease_both] px-[35px] py-8 max-[1100px]:px-[22px] max-[1100px]:py-[25px] max-[700px]:px-3.5 max-[700px]:py-5">
+
+    <!-- INTRO -->
+    <section class="scanner-intro flex items-center justify-between pb-[30px] pt-2.5">
+      <div>
+        <span class="text-[9px] font-bold tracking-[2px] text-[#39d5ff]">CYBERSECURITY TOOLS / SCANNER 01</span>
+        <h1 class="mt-3 text-[30px] font-bold tracking-[-1px] max-[700px]:text-2xl">Message <span class="bg-gradient-to-r from-[#56caff] to-[#a47bff] bg-clip-text text-transparent">Scanner</span></h1>
+        <p class="mt-2.5 text-xs leading-[1.7] text-[#8993aa]">Check suspicious messages before you click, reply or share personal information.</p>
+      </div>
+      <div class="intro-icon grid h-[65px] w-[65px] shrink-0 place-items-center rounded-[18px] border border-[#5482ff]/25 bg-[#5482ff]/[.12] text-[30px]">✉</div>
+    </section>
+
+    <!-- WORKSPACE -->
+    <section class="message-workspace grid grid-cols-[1.5fr_1fr] gap-[18px] max-[1000px]:grid-cols-1">
+
+      <div class="message-input-panel min-w-0 rounded-[17px] border border-white/[.09] glass p-[23px] max-[450px]:p-4">
+        <div class="mb-[23px] flex items-center justify-between gap-2.5">
+          <div><h2 class="text-[15px] font-bold">Analyze a Message</h2><p class="mt-1.5 text-[11px] text-[#a6b1c7]">Paste your suspicious SMS, email or chat message.</p></div>
+          <span class="shrink-0 rounded-full bg-[#5397ff]/10 px-2.5 py-[7px] text-[8px] tracking-[1px] text-[#83b8ff]">TEXT ANALYSIS</span>
+        </div>
+
+        <div class="mb-[11px] flex justify-between gap-2.5 max-[450px]:flex-col">
+          <label for="messageInput" class="text-xs font-semibold">Your Message</label>
+          <span class="text-[10px] text-[#a6b1c7]">Do not enter real passwords or OTPs.</span>
+        </div>
+
+        <textarea id="messageInput" class="block min-h-[190px] w-full resize-y rounded-xl border border-white/10 bg-[#040814]/60 p-[17px] font-[inherit] text-xs leading-[1.9] text-[#f1f5ff] outline-none transition duration-300 placeholder:text-[#65718b] focus:border-[#5397ff]/60 focus:shadow-[0_0_20px_rgba(83,151,255,.1)]" placeholder="Paste your suspicious message here...
+
+Example:
+Congratulations! You have won a prize.
+Click this link immediately to claim your reward."></textarea>
+
+        <div class="mt-[11px] flex justify-between gap-2.5 text-[10px] text-[#a6b1c7] max-[450px]:text-[9px]">
+          <span>✦ Message scanner supports text analysis.</span>
+          <span id="charCount">0 / 3000 characters</span>
+        </div>
+
+        <div class="mt-[22px] flex justify-between gap-3 max-[450px]:flex-col">
+          <button class="clear-button cursor-pointer disabled:cursor-not-allowed disabled:opacity-60 rounded-[9px] border border-white/[.09] bg-white/[.04] px-[17px] py-3 text-[11px] font-semibold text-[#a8b3c9] transition duration-300 hover:bg-white/[.09] hover:text-white max-[450px]:w-full" type="button" id="clearBtn">Clear Message</button>
+          <button class="analyze-button cursor-pointer disabled:cursor-not-allowed disabled:opacity-60 flex items-center gap-3 rounded-[9px] bg-gradient-to-r from-[#347df0] to-[#7953df] px-[17px] py-3 text-[11px] font-semibold text-white shadow-[0_5px_20px_rgba(71,111,235,.2)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(71,111,235,.35)] max-[450px]:w-full max-[450px]:justify-center" id="analyzeBtn" type="button"><span>⌕</span>Analyze Message<span>→</span></button>
+          <button class="analyze-button cursor-pointer disabled:cursor-not-allowed disabled:opacity-60 flex items-center gap-3 rounded-[9px] bg-gradient-to-r from-[#347df0] to-[#7953df] px-[17px] py-3 text-[11px] font-semibold text-white shadow-[0_5px_20px_rgba(71,111,235,.2)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(71,111,235,.35)] max-[450px]:w-full max-[450px]:justify-center" id="sampleBtn" type="button">Load Sample</button>
+        </div>
+      </div>
+
+      <div class="analysis-panel min-w-0 rounded-[17px] border border-white/[.09] glass p-[23px] max-[450px]:p-4">
+        <div class="mb-[23px] flex items-center justify-between gap-2.5">
+          <div><h2 class="text-[15px] font-bold">Analysis Checklist</h2><p class="mt-1.5 text-[11px] text-[#a6b1c7]">What our scanner examines</p></div>
+          <div class="grid h-[31px] w-[31px] shrink-0 place-items-center rounded-[9px] bg-[#36d99a]/[.12] text-[#36d99a]">✓</div>
+        </div>
+        <div class="flex flex-col gap-[22px]">
+            <div class="check-item flex items-center gap-[13px]"><span class="check-symbol grid h-9 w-9 shrink-0 place-items-center rounded-[10px] bg-[#558fff]/[.11] text-[17px] text-[#83b7ff]">⌕</span><div><strong class="block text-[11px]">Suspicious Keywords</strong><small class="mt-1 block text-[10px] leading-[1.6] text-[#a6b1c7]">Urgent requests, prize claims and threats</small></div></div>
+            <div class="check-item flex items-center gap-[13px]"><span class="check-symbol grid h-9 w-9 shrink-0 place-items-center rounded-[10px] bg-[#558fff]/[.11] text-[17px] text-[#83b7ff]">↗</span><div><strong class="block text-[11px]">Embedded Links</strong><small class="mt-1 block text-[10px] leading-[1.6] text-[#a6b1c7]">Suspicious URLs and known malicious links</small></div></div>
+            <div class="check-item flex items-center gap-[13px]"><span class="check-symbol grid h-9 w-9 shrink-0 place-items-center rounded-[10px] bg-[#558fff]/[.11] text-[17px] text-[#83b7ff]">⚠</span><div><strong class="block text-[11px]">Social Engineering</strong><small class="mt-1 block text-[10px] leading-[1.6] text-[#a6b1c7]">Pressure, impersonation and manipulation</small></div></div>
+            <div class="check-item flex items-center gap-[13px]"><span class="check-symbol grid h-9 w-9 shrink-0 place-items-center rounded-[10px] bg-[#558fff]/[.11] text-[17px] text-[#83b7ff]">♧</span><div><strong class="block text-[11px]">Personal Information Requests</strong><small class="mt-1 block text-[10px] leading-[1.6] text-[#a6b1c7]">Passwords, OTPs and sensitive information</small></div></div>
+            </div>
+        <div class="mt-6 flex items-start gap-2.5 rounded-[10px] bg-[#36d99a]/[.06] p-3 text-[10px] leading-[1.7] text-[#9bdac0]">
+          <span>🔒</span><p>Your messages should be processed securely. Avoid submitting confidential personal information.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section id="analysisResult" class="message-results mt-[35px]" hidden>
+      <div class="mb-[18px] flex items-center justify-between" id="riskCard">
+        <div><h2 class="text-base font-bold max-[700px]:text-sm">Analysis Results</h2><p class="mt-1.5 text-[10px] text-[#8993aa]">Understand the security assessment</p></div>
+        <span class="live-badge rounded-full border border-[#36d99a]/[.17] bg-[#36d99a]/[.08] px-[11px] py-2 text-[9px] tracking-[1px] text-[#36d99a]">DEMO RESULT</span>
+      </div>
+
+      <div class="risk-card flex items-center justify-between gap-[18px] rounded-2xl border border-[#ffb454]/[.23] bg-gradient-to-r from-[#ffa541]/10 to-white/[.025] p-[22px] backdrop-blur-[18px] max-[700px]:flex-col max-[700px]:items-start">
+        <div class="risk-left flex items-center gap-4">
+          <div class="risk-symbol grid h-[52px] w-[52px] shrink-0 place-items-center rounded-[14px] bg-[#ffb454]/[.13] text-[25px] text-[#ffb454]" id="riskSymbol">⚠</div>
+          <div>
+            <span class="security-label text-[9px] tracking-[1.3px] text-[#39d5ff]">MESSAGE RISK ASSESSMENT</span>
+            <h2 id="riskTitle" class="mt-[7px] text-base font-bold max-[450px]:text-[13px]">Suspicious Message</h2>
+            <p id="riskDescription" class="mt-[7px] text-[11px] leading-[1.7] text-[#a6b1c7]">This message contains warning signs commonly associated with online scams.</p>
+          </div>
+        </div>
+        <div class="risk-level min-w-[115px] text-right max-[700px]:pl-[68px] max-[700px]:text-left max-[450px]:pl-0">
+          <span class="block text-[9px] tracking-[1px] text-[#a6b1c7]">RISK LEVEL</span>
+          <strong class="mt-[7px] block text-xl font-bold text-[#ffb454]">MEDIUM</strong>
+          <small class="mt-[5px] block text-[9px] text-[#a6b1c7]">Example assessment</small>
+        </div>
+      </div>
+
+      <div class="result-grid mt-[18px] grid grid-cols-2 gap-[17px] max-[700px]:grid-cols-1">
+        <div class="result-panel min-w-0 rounded-[17px] border border-white/[.09] glass p-[23px] max-[450px]:p-4">
+          <div class="result-heading mb-5 flex items-center gap-3">
+            <div class="result-title-icon grid h-[39px] w-[39px] shrink-0 place-items-center rounded-[11px] bg-[#548eff]/[.13] text-lg font-bold text-[#8bbaff]">Aa</div>
+            <div><h3 class="text-[13px] font-bold">Suspicious Words</h3><p class="mt-1 text-[10px] text-[#a6b1c7]">Potential warning phrases</p></div>
+          </div>
+          <div class="detected-words flex flex-wrap gap-[9px]" id="indicatorList"><span class="word-tag">Congratulations</span><span class="word-tag">Won a prize</span><span class="word-tag">Immediately</span><span class="word-tag">Claim reward</span></div>
+          <p class="explanation mt-5 text-[11px] leading-[1.9] text-[#a6b1c7]">These phrases may create excitement or urgency to pressure users into taking action. Context is important; these words alone do not prove a scam.</p>
+        </div>
+
+        <div class="result-panel min-w-0 rounded-[17px] border border-white/[.09] glass p-[23px] max-[450px]:p-4">
+          <div class="result-heading mb-5 flex items-center gap-3">
+            <div class="result-title-icon grid h-[39px] w-[39px] shrink-0 place-items-center rounded-[11px] bg-[#548eff]/[.13] text-lg font-bold text-[#8bbaff]">↗</div>
+            <div><h3 class="text-[13px] font-bold">Link Analysis</h3><p class="mt-1 text-[10px] text-[#a6b1c7]">Links detected in the message</p></div>
+          </div>
+          <div class="link-result">
+            <div class="link-status">!</div>
+            <div><strong>Suspicious Link</strong><small>Example link needs verification</small></div>
+            <span class="result-badge warning">Review</span>
+          </div>
+          <p class="explanation mt-5 text-[11px] leading-[1.9] text-[#a6b1c7]">A message containing an unexpected reward link should be verified before opening it.</p>
+        </div>
+      </div>
+
+      <!-- upgraded -->
+
+<!-- CyberAlert: Smart Scam Explanation -->
+<section id="smartScamExplanation" class="mt-6 rounded-2xl border border-cyan-400/20 bg-[#0d1425] p-5 md:p-6 shadow-xl">
+  <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+    <div>
+      <div class="mb-2 flex items-center gap-2">
+        <span class="rounded-full bg-cyan-400/10 px-3 py-1 text-xs font-semibold text-cyan-300">
+          SMART ANALYSIS
+        </span>
+        <span class="text-xs text-slate-500">CYBERALERT MODULE 01</span>
+      </div>
+      <h2 class="text-xl font-bold text-white">Understand the Threat</h2>
+      <p class="mt-1 text-sm text-slate-400">
+        Discover the warning signs behind a suspicious message.
+      </p>
+    </div>
+
+    <button
+      id="openScamExplanationBtn"
+      type="button"
+      class="rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-cyan-900/20 transition hover:scale-[1.02] hover:brightness-110"
+    >
+      Explain Message →
+    </button>
+  </div>
+</section>
+
+<!-- Explanation Modal -->
+<div
+  id="scamExplanationModal"
+  class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="scamExplanationTitle"
+>
+  <div class="w-full max-w-2xl overflow-hidden rounded-2xl border border-cyan-400/20 bg-[#0b1220] shadow-2xl">
+    <div class="flex items-center justify-between border-b border-white/10 p-5">
+      <div>
+        <p class="text-xs font-semibold tracking-widest text-cyan-400">CYBERALERT INTELLIGENCE</p>
+        <h3 id="scamExplanationTitle" class="mt-1 text-xl font-bold text-white">
+          Scam Explanation
+        </h3>
+      </div>
+      <button
+        id="closeScamExplanationBtn"
+        type="button"
+        class="rounded-lg px-3 py-2 text-xl text-slate-400 hover:bg-white/10 hover:text-white"
+        aria-label="Close explanation"
+      >×</button>
+    </div>
+
+    <div class="space-y-4 p-5">
+      <label for="explanationMessageInput" class="block text-sm font-medium text-slate-300">
+        Message to explain
+      </label>
+
+      <textarea
+        id="explanationMessageInput"
+        rows="4"
+        placeholder="Paste the message you want CyberAlert to explain..."
+        class="w-full resize-y rounded-xl border border-white/10 bg-[#111b2e] p-4 text-sm text-white outline-none placeholder:text-slate-500 focus:border-cyan-400"
+      ></textarea>
+
+      <button
+        id="analyzeExplanationBtn"
+        type="button"
+        class="w-full rounded-xl bg-cyan-500 px-5 py-3 font-bold text-[#06111c] transition hover:bg-cyan-400"
+      >
+        Analyse Warning Signs
+      </button>
+
+      <div id="scamExplanationOutput" class="hidden rounded-xl border border-white/10 bg-white/[.03] p-4">
+        <div class="mb-3 flex items-center justify-between gap-3">
+          <h4 class="font-semibold text-white">Analysis Report</h4>
+          <span id="explanationRiskBadge" class="rounded-full px-3 py-1 text-xs font-bold"></span>
+        </div>
+
+        <p id="explanationSummary" class="mb-4 text-sm leading-6 text-slate-300"></p>
+
+        <h5 class="mb-2 text-sm font-semibold text-cyan-300">Detected warning signs</h5>
+        <ul id="explanationReasons" class="space-y-2 text-sm text-slate-300"></ul>
+
+        <div class="mt-4 rounded-lg border border-amber-400/20 bg-amber-400/5 p-3">
+          <p class="text-xs font-semibold text-amber-300">SAFETY ADVICE</p>
+          <p id="explanationAdvice" class="mt-1 text-sm text-slate-300"></p>
+        </div>
+      </div>
+
+      <p class="text-xs text-slate-500">
+        This is a local rule-based demonstration, not a guarantee that a message is safe or fraudulent.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+      <div class="result-panel why-panel mt-[18px] rounded-[17px] border border-white/[.09] glass p-[23px] max-[450px]:p-4">
+        <div class="result-heading mb-5 flex items-center gap-3">
+          <div class="result-title-icon grid h-[39px] w-[39px] shrink-0 place-items-center rounded-[11px] bg-[#548eff]/[.13] text-lg font-bold text-[#8bbaff]">?</div>
+          <div><h3 class="text-[13px] font-bold">Why Is This Message Suspicious?</h3><p class="mt-1 text-[10px] text-[#a6b1c7]">Simple explanation of detected warning signs</p></div>
+        </div>
+        <div class="reason-list flex flex-col gap-[19px]">
+            <div class="reason-item flex gap-3.5"><span class="reason-number grid h-[33px] min-w-[33px] place-items-center rounded-[9px] bg-[#588bff]/[.12] text-[10px] font-bold text-[#8ab7ff]">01</span><div><strong class="text-xs">Unexpected Prize Claim</strong><p class="mt-1.5 text-[11px] leading-[1.8] text-[#a6b1c7]">Unexpected prize notifications can be used to attract attention and encourage users to click unknown links.</p></div></div>
+            <div class="reason-item flex gap-3.5"><span class="reason-number grid h-[33px] min-w-[33px] place-items-center rounded-[9px] bg-[#588bff]/[.12] text-[10px] font-bold text-[#8ab7ff]">02</span><div><strong class="text-xs">Urgent Language</strong><p class="mt-1.5 text-[11px] leading-[1.8] text-[#a6b1c7]">Words such as "immediately" can pressure people into acting without checking the information.</p></div></div>
+            <div class="reason-item flex gap-3.5"><span class="reason-number grid h-[33px] min-w-[33px] place-items-center rounded-[9px] bg-[#588bff]/[.12] text-[10px] font-bold text-[#8ab7ff]">03</span><div><strong class="text-xs">Unverified Link</strong><p class="mt-1.5 text-[11px] leading-[1.8] text-[#a6b1c7]">The destination of the link has not been independently verified.</p></div></div>
+            </div>
+      </div>
+
+      <div class="recommendation-panel mt-[18px] rounded-[17px] border border-[#36d99a]/15 bg-gradient-to-r from-[#36d99a]/[.07] to-white/[.025] p-[23px] backdrop-blur-[18px] max-[450px]:p-4">
+        <div class="recommendation-heading mb-[22px] flex items-center gap-[13px]">
+          <div class="grid h-[43px] w-[43px] shrink-0 place-items-center rounded-xl bg-[#ffc150]/[.12] text-[21px]">💡</div>
+          <div><h2 class="text-sm font-bold">What Should You Do Next?</h2><p class="mt-1.5 text-[10px] text-[#a6b1c7]">Recommended actions to stay protected</p></div>
+        </div>
+        <div class="recommendation-list grid grid-cols-2 gap-4 max-[700px]:grid-cols-1" id="recommendationList">
+                <div class="recommendation-item"><span>✓</span><p>Do not click the suspicious link.</p></div>
+                <div class="recommendation-item"><span>✓</span><p>Do not share your password, OTP or bank details.</p></div>
+                <div class="recommendation-item"><span>✓</span><p>Verify the sender using an official communication channel.</p></div>
+                <div class="recommendation-item"><span>✓</span><p>Report the message if you confirm it is fraudulent.</p></div>
+                </div>
+        <div class="recommendation-footer mt-[23px] border-t border-white/[.09] pt-[15px] text-[11px] text-[#9bdac0]"><span>🛡️</span> Think Before You Click. Your Safety Matters.</div>
+      </div>
+    </section>
+
+    
+    <footer class="mt-[35px] flex justify-between gap-3 border-t border-white/[.09] pt-5 text-[9px] text-[#68748c] max-[450px]:flex-col">
+      <p>© 2026 Cyber Security Spoiler Alert.</p>
+      <p>Stay Alert. Stay Protected. 🛡️</p>
+    </footer>
+  </div>
+</main>
+</div>
+
+<!-- SweetAlert2 -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="../js/common.js"></script>
+<script src="../js/message.js"></script>
+</body>
+</html>

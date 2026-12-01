@@ -1,0 +1,13 @@
+/* assets/css/qr.css
+   Only what Tailwind can't do + elements qrscan.js may create dynamically. */
+
+@keyframes qrscan { 0%,100% { transform: translateY(-26px); opacity: .4; } 50% { transform: translateY(26px); opacity: 1; } }
+
+/* Live camera video / canvas created by qrscan.js */
+.qr-camera-preview video, .qr-camera-preview canvas { display: block; width: 100%; max-height: 320px; object-fit: cover; }
+
+/* SweetAlert dark theme */
+.cyberalert-swal-popup { border: 1px solid rgba(255,255,255,.10); border-radius: 16px; box-shadow: 0 15px 50px rgba(0,0,0,.45); backdrop-filter: blur(15px); }
+.cyberalert-swal-title { font-weight: 700; letter-spacing: .3px; }
+.cyberalert-swal-button { border-radius: 8px !important; font-weight: 600 !important; padding: 10px 25px !important; }
+.swal2-icon { margin-top: 20px; }

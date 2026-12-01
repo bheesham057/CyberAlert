@@ -1,0 +1,5 @@
+/* assets/css/phone.css
+   Only what Tailwind can't do. Everything else is utility classes in phone.html. */
+
+/* phoneChecker.js toggles the hidden attribute; keep it winning over display utilities */
+[hidden] { display: none !important; }

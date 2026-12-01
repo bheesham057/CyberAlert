@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<title>Security Learning | CyberAlert</title>
+
+<link rel="stylesheet" href="assets/css/tailwind.css">
+<link rel="stylesheet" href="assets/css/dashboard-extras.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen overflow-x-hidden font-['Inter',sans-serif] text-[#f1f5ff]">
+<div class="flex min-h-screen">
+
+<!-- SIDEBAR -->
+<aside class="fixed inset-y-0 left-0 z-10 flex w-[255px] min-w-[255px] flex-col border-r border-white/[.09] bg-[#0a0e1d]/80 px-[18px] py-[27px] backdrop-blur-[22px] max-[1100px]:w-[215px] max-[1100px]:min-w-[215px] max-[700px]:w-[68px] max-[700px]:min-w-[68px] max-[700px]:px-2.5 max-[700px]:py-5">
+  <div class="mb-[42px] flex items-center gap-3 px-[7px] max-[700px]:justify-center max-[700px]:px-0">
+    <div class="grid h-[43px] w-[43px] min-w-[43px] place-items-center rounded-[13px] bg-gradient-to-br from-[#286de7] to-[#884ce9] text-[22px] shadow-[0_0_25px_rgba(76,117,255,.3)]">🛡</div>
+    <div class="max-[700px]:hidden">
+      <h2 class="text-lg font-extrabold tracking-[-0.5px]">Cyber<span class="text-[#39d5ff]">Alert</span></h2>
+      <small class="mt-1 block text-[9px] tracking-[2px] text-[#8993aa]">SPOILER ALERT</small>
+    </div>
+  </div>
+  <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">MAIN MENU</div>
+  <nav class="flex flex-col gap-1.5">
+        <a href="index.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌂</span><span class="max-[700px]:hidden">Dashboard</span></a>
+        <a href="assets/scanners/message.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌕</span><span class="max-[700px]:hidden">Message Scanner</span></a>
+        <a href="assets/scanners/website.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◎</span><span class="max-[700px]:hidden">Website Scanner</span></a>
+        <a href="assets/scanners/qr.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">▦</span><span class="max-[700px]:hidden">QR Scanner</span></a>
+        <a href="assets/scanners/phone.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">♧</span><span class="max-[700px]:hidden">Phone Checker</span></a>
+        <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden mt-7">TOOLS &amp; MORE</div>
+        <a href="securitylearn.html" class="flex items-center gap-[13px] rounded-[10px] border border-[#5d8bff]/[.22] bg-gradient-to-r from-[#417eff]/[.23] to-[#7353e0]/[.12] px-[13px] py-3 text-xs font-medium text-white shadow-[inset_3px_0_0_#5795ff] transition duration-300 max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◈</span><span class="max-[700px]:hidden">Security Learning</span></a>
+        <a href="assets/scanners/history.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◷</span><span class="max-[700px]:hidden">Scan History</span></a>
+        <a href="../../about.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">ⓘ</span><span class="max-[700px]:hidden">About CyberAlert</span></a>
+        <a href="hardware.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌘</span><span class="max-[700px]:hidden">Hardware Monitor</span></a>
+        </nav>
+  <div class="mt-auto max-[700px]:hidden">
+    <div class="rounded-[13px] border border-white/[.09] bg-gradient-to-br from-[#456bbe]/15 to-[#774db7]/10 p-4">
+      <div class="mb-[9px] text-xl">💡</div>
+      <h4 class="mb-[7px] text-xs">Cyber Safety Tip</h4>
+      <p class="text-[10px] leading-[1.7] text-[#8993aa]">Never share your OTP or password with anyone.</p>
+    </div>
+    <div class="mt-[23px] px-1 text-[10px] text-[#66718a]"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Interface v1.0</div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="ml-[255px] w-[calc(100%-255px)] min-w-0 max-[1100px]:ml-[215px] max-[1100px]:w-[calc(100%-215px)] max-[700px]:ml-[68px] max-[700px]:w-[calc(100%-68px)]">
+
+  <header class="sticky top-0 z-[5] flex h-[77px] items-center justify-between border-b border-white/[.09] bg-[#0a0e1d]/35 px-[35px] backdrop-blur-[15px] max-[700px]:h-[65px] max-[700px]:px-[15px]">
+    <div class="text-xs text-[#8993aa]"><span>Pages</span><span class="px-[9px] text-[#53617b]">/</span><strong class="text-[#f1f5ff]">Security Learning</strong></div>
+    <div class="flex items-center gap-7 max-[700px]:gap-2.5">
+      <div class="text-[11px] text-[#b8c3d8]"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#fbbf24] shadow-[0_0_10px_rgba(251,191,36,.7)]"></span>Coming Soon</div>
+      <div class="flex items-center gap-2.5">
+        <div class="grid h-[37px] w-[37px] place-items-center rounded-full bg-gradient-to-br from-[#387de9] to-[#8953dc] font-bold">G</div>
+        <div class="max-[700px]:hidden"><strong class="block text-[11px]">Guest User</strong><small class="mt-1 block text-[9px] text-[#8993aa]">Security Dashboard</small></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-[1550px] animate-[fadeUp_.5s_ease_both] px-[35px] py-8 max-[1100px]:px-[22px] max-[1100px]:py-[25px] max-[700px]:px-3.5 max-[700px]:py-5">
+
+    <!-- INTRO -->
+    <section class="sl-intro mb-[30px] flex items-center justify-between gap-5 rounded-[18px] border border-white/[.09] bg-gradient-to-r from-[#1e40af]/20 to-[#5b21b6]/[.13] p-7 backdrop-blur-[18px] max-[700px]:p-5">
+      <div>
+        <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">SECURITY LEARNING CENTER</span>
+        <h1 class="my-3 text-[clamp(25px,3vw,36px)] font-bold leading-[1.25]">Learn to Spot Scams <span class="text-[#60a5fa]">Early.</span></h1>
+        <p class="max-w-[650px] text-[13px] leading-[1.8] text-[#a6b1c7]">Short, practical guides on phishing, fake websites, QR code scams, and phone fraud, so you can recognize warning signs before they cost you.</p>
+      </div>
+      <div class="grid h-[100px] w-[100px] shrink-0 place-items-center rounded-[25px] border border-[#60a5fa]/20 bg-[#3b82f6]/[.13] text-[43px] text-[#60a5fa] max-[700px]:h-[65px] max-[700px]:w-[65px] max-[700px]:text-[28px] max-[450px]:hidden">◈</div>
+    </section>
+
+    <!-- COMING SOON NOTICE -->
+    <section class="sl-notice">
+      <div class="flex gap-4 rounded-[17px] border border-[#fbbf24]/25 bg-gradient-to-r from-[#fbbf24]/10 to-white/[.025] p-5 backdrop-blur-[18px] max-[450px]:flex-col max-[450px]:p-[17px]">
+        <div class="grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[13px] bg-[#fbbf24]/[.13] text-[22px] text-[#fbbf24]">⏳</div>
+        <div class="min-w-0">
+          <span class="text-[9px] font-bold tracking-[1.3px] text-[#fbbf24]">COMING SOON</span>
+          <h2 class="mt-1.5 text-base font-bold">Full Lessons Are Being Prepared</h2>
+          <p class="mt-2 text-xs leading-[1.8] text-[#a6b1c7]">The lessons below are not available yet. The basic safety checklist further down can be used right now.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPICS -->
+    <section class="sl-topics-section mt-[35px]">
+      <div class="sl-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">01 / LEARNING TOPICS</span><h2 class="my-2 text-[19px] font-bold">What You Will Learn</h2><p class="text-xs text-[#a6b1c7]">Common threats explained in plain language.</p></div>
+        <span class="shrink-0 rounded-[7px] bg-[#22d3ee]/[.08] px-[11px] py-2 text-[9px] tracking-[1px] text-[#22d3ee]">6 TOPICS</span>
+      </div>
+
+      <div class="sl-topics-grid grid grid-cols-3 gap-[15px] max-[1100px]:grid-cols-2 max-[700px]:grid-cols-1">
+
+        <article class="sl-topic-card flex flex-col rounded-[17px] border border-white/[.09] glass p-[22px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30">
+          <div class="grid h-[46px] w-[46px] place-items-center rounded-[13px] bg-[#3b82f6]/[.12] text-[22px]">✉</div>
+          <h3 class="mt-4 text-sm font-bold">Phishing Messages</h3>
+          <p class="mt-2 flex-1 text-[11px] leading-[1.7] text-[#a6b1c7]">Fake emails and texts that pressure you to click a link or share details.</p>
+          <div class="mt-4 flex items-center justify-between text-[10px] text-[#a6b1c7]"><span>Beginner</span><span class="rounded-md border border-[#fbbf24]/25 bg-[#fbbf24]/[.08] px-2 py-1 text-[9px] font-bold tracking-[1px] text-[#fbbf24]">SOON</span></div>
+        </article>
+
+        <article class="sl-topic-card flex flex-col rounded-[17px] border border-white/[.09] glass p-[22px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30">
+          <div class="grid h-[46px] w-[46px] place-items-center rounded-[13px] bg-[#3b82f6]/[.12] text-[22px]">🌐</div>
+          <h3 class="mt-4 text-sm font-bold">Fake Websites</h3>
+          <p class="mt-2 flex-1 text-[11px] leading-[1.7] text-[#a6b1c7]">How look-alike domains and copied login pages try to steal your credentials.</p>
+          <div class="mt-4 flex items-center justify-between text-[10px] text-[#a6b1c7]"><span>Beginner</span><span class="rounded-md border border-[#fbbf24]/25 bg-[#fbbf24]/[.08] px-2 py-1 text-[9px] font-bold tracking-[1px] text-[#fbbf24]">SOON</span></div>
+        </article>
+
+        <article class="sl-topic-card flex flex-col rounded-[17px] border border-white/[.09] glass p-[22px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30">
+          <div class="grid h-[46px] w-[46px] place-items-center rounded-[13px] bg-[#3b82f6]/[.12] text-[22px]">▦</div>
+          <h3 class="mt-4 text-sm font-bold">QR Code Scams</h3>
+          <p class="mt-2 flex-1 text-[11px] leading-[1.7] text-[#a6b1c7]">Why a QR code can hide a harmful link, and what to check before opening it.</p>
+          <div class="mt-4 flex items-center justify-between text-[10px] text-[#a6b1c7]"><span>Beginner</span><span class="rounded-md border border-[#fbbf24]/25 bg-[#fbbf24]/[.08] px-2 py-1 text-[9px] font-bold tracking-[1px] text-[#fbbf24]">SOON</span></div>
+        </article>
+
+        <article class="sl-topic-card flex flex-col rounded-[17px] border border-white/[.09] glass p-[22px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30">
+          <div class="grid h-[46px] w-[46px] place-items-center rounded-[13px] bg-[#3b82f6]/[.12] text-[22px]">☎</div>
+          <h3 class="mt-4 text-sm font-bold">Phone Call Fraud</h3>
+          <p class="mt-2 flex-1 text-[11px] leading-[1.7] text-[#a6b1c7]">Spoofed caller ID, fake bank or courier calls, and how to verify a caller.</p>
+          <div class="mt-4 flex items-center justify-between text-[10px] text-[#a6b1c7]"><span>Intermediate</span><span class="rounded-md border border-[#fbbf24]/25 bg-[#fbbf24]/[.08] px-2 py-1 text-[9px] font-bold tracking-[1px] text-[#fbbf24]">SOON</span></div>
+        </article>
+
+        <article class="sl-topic-card flex flex-col rounded-[17px] border border-white/[.09] glass p-[22px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30">
+          <div class="grid h-[46px] w-[46px] place-items-center rounded-[13px] bg-[#3b82f6]/[.12] text-[22px]">🔑</div>
+          <h3 class="mt-4 text-sm font-bold">Passwords &amp; OTPs</h3>
+          <p class="mt-2 flex-1 text-[11px] leading-[1.7] text-[#a6b1c7]">Strong, unique passwords, two-step verification, and why codes are never shared.</p>
+          <div class="mt-4 flex items-center justify-between text-[10px] text-[#a6b1c7]"><span>Beginner</span><span class="rounded-md border border-[#fbbf24]/25 bg-[#fbbf24]/[.08] px-2 py-1 text-[9px] font-bold tracking-[1px] text-[#fbbf24]">SOON</span></div>
+        </article>
+
+        <article class="sl-topic-card flex flex-col rounded-[17px] border border-white/[.09] glass p-[22px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30">
+          <div class="grid h-[46px] w-[46px] place-items-center rounded-[13px] bg-[#3b82f6]/[.12] text-[22px]">📶</div>
+          <h3 class="mt-4 text-sm font-bold">Safe Public Wi-Fi</h3>
+          <p class="mt-2 flex-1 text-[11px] leading-[1.7] text-[#a6b1c7]">Risks of open networks and simple habits that reduce them.</p>
+          <div class="mt-4 flex items-center justify-between text-[10px] text-[#a6b1c7]"><span>Intermediate</span><span class="rounded-md border border-[#fbbf24]/25 bg-[#fbbf24]/[.08] px-2 py-1 text-[9px] font-bold tracking-[1px] text-[#fbbf24]">SOON</span></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CHECKLIST -->
+    <section class="sl-checklist-section mt-[35px]">
+      <div class="sl-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">02 / QUICK CHECKLIST</span><h2 class="my-2 text-[19px] font-bold">Basic Safety Habits</h2><p class="text-xs text-[#a6b1c7]">Useful before any lesson is ready.</p></div>
+      </div>
+
+      <div class="sl-checklist-card rounded-[17px] border border-white/[.09] glass p-[22px] max-[450px]:p-[17px]">
+        <div class="grid grid-cols-2 gap-3 max-[700px]:grid-cols-1">
+          <div class="sl-check-item flex items-start gap-3 rounded-[10px] bg-white/[.025] p-3.5"><span class="text-sm font-bold text-[#36d99a]">✓</span><p class="text-[11px] leading-[1.7] text-[#b7c4d9]">Do not open links from unexpected messages. Go to the official website yourself.</p></div>
+          <div class="sl-check-item flex items-start gap-3 rounded-[10px] bg-white/[.025] p-3.5"><span class="text-sm font-bold text-[#36d99a]">✓</span><p class="text-[11px] leading-[1.7] text-[#b7c4d9]">Never share OTPs, PINs, or passwords with anyone, including people claiming to be support staff.</p></div>
+          <div class="sl-check-item flex items-start gap-3 rounded-[10px] bg-white/[.025] p-3.5"><span class="text-sm font-bold text-[#36d99a]">✓</span><p class="text-[11px] leading-[1.7] text-[#b7c4d9]">Check the domain spelling carefully before signing in to any account.</p></div>
+          <div class="sl-check-item flex items-start gap-3 rounded-[10px] bg-white/[.025] p-3.5"><span class="text-sm font-bold text-[#36d99a]">✓</span><p class="text-[11px] leading-[1.7] text-[#b7c4d9]">Use a different password for each account and turn on two-step verification.</p></div>
+          <div class="sl-check-item flex items-start gap-3 rounded-[10px] bg-white/[.025] p-3.5"><span class="text-sm font-bold text-[#36d99a]">✓</span><p class="text-[11px] leading-[1.7] text-[#b7c4d9]">Be suspicious of urgency, threats, or prizes. Scammers rely on pressure.</p></div>
+          <div class="sl-check-item flex items-start gap-3 rounded-[10px] bg-white/[.025] p-3.5"><span class="text-sm font-bold text-[#36d99a]">✓</span><p class="text-[11px] leading-[1.7] text-[#b7c4d9]">Confirm unknown callers through an official number, not the one that called you.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRACTICE WITH TOOLS -->
+    <section class="sl-tools-section mt-[35px]">
+      <div class="sl-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">03 / PRACTICE</span><h2 class="my-2 text-[19px] font-bold">Try the Scanners</h2><p class="text-xs text-[#a6b1c7]">Apply what you learn with CyberAlert's tools.</p></div>
+      </div>
+
+      <div class="grid grid-cols-4 gap-3 max-[1100px]:grid-cols-2 max-[450px]:grid-cols-1">
+        <a href="assets/scanners/message.html" class="sl-tool-link flex items-center gap-3 rounded-[17px] border border-white/[.09] glass p-[17px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30"><span class="text-xl text-[#22d3ee]">⌕</span><div><h3 class="text-xs font-bold">Message Scanner</h3><p class="mt-1 text-[10px] text-[#a6b1c7]">Check suspicious texts</p></div></a>
+        <a href="assets/scanners/website.html" class="sl-tool-link flex items-center gap-3 rounded-[17px] border border-white/[.09] glass p-[17px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30"><span class="text-xl text-[#22d3ee]">◎</span><div><h3 class="text-xs font-bold">Website Scanner</h3><p class="mt-1 text-[10px] text-[#a6b1c7]">Inspect a link</p></div></a>
+        <a href="assets/scanners/qr.html" class="sl-tool-link flex items-center gap-3 rounded-[17px] border border-white/[.09] glass p-[17px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30"><span class="text-xl text-[#22d3ee]">▦</span><div><h3 class="text-xs font-bold">QR Scanner</h3><p class="mt-1 text-[10px] text-[#a6b1c7]">Decode a QR code</p></div></a>
+        <a href="assets/scanners/phone.html" class="sl-tool-link flex items-center gap-3 rounded-[17px] border border-white/[.09] glass p-[17px] transition duration-300 hover:-translate-y-0.5 hover:border-[#60a5fa]/30"><span class="text-xl text-[#22d3ee]">♧</span><div><h3 class="text-xs font-bold">Phone Checker</h3><p class="mt-1 text-[10px] text-[#a6b1c7]">Review a number</p></div></a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="sl-footer mt-[35px] flex justify-between gap-3 border-t border-white/[.09] pt-5 text-[10px] text-[#68748c] max-[450px]:flex-col">
+      <p>© 2026 Cyber Security Spoiler Alert.</p><p class="text-[#22d3ee]">Stay Alert. Stay Protected. 🛡️</p>
+    </footer>
+  </div>
+</main>
+</div>
+
+<script src="assets/js/common.js"></script>
+</body>
+</html>

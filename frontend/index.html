@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<title>Cyber Security Spoiler Alert</title>
+
+<!-- TAILWIND (compiled) -->
+<link rel="stylesheet" href="assets/css/tailwind.css">
+<!-- Only what Tailwind can't do: body bg, scrollbar, swal, keyframes, JS-rendered classes -->
+<link rel="stylesheet" href="assets/css/dashboard-extras.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen overflow-x-hidden font-['Inter',sans-serif] text-[#f1f5ff]">
+
+<div class="flex min-h-screen">
+
+<!-- SIDEBAR -->
+<aside class="fixed inset-y-0 left-0 z-10 flex w-[255px] min-w-[255px] flex-col border-r border-white/[.09] bg-[#0a0e1d]/80 px-[18px] py-[27px] backdrop-blur-[22px] max-[1100px]:w-[215px] max-[1100px]:min-w-[215px] max-[700px]:w-[68px] max-[700px]:min-w-[68px] max-[700px]:px-2.5 max-[700px]:py-5">
+
+  <div class="mb-[42px] flex items-center gap-3 px-[7px] max-[700px]:justify-center max-[700px]:px-0">
+    <div class="grid h-[43px] w-[43px] min-w-[43px] place-items-center rounded-[13px] bg-gradient-to-br from-[#286de7] to-[#884ce9] text-[22px] shadow-[0_0_25px_rgba(76,117,255,.3)]">🛡</div>
+    <div class="max-[700px]:hidden">
+      <h2 class="text-lg font-extrabold tracking-[-0.5px]">Cyber<span class="text-[#39d5ff]">Alert</span></h2>
+      <small class="mt-1 block text-[9px] tracking-[2px] text-[#8993aa]">SPOILER ALERT</small>
+    </div>
+  </div>
+
+  <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">MAIN MENU</div>
+
+  <nav class="flex flex-col gap-1.5">
+    <a href="index.html" class="flex items-center gap-[13px] rounded-[10px] border border-[#5d8bff]/[.22] bg-gradient-to-r from-[#417eff]/[.23] to-[#7353e0]/[.12] px-[13px] py-3 text-xs font-medium text-white shadow-[inset_3px_0_0_#5795ff] transition duration-300 max-[700px]:justify-center max-[700px]:px-[5px]">
+      <span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌂</span><span class="max-[700px]:hidden">Dashboard</span>
+    </a>
+    <a href="assets/scanners/message.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]">
+      <span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌕</span><span class="max-[700px]:hidden">Message Scanner</span>
+    </a>
+    <a href="assets/scanners/website.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]">
+      <span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◎</span><span class="max-[700px]:hidden">Website Scanner</span>
+    </a>
+    <a href="assets/scanners/qr.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]">
+      <span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">▦</span><span class="max-[700px]:hidden">QR Scanner</span>
+    </a>
+    <a href="assets/scanners/phone.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]">
+      <span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">♧</span><span class="max-[700px]:hidden">Phone Checker</span>
+    </a>
+
+    <div class="mb-3 mt-7 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">TOOLS &amp; MORE</div>
+
+    <a href="securitylearn.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]">
+      <span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◈</span><span class="max-[700px]:hidden">Security Learning</span>
+    </a>
+
+    <a href="assets/scanners/history.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]">
+      <span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◷</span><span class="max-[700px]:hidden">Scan History</span>
+    </a>
+    
+    <a href="about.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]">
+      <span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">ⓘ</span><span class="max-[700px]:hidden">About CyberAlert</span>
+    </a>
+
+    <a href="hardware.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]">
+      <span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌘</span><span class="max-[700px]:hidden">Hardware Monitor</span>
+    </a>
+  </nav>
+
+  <div class="mt-auto max-[700px]:hidden">
+    <div class="rounded-[13px] border border-white/[.09] bg-gradient-to-br from-[#456bbe]/15 to-[#774db7]/10 p-4">
+      <div class="mb-[9px] text-xl">💡</div>
+      <h4 class="mb-[7px] text-xs">Cyber Safety Tip</h4>
+      <p class="text-[10px] leading-[1.7] text-[#8993aa]">Never click suspicious links from unknown senders.</p>
+    </div>
+    <div class="mt-[23px] px-1 text-[10px] text-[#66718a]">
+      <span class="status-dot mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Interface v1.0
+    </div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="ml-[255px] w-[calc(100%-255px)] min-w-0 max-[1100px]:ml-[215px] max-[1100px]:w-[calc(100%-215px)] max-[700px]:ml-[68px] max-[700px]:w-[calc(100%-68px)]">
+
+  <header class="sticky top-0 z-[5] flex h-[77px] items-center justify-between border-b border-white/[.09] bg-[#0a0e1d]/35 px-[35px] backdrop-blur-[15px] max-[700px]:h-[65px] max-[700px]:px-[15px]">
+    <div class="text-xs text-[#8993aa]">
+      <span>Pages</span><span class="px-[9px] text-[#53617b]">/</span><strong class="text-[#f1f5ff]">Dashboard</strong>
+    </div>
+    <div class="flex items-center gap-7 max-[700px]:gap-2.5">
+      <div class="text-[11px] text-[#b8c3d8] max-[700px]:hidden">
+        <span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Ready
+      </div>
+      <div class="flex items-center gap-2.5">
+        <div class="grid h-[37px] w-[37px] place-items-center rounded-full bg-gradient-to-br from-[#387de9] to-[#8953dc] font-bold">G</div>
+        <div class="max-[700px]:hidden">
+          <strong class="block text-[11px]">Guest User</strong>
+          <small class="mt-1 block text-[9px] text-[#8993aa]">Security Dashboard</small>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-[1550px] px-[35px] py-8 max-[1100px]:px-[22px] max-[1100px]:py-[25px] max-[700px]:px-3.5 max-[700px]:py-5">
+
+    <!-- WELCOME -->
+    <section class="relative flex min-h-[175px] animate-[fadeUp_.7s_ease_both] items-center justify-between overflow-hidden rounded-[20px] border border-[#5b81ff]/[.19] bg-[radial-gradient(circle_at_85%_50%,rgba(71,107,239,.23),transparent_35%),linear-gradient(115deg,#131d39,#15152e)] px-[35px] py-[29px] max-[700px]:min-h-[160px] max-[700px]:px-[18px] max-[700px]:py-[23px] max-[450px]:min-h-[145px]">
+      <div>
+        <span class="text-[9px] font-bold tracking-[2px] text-[#39d5ff]">YOUR DIGITAL SAFETY CENTER</span>
+        <h1 class="mt-[13px] text-[clamp(23px,3vw,31px)] font-bold tracking-[-1px] max-[700px]:text-[21px]">Welcome back, <span class="bg-gradient-to-r from-[#55caff] to-[#aa85ff] bg-clip-text text-transparent">Explorer!</span> 👋</h1>
+        <p class="mt-2.5 text-xs leading-[1.7] text-[#a6b1ca] max-[700px]:text-[10px]">Stay aware. Stay protected. Monitor your digital security from one place.</p>
+      </div>
+      <div class="mr-[35px] max-[700px]:mr-0 max-[450px]:hidden">
+        <div class="grid h-[110px] w-[110px] animate-[floating_4s_ease-in-out_infinite] place-items-center rounded-full border border-[#6493ff]/30 bg-[#5e84ff]/[.12] shadow-[0_0_35px_rgba(81,117,255,.18),inset_0_0_30px_rgba(105,120,255,.1)] max-[700px]:h-[65px] max-[700px]:w-[65px]">
+          <div class="text-[45px] max-[700px]:text-[29px]">🛡️</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECURITY STATUS -->
+    <section class="mt-8">
+      <div class="mb-[17px] flex items-center justify-between">
+        <div>
+          <h2 class="text-base font-bold max-[700px]:text-sm">Overall Security Status</h2>
+          <p class="mt-1.5 text-[10px] text-[#8993aa]">Your cybersecurity overview</p>
+        </div>
+        <span class="rounded-full border border-[#36d99a]/[.17] bg-[#36d99a]/[.08] px-[11px] py-2 text-[9px] tracking-[1px] text-[#36d99a] max-[450px]:px-2 max-[450px]:py-1.5 max-[450px]:text-[7px]">
+          <span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>DEMO STATUS
+        </span>
+      </div>
+
+      <div class="flex items-center justify-between gap-5 rounded-[17px] border border-white/[.09] bg-gradient-to-r from-[#3a6acb]/[.13] to-white/[.035] px-[25px] py-[23px] backdrop-blur-[20px] max-[700px]:flex-col max-[700px]:items-start">
+        <div class="flex items-center gap-[17px]">
+          <div class="grid h-[53px] w-[53px] shrink-0 place-items-center rounded-[14px] bg-[#4582ff]/[.14] text-[26px]">🛡️</div>
+          <div>
+            <span class="text-[9px] tracking-[1.3px] text-[#39d5ff]">CURRENT SYSTEM STATUS</span>
+            <h2 id="securityStatusTitle" class="mt-[7px] text-base font-bold">Protection Dashboard Active</h2>
+            <p id="securityStatusDescription" class="mt-[7px] text-[10px] leading-[1.6] text-[#8993aa]">Your security monitoring interface is ready. Scan results will appear here.</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-[13px] max-[700px]:ml-[3px]">
+          <div class="relative h-[63px] w-[63px] shrink-0">
+            <svg viewBox="0 0 64 64" class="h-full w-full -rotate-90">
+              <circle cx="32" cy="32" r="28" fill="none" stroke="rgba(130,146,175,.25)" stroke-width="4"/>
+              <circle id="scoreRing" cx="32" cy="32" r="28" fill="none" stroke="#8292af" stroke-width="4" stroke-linecap="round" stroke-dasharray="175.93" stroke-dashoffset="175.93" class="transition-all duration-700 ease-out"/>
+            </svg>
+            <span id="securityScore" class="absolute inset-0 grid place-items-center text-[19px] font-bold">-</span>
+          </div>
+          <div>
+            <strong id="securityRating" class="block text-[11px]">Not Rated</strong>
+            <small class="mt-1.5 block text-[9px] text-[#8993aa]">Awaiting real scan data</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="mt-8">
+      <div class="mb-[17px]">
+        <h2 class="text-base font-bold max-[700px]:text-sm">Security Statistics</h2>
+        <p class="mt-1.5 text-[10px] text-[#8993aa]">Your scanning activity at a glance</p>
+      </div>
+
+      <div class="grid grid-cols-4 gap-[15px] max-[1100px]:grid-cols-2 max-[450px]:gap-[9px]">
+
+        <div class="rounded-[15px] border border-white/[.09] glass p-[19px] transition duration-300 hover:-translate-y-[5px] hover:border-[#5a8eff]/30 hover:bg-white/[.075] max-[450px]:p-[13px]">
+          <div class="flex items-center justify-between">
+            <div class="grid h-9 w-9 place-items-center rounded-[10px] bg-[#5795ff]/[.13] text-[17px] text-[#5795ff]">⌕</div>
+            <span class="text-[8px] tracking-[1px] text-[#8993aa]">ALL SCANS</span>
+          </div>
+          <h3 id="totalScans" class="mt-[17px] text-[26px] font-bold tracking-[-1px] max-[450px]:text-[22px]">0</h3>
+          <p class="mt-1 text-[10px] text-[#a6b1c7]">Total Scans</p>
+          <div class="mt-4 border-t border-white/[.09] pt-[11px] text-[9px] text-[#8993aa]"><span>◈</span> All scanner activities</div>
+        </div>
+
+        <div class="rounded-[15px] border border-white/[.09] glass p-[19px] transition duration-300 hover:-translate-y-[5px] hover:border-[#5a8eff]/30 hover:bg-white/[.075] max-[450px]:p-[13px]">
+          <div class="flex items-center justify-between">
+            <div class="grid h-9 w-9 place-items-center rounded-[10px] bg-[#36d99a]/[.12] text-[17px] text-[#36d99a]">✓</div>
+            <span class="text-[8px] tracking-[1px] text-[#8993aa]">SAFE</span>
+          </div>
+          <h3 id="safeResults" class="mt-[17px] text-[26px] font-bold tracking-[-1px] max-[450px]:text-[22px]">0</h3>
+          <p class="mt-1 text-[10px] text-[#a6b1c7]">Safe Results</p>
+          <div class="mt-4 border-t border-white/[.09] pt-[11px] text-[9px] text-[#8993aa]"><span class="text-[#36d99a]">●</span> No known threats detected</div>
+        </div>
+
+        <div class="rounded-[15px] border border-white/[.09] glass p-[19px] transition duration-300 hover:-translate-y-[5px] hover:border-[#5a8eff]/30 hover:bg-white/[.075] max-[450px]:p-[13px]">
+          <div class="flex items-center justify-between">
+            <div class="grid h-9 w-9 place-items-center rounded-[10px] bg-[#ffb454]/[.12] text-[17px] text-[#ffb454]">⚠</div>
+            <span class="text-[8px] tracking-[1px] text-[#8993aa]">SUSPICIOUS</span>
+          </div>
+          <h3 id="suspiciousResults" class="mt-[17px] text-[26px] font-bold tracking-[-1px] max-[450px]:text-[22px]">0</h3>
+          <p class="mt-1 text-[10px] text-[#a6b1c7]">Suspicious Results</p>
+          <div class="mt-4 border-t border-white/[.09] pt-[11px] text-[9px] text-[#8993aa]"><span class="text-[#ffb454]">●</span> Needs further checking</div>
+        </div>
+
+        <div class="rounded-[15px] border border-white/[.09] glass p-[19px] transition duration-300 hover:-translate-y-[5px] hover:border-[#5a8eff]/30 hover:bg-white/[.075] max-[450px]:p-[13px]">
+          <div class="flex items-center justify-between">
+            <div class="grid h-9 w-9 place-items-center rounded-[10px] bg-[#ff6378]/[.12] text-[17px] text-[#ff6378]">!</div>
+            <span class="text-[8px] tracking-[1px] text-[#8993aa]">DANGEROUS</span>
+          </div>
+          <h3 id="highRiskResults" class="mt-[17px] text-[26px] font-bold tracking-[-1px] max-[450px]:text-[22px]">0</h3>
+          <p class="mt-1 text-[10px] text-[#a6b1c7]">High Risk Results</p>
+          <div class="mt-4 border-t border-white/[.09] pt-[11px] text-[9px] text-[#8993aa]"><span class="text-[#ff6378]">●</span> Potential threats detected</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- THREAT TREND -->
+    <section class="mt-8">
+      <div class="mb-[17px] flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-base font-bold max-[700px]:text-sm">Threat Trend</h2>
+          <p class="mt-1.5 text-[10px] text-[#8993aa]">Scan results of the last 7 days</p>
+        </div>
+        <div class="flex gap-3 text-[10px] text-[#a6b1c7]">
+          <span class="flex items-center gap-1.5"><i class="h-2 w-2 rounded-full bg-[#36d99a]"></i>Safe</span>
+          <span class="flex items-center gap-1.5"><i class="h-2 w-2 rounded-full bg-[#ffb454]"></i>Suspicious</span>
+          <span class="flex items-center gap-1.5"><i class="h-2 w-2 rounded-full bg-[#ff6378]"></i>High Risk</span>
+        </div>
+      </div>
+      <div class="rounded-2xl border border-white/[.09] glass p-[21px]">
+        <div id="trendChart" class="relative flex h-[170px] items-end gap-2.5 max-[450px]:gap-1.5">
+          <p id="trendEmpty" class="absolute inset-0 grid place-items-center text-[11px] text-[#8993aa]">No scan data yet. Run a scan to see the trend.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK ACCESS -->
+    <section class="mt-8">
+      <div class="mb-[17px] flex items-center justify-between">
+        <div>
+          <h2 class="text-base font-bold max-[700px]:text-sm">Quick Access Scanners</h2>
+          <p class="mt-1.5 text-[10px] text-[#8993aa]">Choose what you want to check</p>
+        </div>
+        <a href="assets/scanners/allScanenrs.html" class="text-[10px] font-semibold text-[#82adff] hover:text-[#39d5ff]">View all scanners →</a>
+      </div>
+
+      <div class="grid grid-cols-4 gap-[15px] max-[1100px]:grid-cols-2 max-[450px]:grid-cols-1 max-[450px]:gap-[11px]">
+
+        <div class="group relative overflow-hidden rounded-2xl border border-white/[.09] glass p-[21px] transition duration-300 before:absolute before:-right-[60px] before:-top-[60px] before:h-[120px] before:w-[120px] before:rounded-full before:bg-[#4977ff]/[.07] before:blur-[25px] before:content-[''] hover:-translate-y-1.5 hover:border-[#538eff]/35 hover:bg-white/[.07] hover:shadow-[0_15px_35px_rgba(0,0,0,.2)] max-[450px]:p-[17px]">
+          <div class="grid h-[43px] w-[43px] place-items-center rounded-xl bg-[#43a5ff]/[.13] text-[21px] text-[#61baff]">✉</div>
+          <h3 class="mt-[17px] text-[13px] font-bold">Message Scanner</h3>
+          <p class="mt-[9px] min-h-[54px] text-[10px] leading-[1.8] text-[#8993aa] max-[450px]:min-h-0">Check suspicious SMS, emails and messages for possible scams.</p>
+          <a href="assets/scanners/message.html" class="mt-[13px] flex items-center justify-between border-t border-white/[.09] pt-3.5 text-[10px] font-semibold text-[#8db9ff] transition hover:text-[#39d5ff]">Scan Message <span class="text-base">→</span></a>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl border border-white/[.09] glass p-[21px] transition duration-300 before:absolute before:-right-[60px] before:-top-[60px] before:h-[120px] before:w-[120px] before:rounded-full before:bg-[#4977ff]/[.07] before:blur-[25px] before:content-[''] hover:-translate-y-1.5 hover:border-[#538eff]/35 hover:bg-white/[.07] hover:shadow-[0_15px_35px_rgba(0,0,0,.2)] max-[450px]:p-[17px]">
+          <div class="grid h-[43px] w-[43px] place-items-center rounded-xl bg-[#9c6cff]/[.13] text-[21px] text-[#b58aff]">◎</div>
+          <h3 class="mt-[17px] text-[13px] font-bold">Website Scanner</h3>
+          <p class="mt-[9px] min-h-[54px] text-[10px] leading-[1.8] text-[#8993aa] max-[450px]:min-h-0">Check website addresses for suspicious patterns and known threats.</p>
+          <a href="assets/scanners/website.html" class="mt-[13px] flex items-center justify-between border-t border-white/[.09] pt-3.5 text-[10px] font-semibold text-[#8db9ff] transition hover:text-[#39d5ff]">Scan Website <span class="text-base">→</span></a>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl border border-white/[.09] glass p-[21px] transition duration-300 before:absolute before:-right-[60px] before:-top-[60px] before:h-[120px] before:w-[120px] before:rounded-full before:bg-[#4977ff]/[.07] before:blur-[25px] before:content-[''] hover:-translate-y-1.5 hover:border-[#538eff]/35 hover:bg-white/[.07] hover:shadow-[0_15px_35px_rgba(0,0,0,.2)] max-[450px]:p-[17px]">
+          <div class="grid h-[43px] w-[43px] place-items-center rounded-xl bg-[#36d99a]/[.13] text-[21px] text-[#43dfbb]">▦</div>
+          <h3 class="mt-[17px] text-[13px] font-bold">QR Code Scanner</h3>
+          <p class="mt-[9px] min-h-[54px] text-[10px] leading-[1.8] text-[#8993aa] max-[450px]:min-h-0">Read QR codes and check their embedded links before opening.</p>
+          <a href="assets/scanners/qr.html" class="mt-[13px] flex items-center justify-between border-t border-white/[.09] pt-3.5 text-[10px] font-semibold text-[#8db9ff] transition hover:text-[#39d5ff]">Scan QR Code <span class="text-base">→</span></a>
+        </div>
+
+        <div class="group relative overflow-hidden rounded-2xl border border-white/[.09] glass p-[21px] transition duration-300 before:absolute before:-right-[60px] before:-top-[60px] before:h-[120px] before:w-[120px] before:rounded-full before:bg-[#4977ff]/[.07] before:blur-[25px] before:content-[''] hover:-translate-y-1.5 hover:border-[#538eff]/35 hover:bg-white/[.07] hover:shadow-[0_15px_35px_rgba(0,0,0,.2)] max-[450px]:p-[17px]">
+          <div class="grid h-[43px] w-[43px] place-items-center rounded-xl bg-[#ffb454]/[.13] text-[21px] text-[#ffb65d]">☎</div>
+          <h3 class="mt-[17px] text-[13px] font-bold">Phone Checker</h3>
+          <p class="mt-[9px] min-h-[54px] text-[10px] leading-[1.8] text-[#8993aa] max-[450px]:min-h-0">Check phone number formats and available spam reports.</p>
+          <a href="assets/scanners/phone.html" class="mt-[13px] flex items-center justify-between border-t border-white/[.09] pt-3.5 text-[10px] font-semibold text-[#8db9ff] transition hover:text-[#39d5ff]">Check Number <span class="text-base">→</span></a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BOTTOM GRID -->
+    <section class="mt-8 grid grid-cols-[1.35fr_1fr] gap-[17px] max-[1100px]:grid-cols-1">
+
+      <!-- RECENT RESULTS -->
+      <div class="rounded-2xl border border-white/[.09] glass p-[21px]">
+        <div class="flex items-center justify-between border-b border-white/[.09] pb-[17px]">
+          <div>
+            <h2 class="text-base font-bold max-[700px]:text-sm">Recent Scan Results</h2>
+            <p class="mt-1.5 text-[10px] text-[#8993aa]">Latest scanning activities</p>
+          </div>
+          <a href="assets/scanners/history.html" class="text-[10px] font-semibold text-[#82adff] hover:text-[#39d5ff]">View all →</a>
+        </div>
+
+        <div id="recentTabs" class="mt-4 flex flex-wrap gap-2 border-b border-white/[.045] pb-3">
+          <button type="button" data-filter="all" data-active="true" class="rounded-full border border-white/[.09] px-3 py-1.5 text-[10px] font-semibold text-[#a6b1c7] transition hover:bg-white/[.075] data-[active=true]:border-[#5d8bff]/40 data-[active=true]:bg-[#417eff]/20 data-[active=true]:text-white">All</button>
+          <button type="button" data-filter="safe" class="rounded-full border border-white/[.09] px-3 py-1.5 text-[10px] font-semibold text-[#a6b1c7] transition hover:bg-white/[.075] data-[active=true]:border-[#36d99a]/40 data-[active=true]:bg-[#36d99a]/15 data-[active=true]:text-[#36d99a]">Safe</button>
+          <button type="button" data-filter="warning" class="rounded-full border border-white/[.09] px-3 py-1.5 text-[10px] font-semibold text-[#a6b1c7] transition hover:bg-white/[.075] data-[active=true]:border-[#ffb454]/40 data-[active=true]:bg-[#ffb454]/15 data-[active=true]:text-[#ffb454]">Suspicious</button>
+          <button type="button" data-filter="danger" class="rounded-full border border-white/[.09] px-3 py-1.5 text-[10px] font-semibold text-[#a6b1c7] transition hover:bg-white/[.075] data-[active=true]:border-[#ff6378]/40 data-[active=true]:bg-[#ff6378]/15 data-[active=true]:text-[#ff6378]">High Risk</button>
+        </div>
+        <p id="recentEmpty" class="hidden pt-4 text-[11px] text-[#8993aa]">No results in this category.</p>
+
+        <!-- recent-* / result-badge classes are kept (JS may render them) -->
+        <div class="recent-list" id="recentScans">
+          <div class="recent-item">
+            <div class="recent-icon message-icon">✉</div>
+            <div class="recent-details"><strong>SMS Message</strong><small>Message scanner · 10:30 AM</small></div>
+            <span class="result-badge safe">Safe</span>
+          </div>
+          <div class="recent-item">
+            <div class="recent-icon website-icon">◎</div>
+            <div class="recent-details"><strong>Example Website</strong><small>Website scanner · 09:45 AM</small></div>
+            <span class="result-badge danger">High Risk</span>
+          </div>
+          <div class="recent-item">
+            <div class="recent-icon qr-icon">▦</div>
+            <div class="recent-details"><strong>QR Code Link</strong><small>QR scanner · 09:20 AM</small></div>
+            <span class="result-badge warning">Suspicious</span>
+          </div>
+          <div class="recent-item">
+            <div class="recent-icon phone-icon">☎</div>
+            <div class="recent-details"><strong>Phone Number</strong><small>Phone checker · 08:50 AM</small></div>
+            <span class="result-badge safe">Safe</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- HARDWARE -->
+      <div class="rounded-2xl border border-white/[.09] glass p-[21px]">
+        <div class="flex items-center justify-between gap-3 border-b border-white/[.12] pb-[17px]">
+          <div class="min-w-0">
+            <h2 class="text-base font-bold max-[700px]:text-sm">ESP32 DevKit V1 Hardware</h2>
+            <p class="mt-1.5 text-[11px] text-[#a6b1c7]">Physical security alert device</p>
+          </div>
+          <div class="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[11px] bg-[#5a8cff]/[.18] text-xl text-[#7aa8ff]">⌘</div>
+        </div>
+
+        <div class="mt-5 flex items-center gap-4">
+          <div class="grid h-[80px] w-[80px] shrink-0 place-items-center rounded-[14px] border border-[#6089ff]/25 bg-gradient-to-br from-[#457dff]/20 to-[#9a5dff]/15">
+            <div class="flex h-[48px] w-[62px] flex-col items-center justify-center rounded-md border border-[#5877bd] bg-[#202d4d] shadow-[0_0_15px_rgba(73,125,255,.25)]">
+              <span class="text-xs font-extrabold leading-none text-[#9fd2ff]">ESP32</span>
+              <small class="mt-1 text-[8px] leading-none tracking-wide text-[#b8c6e3]">DEVKIT V1</small>
+            </div>
+          </div>
+          <div class="min-w-0">
+            <h3 class="text-[13px] font-bold leading-snug text-[#f1f5ff]">ESP32 DevKit V1 Security Unit</h3>
+            <span class="mt-2 inline-flex items-center gap-1.5 rounded-full bg-[#ff6378]/10 px-2.5 py-1 text-[11px] font-semibold text-[#ff7d8e]">
+              <span class="h-1.5 w-1.5 rounded-full bg-[#ff6378] shadow-[0_0_8px_rgba(255,99,120,.8)]"></span>Not Connected
+            </span>
+          </div>
+        </div>
+
+        <div class="mt-5 flex flex-col gap-3 border-y border-white/[.12] py-4 text-[11px]">
+          <div class="flex items-center justify-between gap-3"><span class="text-[#a6b1c7]">Connection</span><strong class="text-right font-semibold text-[#f1f5ff]">Offline</strong></div>
+          <div class="flex items-center justify-between gap-3"><span class="text-[#a6b1c7]">Communication</span><strong class="text-right font-semibold text-[#f1f5ff]">USB Cable</strong></div>
+          <div class="flex items-center justify-between gap-3"><span class="text-[#a6b1c7]">Device Status</span><strong class="break-words text-right font-semibold text-[#f1f5ff]">Waiting for connection</strong></div>
+        </div>
+
+        <div class="mt-4 flex items-start gap-2.5 rounded-[10px] border border-[#ffb454]/15 bg-[#ffb454]/[.09] p-3 text-[11px] leading-[1.7] text-[#e6c88f]">
+          <span class="shrink-0">ⓘ</span>
+          <p>Connect your ESP32 DevKit V1 device to enable physical security alerts.</p>
+        </div>
+      </div>
+
+      <!-- LIVE ALERTS (now inside a proper panel, full width) -->
+      <div class="rounded-2xl border border-white/[.09] glass p-[21px] min-[1101px]:col-span-2">
+        <div class="flex items-center justify-between border-b border-white/[.09] pb-[17px]">
+          <div>
+            <h2 class="text-base font-bold max-[700px]:text-sm">Live Security Alerts</h2>
+            <p class="mt-1.5 text-[10px] text-[#8993aa]">Recent high-risk security events</p>
+          </div>
+          <span class="rounded-full border border-[#36d99a]/[.17] bg-[#36d99a]/[.08] px-[11px] py-2 text-[9px] tracking-[1px] text-[#36d99a]">
+            <span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>LIVE
+          </span>
+        </div>
+        <div class="recent-list" id="securityAlerts">
+          <p class="pt-4 text-[10px] text-[#8993aa]">Loading security alerts...</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-[35px] flex justify-between gap-3 border-t border-white/[.09] pt-5 text-[9px] text-[#68748c] max-[450px]:flex-col">
+      <p>© 2026 Cyber Security Spoiler Alert.</p>
+      <p>Think Before You Click. <span class="text-[#5795ff]">🛡️</span></p>
+    </footer>
+
+  </div>
+</main>
+</div>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/dashboard-widgets.js"></script>
+</body>
+</html>

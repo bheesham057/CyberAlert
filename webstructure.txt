@@ -1,0 +1,115 @@
+ Alert> node tree.js
+Cyber _ Alert/
+├── .vscode/
+│   └── settings.json
+├── backend/
+│   ├── APIs/ (empty)
+│   ├── database/
+│   │   ├── cyberalert.db
+│   │   └── db.py
+│   ├── scanners/
+│   │   ├── message_scanner.py
+│   │   ├── phone_scanner.py
+│   │   ├── qr_scanner.py
+│   │   └── website_scanner.py
+│   ├── services/ (empty)
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── test_alerts_api.py
+│   ├── test_dashboard_api.py
+│   ├── test_history_api.py
+│   ├── test_message_api.py
+│   ├── test_phone_api.py
+│   ├── test_phone_scanner.py
+│   ├── test_qr_api.py
+│   ├── test_qr_scanner.py
+│   ├── test_website_api.py
+│   └── test_website_scanner.py
+├── CyberAlert_App/
+│   ├── backup/
+│   │   ├── Bheesham Shastri.jpeg
+│   │   ├── btlink.py
+│   │   ├── buildozer.spec
+│   │   ├── cyberalert.ico
+│   │   ├── cyberalert.kv
+│   │   ├── main.py
+│   │   ├── makeicon.py
+│   │   ├── qr_reader.py
+│   │   └── requirement.txt
+│   ├── service/
+│   │   └── guard.py
+│   ├── Bheesham Shastri.jpeg
+│   ├── btlink.py
+│   ├── buildozer.spec
+│   ├── cyberalert.ico
+│   ├── cyberalert.kv
+│   ├── main.py
+│   ├── makeicon.py
+│   ├── qr_reader.py
+│   ├── requirement.txt
+│   └── shared.py
+├── ESP32 v1/
+│   ├── CyberAlert_ESP32/
+│   │   ├── cyberAlert_cache.txt
+│   │   └── CyberAlert_ESP32.ino
+│   ├── config_cache.txt
+│   └── config.h
+├── frontend/
+│   ├── assets/
+│   │   ├── css/
+│   │   │   ├── about.css
+│   │   │   ├── dashboard-extras.css
+│   │   │   ├── hadware.css
+│   │   │   ├── input.css
+│   │   │   ├── message.css
+│   │   │   ├── phone.css
+│   │   │   ├── qr.css
+│   │   │   ├── securitylearn.css
+│   │   │   ├── style.css
+│   │   │   ├── tailwind-input.css
+│   │   │   ├── tailwind.css
+│   │   │   └── website.css
+│   │   ├── images/
+│   │   │   ├── beesham valasai.jpg
+│   │   │   ├── Bheesham Shastri.jpeg
+│   │   │   ├── Dhanveer.jpg
+│   │   │   └── shoukat bajeer.jpg
+│   │   ├── js/
+│   │   │   ├── common.js
+│   │   │   ├── dashboard-widgets.js
+│   │   │   ├── hardware.js
+│   │   │   ├── main.js
+│   │   │   ├── message.js
+│   │   │   ├── package.json
+│   │   │   ├── phoneChecker.js
+│   │   │   ├── qrscan.js
+│   │   │   └── website.js
+│   │   ├── lib/ (empty)
+│   │   └── scanners/
+│   │       ├── history.html
+│   │       ├── message.html
+│   │       ├── phone.html
+│   │       ├── qr.html
+│   │       └── website.html
+│   ├── src/
+│   │   └── input.css
+│   ├── about.html
+│   ├── CODE_TEMP_CACHE TEST.html
+│   ├── hardware.html
+│   ├── index.html
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── securitylearn.html
+│   └── structure.txt
+├── cyberalert ico.ico
+├── CyberAlert_Presentation.pptx
+├── cyberico png.png
+├── CyberSecurity__.zip
+├── error.txt
+├── OLD CODE OF UNO.md
+├── old_____ very pooor quality ico.jpg
+├── Presentation and Questions.pdf
+├── Readme.md
+├── ReadmeTstMsg.md
+├── structure.txt
+└── tree.js

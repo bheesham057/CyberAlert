@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<title>Phone Checker | CyberAlert</title>
+
+<link rel="stylesheet" href="../css/tailwind.css">
+<link rel="stylesheet" href="../css/dashboard-extras.css">
+<link rel="stylesheet" href="../css/phone.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen overflow-x-hidden font-['Inter',sans-serif] text-[#f1f5ff]">
+<div class="flex min-h-screen">
+
+<!-- SIDEBAR -->
+<aside class="fixed inset-y-0 left-0 z-10 flex w-[255px] min-w-[255px] flex-col border-r border-white/[.09] bg-[#0a0e1d]/80 px-[18px] py-[27px] backdrop-blur-[22px] max-[1100px]:w-[215px] max-[1100px]:min-w-[215px] max-[700px]:w-[68px] max-[700px]:min-w-[68px] max-[700px]:px-2.5 max-[700px]:py-5">
+  <div class="mb-[42px] flex items-center gap-3 px-[7px] max-[700px]:justify-center max-[700px]:px-0">
+    <div class="grid h-[43px] w-[43px] min-w-[43px] place-items-center rounded-[13px] bg-gradient-to-br from-[#286de7] to-[#884ce9] text-[22px] shadow-[0_0_25px_rgba(76,117,255,.3)]">🛡</div>
+    <div class="max-[700px]:hidden">
+      <h2 class="text-lg font-extrabold tracking-[-0.5px]">Cyber<span class="text-[#39d5ff]">Alert</span></h2>
+      <small class="mt-1 block text-[9px] tracking-[2px] text-[#8993aa]">SPOILER ALERT</small>
+    </div>
+  </div>
+  <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">MAIN MENU</div>
+  <nav class="flex flex-col gap-1.5">
+        <a href="../../index.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌂</span><span class="max-[700px]:hidden">Dashboard</span></a>
+        <a href="message.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌕</span><span class="max-[700px]:hidden">Message Scanner</span></a>
+        <a href="website.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◎</span><span class="max-[700px]:hidden">Website Scanner</span></a>
+        <a href="qr.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">▦</span><span class="max-[700px]:hidden">QR Scanner</span></a>
+        <a href="phone.html" class="flex items-center gap-[13px] rounded-[10px] border border-[#5d8bff]/[.22] bg-gradient-to-r from-[#417eff]/[.23] to-[#7353e0]/[.12] px-[13px] py-3 text-xs font-medium text-white shadow-[inset_3px_0_0_#5795ff] transition duration-300 max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">♧</span><span class="max-[700px]:hidden">Phone Checker</span></a>
+        <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden mt-7">TOOLS &amp; MORE</div>
+        <a href="../../securitylearn.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◈</span><span class="max-[700px]:hidden">Security Learning</span></a>
+        <a href="history.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◷</span><span class="max-[700px]:hidden">Scan History</span></a>
+        <a href="../../about.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">ⓘ</span><span class="max-[700px]:hidden">About CyberAlert</span></a>
+        <a href="../../hardware.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌘</span><span class="max-[700px]:hidden">Hardware Monitor</span></a>
+        </nav>
+  <div class="mt-auto max-[700px]:hidden">
+    <div class="rounded-[13px] border border-white/[.09] bg-gradient-to-br from-[#456bbe]/15 to-[#774db7]/10 p-4">
+      <div class="mb-[9px] text-xl">💡</div>
+      <h4 class="mb-[7px] text-xs">Cyber Safety Tip</h4>
+      <p class="text-[10px] leading-[1.7] text-[#8993aa]">Never share your OTP or password with anyone.</p>
+    </div>
+    <div class="mt-[23px] px-1 text-[10px] text-[#66718a]"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Interface v1.0</div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="ml-[255px] w-[calc(100%-255px)] min-w-0 max-[1100px]:ml-[215px] max-[1100px]:w-[calc(100%-215px)] max-[700px]:ml-[68px] max-[700px]:w-[calc(100%-68px)]">
+
+  <header class="sticky top-0 z-[5] flex h-[77px] items-center justify-between border-b border-white/[.09] bg-[#0a0e1d]/35 px-[35px] backdrop-blur-[15px] max-[700px]:h-[65px] max-[700px]:px-[15px]">
+    <div class="text-xs text-[#8993aa]"><span>Pages</span><span class="px-[9px] text-[#53617b]">/</span><strong class="text-[#f1f5ff]">Phone Checker</strong></div>
+    <div class="flex items-center gap-7 max-[700px]:gap-2.5">
+      <div class="text-[11px] text-[#b8c3d8] max-[700px]:hidden"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Ready</div>
+      <div class="flex items-center gap-2.5">
+        <div class="grid h-[37px] w-[37px] place-items-center rounded-full bg-gradient-to-br from-[#387de9] to-[#8953dc] font-bold">G</div>
+        <div class="max-[700px]:hidden"><strong class="block text-[11px]">Guest User</strong><small class="mt-1 block text-[9px] text-[#8993aa]">Security Dashboard</small></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-[1550px] animate-[fadeUp_.5s_ease_both] px-[35px] py-8 max-[1100px]:px-[22px] max-[1100px]:py-[25px] max-[700px]:px-3.5 max-[700px]:py-5">
+
+    <!-- INTRO -->
+    <section class="ph-intro mb-[30px] flex items-center justify-between gap-5 rounded-[18px] border border-white/[.09] bg-gradient-to-r from-[#1e40af]/20 to-[#5b21b6]/[.13] p-7 backdrop-blur-[18px] max-[700px]:p-5">
+      <div>
+        <span class="ph-eyebrow text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">PHONE SECURITY CENTER</span>
+        <h1 class="my-3 text-[clamp(25px,3vw,36px)] font-bold leading-[1.25]">Know Before You <span class="text-[#60a5fa]">Trust.</span></h1>
+        <p class="max-w-[650px] text-[13px] leading-[1.8] text-[#a6b1c7]">Check phone number formats, identify country codes, and review available spam reports to understand potential calling risks.</p>
+      </div>
+      <div class="ph-intro-icon grid h-[100px] w-[100px] shrink-0 place-items-center rounded-[25px] border border-[#60a5fa]/20 bg-[#3b82f6]/[.13] text-[50px] text-[#93c5fd] max-[700px]:h-[65px] max-[700px]:w-[65px] max-[700px]:text-[35px] max-[450px]:hidden">☎</div>
+    </section>
+
+    <!-- NUMBER INPUT -->
+    <section class="ph-input-section">
+      <div class="ph-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="ph-step text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">01 / NUMBER CHECK</span><h2 class="my-2 text-[19px] font-bold">Check a Phone Number</h2><p class="text-xs text-[#a6b1c7]">Enter a phone number to begin the analysis.</p></div><span class="ph-demo-tag shrink-0 rounded-[7px] bg-[#22d3ee]/[.08] px-[11px] py-2 text-[9px] tracking-[1px] text-[#22d3ee]">PREVIEW</span>
+      </div>
+
+      <div class="ph-input-card rounded-2xl border border-white/[.09] glass p-6 max-[450px]:p-4">
+        <label for="phoneNumber" class="mb-2.5 block text-xs font-semibold text-[#c9d5e9]">Phone Number</label>
+
+        <div class="ph-number-input flex items-center gap-3 rounded-[11px] border border-[#60a5fa]/25 bg-[#050c1b]/75 px-[15px] transition duration-300 focus-within:border-[#3b82f6] focus-within:shadow-[0_0_0_3px_rgba(59,130,246,.10)]">
+          <span class="ph-phone-icon text-[19px] text-[#22d3ee]">☎</span>
+          <input type="tel" id="phoneNumber" placeholder="+92 300 1234567" autocomplete="tel" class="h-[52px] w-full border-0 bg-transparent text-[13px] text-white outline-none placeholder:text-[#64748b]">
+        </div>
+
+        <p class="ph-input-note mt-2.5 text-[10px] text-[#a6b1c7]">ⓘ Include the country code when possible. Example: +92 for Pakistan.</p>
+
+        <div class="ph-input-actions mt-5 flex flex-wrap gap-2.5">
+          <button type="button" class="ph-check-button cursor-pointer rounded-[9px] px-[19px] py-3 text-xs font-bold transition duration-300 disabled:cursor-not-allowed disabled:opacity-60 bg-gradient-to-r from-[#2563eb] to-[#7c3aed] text-white shadow-[0_5px_20px_rgba(59,130,246,.18)] hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(59,130,246,.3)]" id="checkPhoneBtn">⌕ Check Number</button>
+          <button type="button" class="ph-demo-button cursor-pointer rounded-[9px] border border-white/[.09] bg-white/[.03] px-[19px] py-3 text-xs font-bold text-[#cbd5e1] transition duration-300 disabled:cursor-not-allowed disabled:opacity-60" id="demoPhoneBtn">Load Demo</button>
+        </div>
+
+        <!-- PROGRESS -->
+        <div class="ph-progress-area mt-[27px] border-t border-white/[.09] pt-[19px]">
+          <div class="ph-progress-heading flex justify-between text-[11px] text-[#b9c6db]">
+            <span>Analysis Progress</span>
+            <span class="ph-progress-percent text-[#22d3ee]" id="phoneProgressPercent">Demo</span>
+          </div>
+          <div class="ph-progress-track mt-3 h-[7px] overflow-hidden rounded-full bg-[#26334d]">
+            <div class="ph-progress-fill h-full w-0 rounded-[inherit] bg-gradient-to-r from-[#3b82f6] via-[#22d3ee] to-[#8b5cf6] transition-[width] duration-300 ease-out" id="phoneProgressFill"></div>
+          </div>
+          <p class="ph-progress-message mt-3 flex items-center gap-2 text-[10px] text-[#a6b1c7]" id="phoneProgressMessage">
+            <span class="ph-status-dot inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>
+            Waiting for a phone number...
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALIDATION -->
+    <section class="ph-validation-section mt-[35px]" id="phValidSection">
+      <div class="ph-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="ph-step text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">02 / NUMBER VALIDATION</span><h2 class="my-2 text-[19px] font-bold">Number Information</h2><p class="text-xs text-[#a6b1c7]">Format and country-code information.</p></div>
+      </div>
+
+      <div class="ph-validation-grid grid grid-cols-2 gap-[13px] max-[700px]:grid-cols-1">
+        <div class="ph-info-card flex items-center gap-3.5 rounded-2xl border border-white/[.09] glass p-[19px]">
+          <div class="ph-info-icon grid h-[45px] w-[45px] shrink-0 place-items-center rounded-xl bg-[#3b82f6]/[.12] text-[20px] text-[#93c5fd]">✓</div>
+          <div class="min-w-0">
+            <span class="text-[9px] tracking-[1px] text-[#a6b1c7]">FORMAT VALIDATION</span>
+            <h3 class="my-1.5 text-[13px] font-bold" id="phoneFormatResult">Not Checked</h3>
+            <p class="text-[10px] leading-[1.6] text-[#a6b1c7]">Checks whether the number matches a recognized format.</p>
+          </div>
+        </div>
+
+        <div class="ph-info-card flex items-center gap-3.5 rounded-2xl border border-white/[.09] glass p-[19px]">
+          <div class="ph-info-icon grid h-[45px] w-[45px] shrink-0 place-items-center rounded-xl bg-[#3b82f6]/[.12] text-[20px] text-[#93c5fd]">🌍</div>
+          <div class="min-w-0">
+            <span class="text-[9px] tracking-[1px] text-[#a6b1c7]">COUNTRY CODE</span>
+            <h3 class="my-1.5 text-[13px] font-bold" id="phoneCountryResult">Not Detected</h3>
+            <p class="text-[10px] leading-[1.6] text-[#a6b1c7]">Identifies the likely country from its dialing prefix.</p>
+          </div>
+        </div>
+
+        <div class="ph-info-card flex items-center gap-3.5 rounded-2xl border border-white/[.09] glass p-[19px]">
+          <div class="ph-info-icon grid h-[45px] w-[45px] shrink-0 place-items-center rounded-xl bg-[#3b82f6]/[.12] text-[20px] text-[#93c5fd]">📱</div>
+          <div class="min-w-0">
+            <span class="text-[9px] tracking-[1px] text-[#a6b1c7]">NUMBER TYPE</span>
+            <h3 class="my-1.5 text-[13px] font-bold" id="phoneTypeResult">Not Available</h3>
+            <p class="text-[10px] leading-[1.6] text-[#a6b1c7]">May identify mobile, landline, or another number category.</p>
+          </div>
+        </div>
+
+        <div class="ph-info-card flex items-center gap-3.5 rounded-2xl border border-white/[.09] glass p-[19px]">
+          <div class="ph-info-icon grid h-[45px] w-[45px] shrink-0 place-items-center rounded-xl bg-[#3b82f6]/[.12] text-[20px] text-[#93c5fd]">🗂</div>
+          <div class="min-w-0">
+            <span class="text-[9px] tracking-[1px] text-[#a6b1c7]">DATABASE LOOKUP</span>
+            <h3 class="my-1.5 text-[13px] font-bold" id="phoneDatabaseResult">Not Checked</h3>
+            <p class="text-[10px] leading-[1.6] text-[#a6b1c7]">Checks available reputation information.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPAM REPORTS -->
+    <section class="ph-spam-section mt-[35px]">
+      <div class="ph-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="ph-step text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">03 / SPAM INTELLIGENCE</span><h2 class="my-2 text-[19px] font-bold">Available Spam Reports</h2><p class="text-xs text-[#a6b1c7]">Review available reports from supported sources.</p></div><span class="ph-pending-tag shrink-0 rounded-[7px] bg-[#22d3ee]/[.08] px-[11px] py-2 text-[9px] tracking-[1px] text-[#22d3ee]" id="spamStatus">PENDING</span>
+      </div>
+
+      <div class="ph-spam-card rounded-2xl border border-white/[.09] glass p-[22px] max-[450px]:p-4">
+        <div class="ph-spam-header flex items-center gap-[13px]">
+          <div class="ph-spam-icon grid h-[46px] w-[46px] shrink-0 place-items-center rounded-[13px] bg-[#22d3ee]/[.09] text-[22px] text-[#22d3ee]">🛡</div>
+          <div>
+            <h3 class="mb-[5px] text-sm font-bold">Spam Reputation Check</h3>
+            <p class="text-[10px] text-[#a6b1c7]">Community reports and available threat records.</p>
+          </div>
+        </div>
+
+        <div class="ph-spam-stats mt-[22px] grid grid-cols-3 gap-3 max-[450px]:grid-cols-1">
+          <div class="ph-spam-stat rounded-[10px] bg-white/[.025] p-[15px]">
+            <span class="mb-[9px] block text-[10px] text-[#a6b1c7]">Spam Reports</span>
+            <strong class="text-[11px] [overflow-wrap:anywhere]" id="spamReportCount">Not available</strong>
+          </div>
+          <div class="ph-spam-stat rounded-[10px] bg-white/[.025] p-[15px]">
+            <span class="mb-[9px] block text-[10px] text-[#a6b1c7]">Report Source</span>
+            <strong class="text-[11px] [overflow-wrap:anywhere]" id="spamReportSource">Not checked</strong>
+          </div>
+          <div class="ph-spam-stat rounded-[10px] bg-white/[.025] p-[15px]">
+            <span class="mb-[9px] block text-[10px] text-[#a6b1c7]">Last Updated</span>
+            <strong class="text-[11px] [overflow-wrap:anywhere]" id="spamLastUpdated">Not available</strong>
+          </div>
+        </div>
+
+        <div class="ph-spam-note mt-4 rounded-[9px] border border-[#3b82f6]/15 bg-[#3b82f6]/5 p-[13px] text-[10px] leading-[1.7] text-[#aab9d0]">ⓘ No spam report data has been retrieved yet. An unavailable result does not mean a number is safe.</div>
+      </div>
+    </section>
+
+    <!-- RISK REPORT -->
+    <section class="ph-result-section mt-[35px]">
+      <div class="ph-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="ph-step text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">04 / SECURITY REPORT</span><h2 class="my-2 text-[19px] font-bold">Phone Number Risk Report</h2></div><span class="ph-demo-tag shrink-0 rounded-[7px] bg-[#22d3ee]/[.08] px-[11px] py-2 text-[9px] tracking-[1px] text-[#22d3ee]">SAMPLE RESULT</span>
+      </div>
+
+      <div class="ph-result-card rounded-2xl border border-white/[.09] glass p-[23px] max-[450px]:p-4">
+        <div class="ph-result-top flex items-center gap-4 max-[450px]:flex-wrap">
+          <div class="ph-result-symbol grid h-[55px] w-[55px] shrink-0 place-items-center rounded-[15px] border border-[#fbbf24]/25 bg-[#fbbf24]/10 text-[27px] font-extrabold text-[#fbbf24]" id="phoneRiskSymbol">?</div>
+
+          <div class="ph-result-info min-w-0 flex-1">
+            <span class="text-[9px] tracking-[1.4px] text-[#a6b1c7]">NUMBER REPUTATION</span>
+            <h2 class="my-[5px] text-[19px] font-bold" id="phoneRiskTitle">Unknown Reputation</h2>
+            <p class="text-[10px] text-[#a6b1c7]" id="phoneRiskDescription">Example report — no live lookup performed.</p>
+          </div>
+
+          <span class="ph-risk-badge shrink-0 rounded-[7px] border border-[#fbbf24]/25 bg-[#fbbf24]/[.08] px-3 py-[9px] text-[9px] font-bold tracking-[1px] text-[#fbbf24] max-[450px]:ml-[70px]" id="phoneRiskBadge">UNVERIFIED</span>
+        </div>
+
+        <div class="ph-result-divider my-[23px] h-px bg-white/[.09]"></div>
+
+        <div class="ph-result-details grid grid-cols-3 gap-[15px] max-[450px]:grid-cols-1">
+          <div class="rounded-[10px] bg-white/[.025] p-[13px]">
+            <span class="mb-2 block text-[10px] text-[#a6b1c7]">Format</span>
+            <strong class="text-[11px]" id="phoneFormatDetail">Not checked</strong>
+          </div>
+          <div class="rounded-[10px] bg-white/[.025] p-[13px]">
+            <span class="mb-2 block text-[10px] text-[#a6b1c7]">Country</span>
+            <strong class="text-[11px]" id="phoneCountryDetail">Not checked</strong>
+          </div>
+          <div class="rounded-[10px] bg-white/[.025] p-[13px]">
+            <span class="mb-2 block text-[10px] text-[#a6b1c7]">Spam Reports</span>
+            <strong class="text-[11px]" id="phoneSpamDetail">Not checked</strong>
+          </div>
+        </div>
+
+        <div class="ph-explanation mt-[19px] rounded-[11px] border border-[#3b82f6]/[.16] bg-[#3b82f6]/[.06] p-4">
+          <h3 class="mb-[9px] text-xs font-bold text-[#93c5fd]">ⓘ Result Explanation</h3>
+          <p class="text-[11px] leading-[1.8] text-[#aab9d0]">A valid phone number format only indicates that the number follows a recognized numbering pattern. It does not prove that the number is active, belongs to a particular person, or is trustworthy.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIMITATIONS -->
+    <section class="ph-limitations-section mt-[35px]">
+      <div class="ph-limitations-card rounded-2xl border border-[#fbbf24]/[.18] bg-[#141d33]/[.78] p-[22px] backdrop-blur-[15px] max-[450px]:p-4">
+        <div class="ph-limitations-heading flex items-center gap-[13px]">
+          <span class="text-[25px] text-[#fbbf24]">⚠</span>
+          <div>
+            <h3 class="mb-[5px] text-sm font-bold">Understanding the Limitations</h3>
+            <p class="text-[10px] text-[#a6b1c7]">What CyberAlert cannot guarantee.</p>
+          </div>
+        </div>
+
+        <div class="ph-limitation-list mt-5 grid gap-3">
+          <div class="ph-limitation flex items-start gap-3 rounded-[9px] bg-white/[.025] p-3"><span class="text-[10px] font-bold text-[#fbbf24]">01</span><p class="text-[10px] leading-[1.7] text-[#b7c4d9]">Format validation cannot confirm that a number is currently active.</p></div>
+          <div class="ph-limitation flex items-start gap-3 rounded-[9px] bg-white/[.025] p-3"><span class="text-[10px] font-bold text-[#fbbf24]">02</span><p class="text-[10px] leading-[1.7] text-[#b7c4d9]">Country-code detection does not reveal a caller's exact physical location.</p></div>
+          <div class="ph-limitation flex items-start gap-3 rounded-[9px] bg-white/[.025] p-3"><span class="text-[10px] font-bold text-[#fbbf24]">03</span><p class="text-[10px] leading-[1.7] text-[#b7c4d9]">Spam reports may be incomplete, outdated, or inaccurate.</p></div>
+          <div class="ph-limitation flex items-start gap-3 rounded-[9px] bg-white/[.025] p-3"><span class="text-[10px] font-bold text-[#fbbf24]">04</span><p class="text-[10px] leading-[1.7] text-[#b7c4d9]">Caller ID can be spoofed, so a displayed number may not identify the actual caller.</p></div>
+          <div class="ph-limitation flex items-start gap-3 rounded-[9px] bg-white/[.025] p-3"><span class="text-[10px] font-bold text-[#fbbf24]">05</span><p class="text-[10px] leading-[1.7] text-[#b7c4d9]">An unreported number is not automatically safe.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECOMMENDATIONS -->
+    <section class="ph-recommendations-section mt-[35px]">
+      <div class="ph-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="ph-step text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">05 / SAFETY GUIDANCE</span><h2 class="my-2 text-[19px] font-bold">Recommended Actions</h2></div>
+      </div>
+
+      <div class="ph-recommendations-grid grid grid-cols-2 gap-[13px] max-[700px]:grid-cols-1">
+        <div class="ph-recommendation flex gap-[13px] rounded-2xl border border-white/[.09] glass p-[17px]"><span class="text-[11px] font-bold text-[#22d3ee]">01</span><div><h3 class="mb-1.5 text-xs font-bold">Verify Unknown Callers</h3><p class="text-[10px] leading-[1.6] text-[#a6b1c7]">Use an official contact channel to confirm suspicious calls.</p></div></div>
+        <div class="ph-recommendation flex gap-[13px] rounded-2xl border border-white/[.09] glass p-[17px]"><span class="text-[11px] font-bold text-[#22d3ee]">02</span><div><h3 class="mb-1.5 text-xs font-bold">Protect Your OTP</h3><p class="text-[10px] leading-[1.6] text-[#a6b1c7]">Never share verification codes with callers.</p></div></div>
+        <div class="ph-recommendation flex gap-[13px] rounded-2xl border border-white/[.09] glass p-[17px]"><span class="text-[11px] font-bold text-[#22d3ee]">03</span><div><h3 class="mb-1.5 text-xs font-bold">Check Spam Reports</h3><p class="text-[10px] leading-[1.6] text-[#a6b1c7]">Consider report counts and their source before drawing conclusions.</p></div></div>
+        <div class="ph-recommendation flex gap-[13px] rounded-2xl border border-white/[.09] glass p-[17px]"><span class="text-[11px] font-bold text-[#22d3ee]">04</span><div><h3 class="mb-1.5 text-xs font-bold">Report Suspicious Calls</h3><p class="text-[10px] leading-[1.6] text-[#a6b1c7]">Use your phone provider's or relevant authority's reporting channel.</p></div></div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="ph-footer mt-[35px] flex justify-between gap-[15px] border-t border-white/[.09] py-[18px] text-[10px] text-[#64748b] max-[450px]:flex-col">
+      <p>CyberAlert © 2026 · Phone Number Security Checker</p><p class="text-[#22d3ee]">Stay Alert. Stay Secure.</p>
+    </footer>
+  </div>
+</main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://unpkg.com/libphonenumber-js@1.11.20/bundle/libphonenumber-js.min.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/phoneChecker.js"></script>
+</body>
+</html>

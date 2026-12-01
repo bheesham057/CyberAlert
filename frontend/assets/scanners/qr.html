@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<title>QR Scanner | CyberAlert</title>
+
+<link rel="stylesheet" href="../css/tailwind.css">
+<link rel="stylesheet" href="../css/dashboard-extras.css">
+<link rel="stylesheet" href="../css/qr.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen overflow-x-hidden font-['Inter',sans-serif] text-[#f1f5ff]">
+<div class="flex min-h-screen">
+
+<!-- SIDEBAR -->
+<aside class="fixed inset-y-0 left-0 z-10 flex w-[255px] min-w-[255px] flex-col border-r border-white/[.09] bg-[#0a0e1d]/80 px-[18px] py-[27px] backdrop-blur-[22px] max-[1100px]:w-[215px] max-[1100px]:min-w-[215px] max-[700px]:w-[68px] max-[700px]:min-w-[68px] max-[700px]:px-2.5 max-[700px]:py-5">
+  <div class="mb-[42px] flex items-center gap-3 px-[7px] max-[700px]:justify-center max-[700px]:px-0">
+    <div class="grid h-[43px] w-[43px] min-w-[43px] place-items-center rounded-[13px] bg-gradient-to-br from-[#286de7] to-[#884ce9] text-[22px] shadow-[0_0_25px_rgba(76,117,255,.3)]">🛡</div>
+    <div class="max-[700px]:hidden">
+      <h2 class="text-lg font-extrabold tracking-[-0.5px]">Cyber<span class="text-[#39d5ff]">Alert</span></h2>
+      <small class="mt-1 block text-[9px] tracking-[2px] text-[#8993aa]">SPOILER ALERT</small>
+    </div>
+  </div>
+  <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">MAIN MENU</div>
+  <nav class="flex flex-col gap-1.5">
+        <a href="../../index.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌂</span><span class="max-[700px]:hidden">Dashboard</span></a>
+        <a href="message.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌕</span><span class="max-[700px]:hidden">Message Scanner</span></a>
+        <a href="website.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◎</span><span class="max-[700px]:hidden">Website Scanner</span></a>
+        <a href="qr.html" class="flex items-center gap-[13px] rounded-[10px] border border-[#5d8bff]/[.22] bg-gradient-to-r from-[#417eff]/[.23] to-[#7353e0]/[.12] px-[13px] py-3 text-xs font-medium text-white shadow-[inset_3px_0_0_#5795ff] transition duration-300 max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">▦</span><span class="max-[700px]:hidden">QR Scanner</span></a>
+        <a href="phone.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">♧</span><span class="max-[700px]:hidden">Phone Checker</span></a>
+        <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden mt-7">TOOLS &amp; MORE</div>
+        <a href="../../securitylearn.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◈</span><span class="max-[700px]:hidden">Security Learning</span></a>
+        <a href="history.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◷</span><span class="max-[700px]:hidden">Scan History</span></a>
+        <a href="../../about.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">ⓘ</span><span class="max-[700px]:hidden">About CyberAlert</span></a>
+        <a href="../../hardware.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌘</span><span class="max-[700px]:hidden">Hardware Monitor</span></a>
+        </nav>
+  <div class="mt-auto max-[700px]:hidden">
+    <div class="rounded-[13px] border border-white/[.09] bg-gradient-to-br from-[#456bbe]/15 to-[#774db7]/10 p-4">
+      <div class="mb-[9px] text-xl">💡</div>
+      <h4 class="mb-[7px] text-xs">Cyber Safety Tip</h4>
+      <p class="text-[10px] leading-[1.7] text-[#8993aa]">Never share your OTP or password with anyone.</p>
+    </div>
+    <div class="mt-[23px] px-1 text-[10px] text-[#66718a]"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Interface v1.0</div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="ml-[255px] w-[calc(100%-255px)] min-w-0 max-[1100px]:ml-[215px] max-[1100px]:w-[calc(100%-215px)] max-[700px]:ml-[68px] max-[700px]:w-[calc(100%-68px)]">
+
+  <header class="sticky top-0 z-[5] flex h-[77px] items-center justify-between border-b border-white/[.09] bg-[#0a0e1d]/35 px-[35px] backdrop-blur-[15px] max-[700px]:h-[65px] max-[700px]:px-[15px]">
+    <div class="text-xs text-[#8993aa]"><span>Pages</span><span class="px-[9px] text-[#53617b]">/</span><strong class="text-[#f1f5ff]">QR Scanner</strong></div>
+    <div class="flex items-center gap-7 max-[700px]:gap-2.5">
+      <div class="text-[11px] text-[#b8c3d8] max-[700px]:hidden"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Ready</div>
+      <div class="flex items-center gap-2.5">
+        <div class="grid h-[37px] w-[37px] place-items-center rounded-full bg-gradient-to-br from-[#387de9] to-[#8953dc] font-bold">G</div>
+        <div class="max-[700px]:hidden"><strong class="block text-[11px]">Guest User</strong><small class="mt-1 block text-[9px] text-[#8993aa]">Security Dashboard</small></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-[1550px] animate-[fadeUp_.5s_ease_both] px-[35px] py-8 max-[1100px]:px-[22px] max-[1100px]:py-[25px] max-[700px]:px-3.5 max-[700px]:py-5">
+
+    <!-- INTRO -->
+    <section class="qr-intro mb-[30px] flex items-center justify-between gap-5 rounded-[18px] border border-white/[.09] bg-gradient-to-r from-[#1e40af]/20 to-[#5b21b6]/[.13] p-7 backdrop-blur-[18px] max-[700px]:p-5">
+      <div>
+        <span class="text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">QR CODE PROTECTION CENTER</span>
+        <h1 class="my-3 text-[clamp(25px,3vw,36px)] font-bold leading-[1.25]">Scan Before You <span class="text-[#60a5fa]">Trust.</span></h1>
+        <p class="max-w-[650px] text-[13px] leading-[1.8] text-[#a6b1c7]">Decode QR codes, inspect embedded content, identify suspicious URLs, and protect yourself from potentially harmful destinations.</p>
+      </div>
+      <div class="grid h-[100px] w-[100px] shrink-0 place-items-center rounded-[25px] border border-[#60a5fa]/20 bg-[#3b82f6]/[.13] text-[43px] text-[#60a5fa] max-[700px]:h-[65px] max-[700px]:w-[65px] max-[700px]:text-[28px] max-[450px]:hidden">▦</div>
+    </section>
+
+    <!-- SCAN METHODS -->
+    <section class="qr-scanner-section">
+      <div class="qr-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="qr-step text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">01 / SCAN QR CODE</span><h2 class="my-2 text-[19px] font-bold">Choose Your Scanning Method</h2><p class="mb-1 text-xs text-[#a6b1c7]">Upload a QR image or use your device camera.</p></div><span class="qr-demo-tag shrink-0 rounded-[7px] bg-[#22d3ee]/[.08] px-[11px] py-2 text-[9px] tracking-[1px] text-[#22d3ee]">PREVIEW</span>
+      </div>
+      <div class="qr-method-grid grid grid-cols-2 gap-[15px] max-[700px]:grid-cols-1">
+
+        <div class="qr-method-card rounded-[17px] border border-white/[.09] glass p-[22px]">
+          <div class="qr-method-icon grid h-[46px] w-[46px] place-items-center rounded-[13px] bg-[#3b82f6]/[.12] text-[22px]">📁</div>
+          <h3 class="mt-4 text-sm font-bold">Upload QR Image</h3>
+          <p class="mt-2 text-[11px] leading-[1.7] text-[#a6b1c7]">Select a QR code image from your computer or mobile device.</p>
+          <div class="qr-upload-area mt-5 flex flex-col items-center gap-2 rounded-[13px] border border-dashed border-[#60a5fa]/30 bg-[#050c1b]/50 px-4 py-6 text-center transition duration-300 hover:border-[#60a5fa]/60">
+            <div class="qr-upload-symbol grid h-10 w-10 place-items-center rounded-full bg-[#3b82f6]/[.15] text-lg text-[#60a5fa]">↑</div>
+            <strong class="text-xs">Choose QR Image</strong>
+            <span class="text-[10px] text-[#a6b1c7]">PNG, JPG, JPEG supported</span>
+            <input type="file" id="qrImage" accept="image/png,image/jpeg,image/jpg" hidden>
+            <button type="button" class="qr-upload-button mt-1 cursor-pointer rounded-lg px-[18px] py-2.5 text-[11px] font-bold transition duration-300 disabled:cursor-not-allowed disabled:opacity-50 bg-gradient-to-r from-[#2563eb] to-[#7c3aed] text-white shadow-[0_5px_20px_rgba(59,130,246,.18)] hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(59,130,246,.3)]" id="selectQrImageBtn">Select Image</button>
+          </div>
+        </div>
+
+        <div class="qr-method-card rounded-[17px] border border-white/[.09] glass p-[22px]">
+          <div class="qr-method-icon grid h-[46px] w-[46px] place-items-center rounded-[13px] bg-[#3b82f6]/[.12] text-[22px]">📷</div>
+          <h3 class="mt-4 text-sm font-bold">Scan Using Camera</h3>
+          <p class="mt-2 text-[11px] leading-[1.7] text-[#a6b1c7]">Use your device camera to capture and decode a QR code.</p>
+          <div class="qr-camera-preview mt-5 grid min-h-[190px] place-items-center overflow-hidden rounded-[13px] border border-white/[.09] bg-[#050c1b]/60" id="qrCameraPreview">
+            <div class="qr-camera-placeholder flex flex-col items-center gap-3 p-4 text-center">
+              <div class="qr-camera-frame relative grid h-[84px] w-[84px] place-items-center rounded-xl border-2 border-[#22d3ee]/40"><span class="block h-0.5 w-[70%] animate-[qrscan_2s_ease-in-out_infinite] bg-[#22d3ee]"></span></div>
+              <p class="text-[11px] text-[#a6b1c7]">Camera preview will appear here</p>
+            </div>
+          </div>
+          <button type="button" class="qr-camera-button mt-4 w-full cursor-pointer rounded-lg px-[18px] py-2.5 text-[11px] font-bold transition duration-300 disabled:cursor-not-allowed disabled:opacity-50 bg-gradient-to-r from-[#2563eb] to-[#7c3aed] text-white shadow-[0_5px_20px_rgba(59,130,246,.18)] hover:-translate-y-0.5 hover:shadow-[0_8px_25px_rgba(59,130,246,.3)]" id="startQrCameraBtn">Start Camera</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="qr-analysis-section mt-[35px]">
+      <div class="qr-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="qr-step text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">02 / CONTENT EXTRACTION</span><h2 class="my-2 text-[19px] font-bold">Extracted QR Content</h2><p class="mb-1 text-xs text-[#a6b1c7]">Decoded information from the QR code.</p></div><span class="qr-pending-tag shrink-0 rounded-[7px] bg-[#fbbf24]/[.08] px-[11px] py-2 text-[9px] tracking-[1px] text-[#fbbf24]" id="qrScanStatus">WAITING FOR SCAN</span>
+      </div>
+      <div class="qr-content-card rounded-[17px] border border-white/[.09] glass p-[22px] max-[450px]:p-[17px]">
+        <div class="qr-content-header flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5"><span class="text-lg text-[#60a5fa]">▤</span><strong class="text-[13px]">Embedded Content</strong></div>
+          <span class="qr-content-type rounded-md bg-white/[.05] px-2.5 py-1 text-[10px] text-[#a6b1c7]" id="qrContentType">Not detected</span>
+        </div>
+        <div class="qr-content-display mt-4 flex min-h-[150px] flex-col items-center justify-center gap-2 rounded-xl border border-dashed border-white/[.12] bg-[#050c1b]/50 p-6 text-center [overflow-wrap:anywhere]" id="qrContentDisplay">
+          <div class="qr-empty-icon text-[34px] text-[#60a5fa]/60">▦</div>
+          <h3 class="text-[13px] font-bold">No QR Content Yet</h3>
+          <p class="text-[11px] leading-[1.7] text-[#a6b1c7]">Upload an image or start your camera to extract QR code information.</p>
+        </div>
+        <div class="qr-content-footer mt-4 flex justify-between gap-3 text-[10px] text-[#a6b1c7]"><span>🔐 Content inspection</span><span>Not scanned</span></div>
+      </div>
+    </section>
+
+    <!-- URL -->
+    <section class="qr-url-section mt-[35px]">
+      <div class="qr-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="qr-step text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">03 / LINK SECURITY</span><h2 class="my-2 text-[19px] font-bold">Extracted URL Analysis</h2><p class="mb-1 text-xs text-[#a6b1c7]">Inspect links found inside the QR code.</p></div>
+      </div>
+      <div class="qr-url-card rounded-[17px] border border-white/[.09] glass p-[22px] max-[450px]:p-[17px]">
+        <div class="qr-url-header flex items-center gap-2.5"><span>🔗</span><h3 class="text-[13px] font-bold">Detected Website Links</h3></div>
+        <div class="qr-url-empty flex flex-col items-center gap-2 py-6 text-[#a6b1c7]" id="qrUrlEmpty"><span class="text-[26px]">◎</span><p class="text-[11px]">No URLs extracted yet.</p></div>
+        <!-- DEMO LINK EXAMPLE -->
+        <div class="qr-url-demo mt-3 flex items-center justify-between gap-3 rounded-[11px] border border-white/[.09] bg-white/[.03] p-3.5" id="qrUrlDemo">
+          <div class="qr-demo-link flex min-w-0 items-center gap-3"><span class="text-xl">🌐</span><div class="min-w-0"><small class="block text-[9px] tracking-[1px] text-[#a6b1c7]">EXTRACTED URL · DEMO</small><strong class="block text-xs [overflow-wrap:anywhere]">https://example.com</strong></div></div>
+          <span class="qr-unverified-label shrink-0 rounded-md border border-[#fbbf24]/25 bg-[#fbbf24]/[.08] px-2.5 py-1.5 text-[9px] font-bold tracking-[1px] text-[#fbbf24]">UNVERIFIED</span>
+        </div>
+        <div class="qr-url-note mt-4 flex gap-2 rounded-lg bg-[#3b82f6]/[.06] p-3 text-[11px] leading-[1.7] text-[#aab9d0]"><span class="text-[#22d3ee]">ⓘ</span><p>A decoded URL is not automatically safe. It should be analyzed before opening.</p></div>
+      </div>
+    </section>
+
+    <!-- WARNING -->
+    <section class="qr-warning-section mt-[35px]">
+      <div class="qr-warning-card flex gap-4 rounded-[17px] border border-[#ffb454]/25 bg-gradient-to-r from-[#ffa541]/10 to-white/[.025] p-6 backdrop-blur-[18px] max-[450px]:flex-col max-[450px]:p-[17px]">
+        <div class="qr-warning-icon grid h-[52px] w-[52px] shrink-0 place-items-center rounded-[14px] bg-[#ffb454]/[.13] text-[25px] text-[#ffb454]">⚠</div>
+        <div class="qr-warning-content min-w-0">
+          <span class="qr-warning-label text-[9px] font-bold tracking-[1.3px] text-[#ffb454]">SECURITY NOTICE</span>
+          <h2 class="mt-[7px] text-base font-bold">Check Before Opening a Link</h2>
+          <p class="mt-2 text-xs leading-[1.8] text-[#a6b1c7]">QR codes may contain misleading or harmful URLs. CyberAlert will analyze extracted links and display a warning when suspicious indicators are detected.</p>
+          <div class="qr-warning-actions mt-4 flex flex-wrap gap-2.5">
+            <button class="qr-safe-button cursor-pointer rounded-lg px-[18px] py-2.5 text-[11px] font-bold transition duration-300 disabled:cursor-not-allowed disabled:opacity-50 border border-[#36d99a]/30 bg-[#36d99a]/[.12] text-[#36d99a] hover:bg-[#36d99a]/20" type="button" disabled>Open Verified Link</button>
+            <button class="qr-block-button cursor-pointer rounded-lg px-[18px] py-2.5 text-[11px] font-bold transition duration-300 disabled:cursor-not-allowed disabled:opacity-50 border border-[#ff6378]/30 bg-[#ff6378]/[.12] text-[#ff6378] hover:bg-[#ff6378]/20" type="button" disabled>Block Suspicious Link</button>
+          </div>
+          <small class="mt-3 block text-[10px] text-[#a6b1c7]">These are preview controls. No links are opened in this UI version.</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECOMMENDATIONS -->
+    <section class="qr-recommendations-section mt-[35px]">
+      <div class="qr-section-heading mb-[17px] flex items-center justify-between gap-[15px]">
+        <div><span class="qr-step text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">04 / SAFETY GUIDANCE</span><h2 class="my-2 text-[19px] font-bold">Security Recommendations</h2></div>
+      </div>
+      <div class="qr-recommendations-grid grid grid-cols-4 gap-3 max-[1100px]:grid-cols-2 max-[450px]:grid-cols-1">
+        <div class="qr-recommendation flex items-start gap-3 rounded-[17px] border border-white/[.09] glass p-[17px]"><span class="text-[11px] font-bold text-[#22d3ee]">01</span><div><h3 class="text-[13px] font-bold">Inspect the URL</h3><p class="mt-1.5 text-[11px] leading-[1.6] text-[#a6b1c7]">Check the domain spelling and destination.</p></div></div>
+        <div class="qr-recommendation flex items-start gap-3 rounded-[17px] border border-white/[.09] glass p-[17px]"><span class="text-[11px] font-bold text-[#22d3ee]">02</span><div><h3 class="text-[13px] font-bold">Avoid Unknown Links</h3><p class="mt-1.5 text-[11px] leading-[1.6] text-[#a6b1c7]">Do not open links from untrusted QR codes.</p></div></div>
+        <div class="qr-recommendation flex items-start gap-3 rounded-[17px] border border-white/[.09] glass p-[17px]"><span class="text-[11px] font-bold text-[#22d3ee]">03</span><div><h3 class="text-[13px] font-bold">Protect Personal Data</h3><p class="mt-1.5 text-[11px] leading-[1.6] text-[#a6b1c7]">Never enter passwords or OTPs on suspicious pages.</p></div></div>
+        <div class="qr-recommendation flex items-start gap-3 rounded-[17px] border border-white/[.09] glass p-[17px]"><span class="text-[11px] font-bold text-[#22d3ee]">04</span><div><h3 class="text-[13px] font-bold">Verify the Source</h3><p class="mt-1.5 text-[11px] leading-[1.6] text-[#a6b1c7]">Confirm the QR code belongs to the expected organization.</p></div></div>
+        </div>
+    </section>
+
+    <footer class="qr-footer mt-[35px] flex justify-between gap-3 border-t border-white/[.09] pt-5 text-[10px] text-[#68748c] max-[450px]:flex-col">
+      <p>CyberAlert © 2026 · QR Code Security Scanner</p><p class="text-[#22d3ee]">Stay Alert. Stay Secure.</p>
+    </footer>
+  </div>
+</main>
+</div>
+
+<!-- SweetAlert2 -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+<script src="../js/common.js"></script>
+<script src="../js/qrscan.js"></script>
+</body>
+</html>

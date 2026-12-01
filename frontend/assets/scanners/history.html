@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<title>Scan History | CyberAlert</title>
+
+<link rel="stylesheet" href="../css/tailwind.css">
+<link rel="stylesheet" href="../css/dashboard-extras.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen overflow-x-hidden font-['Inter',sans-serif] text-[#f1f5ff]">
+<div class="flex min-h-screen">
+
+<!-- SIDEBAR -->
+<aside class="fixed inset-y-0 left-0 z-10 flex w-[255px] min-w-[255px] flex-col border-r border-white/[.09] bg-[#0a0e1d]/80 px-[18px] py-[27px] backdrop-blur-[22px] max-[1100px]:w-[215px] max-[1100px]:min-w-[215px] max-[700px]:w-[68px] max-[700px]:min-w-[68px] max-[700px]:px-2.5 max-[700px]:py-5">
+  <div class="mb-[42px] flex items-center gap-3 px-[7px] max-[700px]:justify-center max-[700px]:px-0">
+    <div class="grid h-[43px] w-[43px] min-w-[43px] place-items-center rounded-[13px] bg-gradient-to-br from-[#286de7] to-[#884ce9] text-[22px] shadow-[0_0_25px_rgba(76,117,255,.3)]">🛡</div>
+    <div class="max-[700px]:hidden">
+      <h2 class="text-lg font-extrabold tracking-[-0.5px]">Cyber<span class="text-[#39d5ff]">Alert</span></h2>
+      <small class="mt-1 block text-[9px] tracking-[2px] text-[#8993aa]">SPOILER ALERT</small>
+    </div>
+  </div>
+  <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden">MAIN MENU</div>
+  <nav class="flex flex-col gap-1.5">
+        <a href="../../index.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌂</span><span class="max-[700px]:hidden">Dashboard</span></a>
+        <a href="message.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌕</span><span class="max-[700px]:hidden">Message Scanner</span></a>
+        <a href="website.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◎</span><span class="max-[700px]:hidden">Website Scanner</span></a>
+        <a href="qr.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">▦</span><span class="max-[700px]:hidden">QR Scanner</span></a>
+        <a href="phone.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">♧</span><span class="max-[700px]:hidden">Phone Checker</span></a>
+        <div class="mb-3 px-[11px] text-[10px] font-bold tracking-[1.6px] text-[#68738c] max-[700px]:hidden mt-7">TOOLS &amp; MORE</div>
+        <a href="../../securitylearn.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◈</span><span class="max-[700px]:hidden">Security Learning</span></a>
+        <a href="history.html" class="flex items-center gap-[13px] rounded-[10px] border border-[#5d8bff]/[.22] bg-gradient-to-r from-[#417eff]/[.23] to-[#7353e0]/[.12] px-[13px] py-3 text-xs font-medium text-white shadow-[inset_3px_0_0_#5795ff] transition duration-300 max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">◷</span><span class="max-[700px]:hidden">Scan History</span></a>
+        <a href="../../about.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">ⓘ</span><span class="max-[700px]:hidden">About CyberAlert</span></a>
+        <a href="../../hardware.html" class="flex items-center gap-[13px] rounded-[10px] px-[13px] py-3 text-xs font-medium text-[#9ca8c0] transition duration-300 hover:translate-x-[3px] hover:bg-white/[.075] hover:text-white max-[700px]:justify-center max-[700px]:px-[5px]"><span class="w-[22px] text-center text-[19px] max-[700px]:text-[21px]">⌘</span><span class="max-[700px]:hidden">Hardware Monitor</span></a>
+        </nav>
+  <div class="mt-auto max-[700px]:hidden">
+    <div class="rounded-[13px] border border-white/[.09] bg-gradient-to-br from-[#456bbe]/15 to-[#774db7]/10 p-4">
+      <div class="mb-[9px] text-xl">💡</div>
+      <h4 class="mb-[7px] text-xs">Cyber Safety Tip</h4>
+      <p class="text-[10px] leading-[1.7] text-[#8993aa]">Never share your OTP or password with anyone.</p>
+    </div>
+    <div class="mt-[23px] px-1 text-[10px] text-[#66718a]"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Interface v1.0</div>
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="ml-[255px] w-[calc(100%-255px)] min-w-0 max-[1100px]:ml-[215px] max-[1100px]:w-[calc(100%-215px)] max-[700px]:ml-[68px] max-[700px]:w-[calc(100%-68px)]">
+
+  <header class="sticky top-0 z-[5] flex h-[77px] items-center justify-between border-b border-white/[.09] bg-[#0a0e1d]/35 px-[35px] backdrop-blur-[15px] max-[700px]:h-[65px] max-[700px]:px-[15px]">
+    <div class="text-xs text-[#8993aa]"><span>Pages</span><span class="px-[9px] text-[#53617b]">/</span><strong class="text-[#f1f5ff]">Scan History</strong></div>
+    <div class="flex items-center gap-7 max-[700px]:gap-2.5">
+      <div class="text-[11px] text-[#b8c3d8] max-[700px]:hidden"><span class="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]"></span>System Ready</div>
+      <div class="flex items-center gap-2.5">
+        <div class="grid h-[37px] w-[37px] place-items-center rounded-full bg-gradient-to-br from-[#387de9] to-[#8953dc] font-bold">G</div>
+        <div class="max-[700px]:hidden"><strong class="block text-[11px]">Guest User</strong><small class="mt-1 block text-[9px] text-[#8993aa]">Security Dashboard</small></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="history-page mx-auto max-w-[1550px] animate-[fadeUp_.5s_ease_both] px-[35px] pt-8 pb-[25px] max-[1100px]:px-[22px] max-[1100px]:pt-[25px] max-[700px]:px-3.5 max-[700px]:pt-5">
+
+    <!-- INTRO -->
+    <section class="scanner-intro mb-[30px] flex items-center justify-between gap-5 rounded-[18px] border border-white/[.09] bg-gradient-to-r from-[#1e40af]/20 to-[#5b21b6]/[.13] p-7 backdrop-blur-[18px] max-[700px]:p-5">
+      <div>
+        <span class="eyebrow text-[10px] font-bold tracking-[1.6px] text-[#22d3ee]">CYBERSECURITY RECORDS</span>
+        <h1 class="my-3 text-[clamp(25px,3vw,36px)] font-bold leading-[1.25]">Scan <span class="text-[#60a5fa]">History</span></h1>
+        <p class="max-w-[650px] text-[13px] leading-[1.8] text-[#a6b1c7]">Review your previous security scans and their analysis results.</p>
+      </div>
+      <div class="intro-icon grid h-[100px] w-[100px] shrink-0 place-items-center rounded-[25px] border border-[#60a5fa]/20 bg-[#3b82f6]/[.13] text-[43px] text-[#60a5fa] max-[700px]:h-[65px] max-[700px]:w-[65px] max-[700px]:text-[28px] max-[450px]:hidden">◷</div>
+    </section>
+
+    <!-- SUMMARY CARDS -->
+    <section class="history-stats mb-[25px] grid grid-cols-4 gap-[18px] max-[1100px]:grid-cols-2 max-[600px]:grid-cols-1">
+      <div class="history-stat-card flex items-center gap-[15px] rounded-[14px] border border-white/[.09] glass p-[22px]">
+        <div class="stat-icon grid h-[45px] w-[45px] shrink-0 place-items-center rounded-xl bg-[#22d3ee]/10 text-[21px]">▤</div>
+        <div><span class="mb-[7px] block text-xs text-[#a6b1c7]">Total Records</span><h2 class="text-[25px] font-bold" id="historyTotal">--</h2></div>
+      </div>
+      <div class="history-stat-card flex items-center gap-[15px] rounded-[14px] border border-white/[.09] glass p-[22px]">
+        <div class="stat-icon grid h-[45px] w-[45px] shrink-0 place-items-center rounded-xl bg-[#22d3ee]/10 text-[21px]">🛡️</div>
+        <div><span class="mb-[7px] block text-xs text-[#a6b1c7]">High Risk</span><h2 class="text-[25px] font-bold" id="historyHigh">--</h2></div>
+      </div>
+      <div class="history-stat-card flex items-center gap-[15px] rounded-[14px] border border-white/[.09] glass p-[22px]">
+        <div class="stat-icon grid h-[45px] w-[45px] shrink-0 place-items-center rounded-xl bg-[#22d3ee]/10 text-[21px]">⚠️</div>
+        <div><span class="mb-[7px] block text-xs text-[#a6b1c7]">Medium Risk</span><h2 class="text-[25px] font-bold" id="historyMedium">--</h2></div>
+      </div>
+      <div class="history-stat-card flex items-center gap-[15px] rounded-[14px] border border-white/[.09] glass p-[22px]">
+        <div class="stat-icon grid h-[45px] w-[45px] shrink-0 place-items-center rounded-xl bg-[#22d3ee]/10 text-[21px]">✓</div>
+        <div><span class="mb-[7px] block text-xs text-[#a6b1c7]">No Obvious Indicators</span><h2 class="text-[25px] font-bold" id="historyClear">--</h2></div>
+      </div>
+    </section>
+
+    <!-- FILTERS -->
+    <section class="history-filters mb-5 rounded-[13px] border border-white/[.09] glass px-5 py-[18px]">
+      <div class="filter-heading mb-[15px] flex items-center justify-between gap-3">
+        <div>
+          <h3 class="mb-[5px] text-[15px] font-bold">Filter Records</h3>
+          <p class="text-xs text-[#a6b1c7]">Quickly find a previous scan</p>
+        </div>
+        <button type="button" id="clearHistoryFilters" class="cursor-pointer border-0 bg-transparent text-xs font-semibold text-[#22d3ee] transition duration-300 hover:text-white">Clear Filters</button>
+      </div>
+
+      <div class="filter-controls grid grid-cols-[1.3fr_1fr_1fr] gap-3 max-[650px]:grid-cols-1">
+        <input type="search" id="historySearch" placeholder="Search Scan ID..." class="w-full min-w-0 rounded-lg border border-white/10 bg-white/[.045] px-3 py-[11px] text-xs text-[#e5e7eb] outline-none placeholder:text-[#64748b] focus:border-[#22d3ee]">
+
+        <select id="scannerFilter" class="w-full min-w-0 rounded-lg border border-white/10 bg-white/[.045] px-3 py-[11px] text-xs text-[#e5e7eb] outline-none focus:border-[#22d3ee] [&>option]:bg-[#171c25] [&>option]:text-[#e5e7eb]">
+          <option value="all">All Scanners</option>
+          <option value="Message">Message Scanner</option>
+          <option value="Website">Website Scanner</option>
+          <option value="QR Code">QR Scanner</option>
+          <option value="Phone">Phone Checker</option>
+        </select>
+
+        <select id="riskFilter" class="w-full min-w-0 rounded-lg border border-white/10 bg-white/[.045] px-3 py-[11px] text-xs text-[#e5e7eb] outline-none focus:border-[#22d3ee] [&>option]:bg-[#171c25] [&>option]:text-[#e5e7eb]">
+          <option value="all">All Risk Levels</option>
+          <option value="High">High Risk</option>
+          <option value="Medium">Medium Risk</option>
+          <option value="Low">Low Risk</option>
+          <option value="No obvious indicators">No Obvious Indicators</option>
+          <option value="Not assessed">Not Assessed</option>
+        </select>
+      </div>
+
+      <div class="filter-result mt-3 text-[11px] text-[#a6b1c7]"><span id="filterResultCount">Showing all records</span></div>
+    </section>
+
+    <!-- HISTORY TABLE -->
+    <section class="history-panel scroll-mt-[90px] overflow-hidden rounded-[15px] border border-white/[.09] glass">
+
+      <div class="history-panel-header flex items-center justify-between gap-[15px] border-b border-white/[.09] p-[22px] max-[600px]:flex-col max-[600px]:items-start">
+        <div>
+          <h2 class="mb-1.5 text-lg font-bold">Recent Scans</h2>
+          <p class="text-[13px] text-[#a6b1c7]">Your latest saved security scan records</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="history-live flex items-center gap-1.5 text-[11px] text-[#a6b1c7]"><span id="liveDot" class="inline-block h-[7px] w-[7px] rounded-full bg-[#fbbf24] shadow-[0_0_10px_rgba(251,191,36,.7)]"></span><span id="liveText">Connecting...</span></span>
+
+          <!-- ROWS TO DISPLAY -->
+          <div class="history-page-size flex items-center gap-2.5">
+            <span class="text-[11px] text-[#a6b1c7]">Show</span>
+            <div class="flex overflow-hidden rounded-lg border border-white/10" role="group" aria-label="Rows to display" id="pageSizeGroup">
+              <button type="button" data-page-size="10" aria-pressed="false" class="page-size-btn cursor-pointer border-0 bg-white/[.03] px-3.5 py-2 text-xs font-semibold text-[#a6b1c7] transition duration-300 hover:text-white aria-pressed:bg-[#22d3ee]/15 aria-pressed:text-[#22d3ee]">10</button>
+              <button type="button" data-page-size="50" aria-pressed="false" class="page-size-btn cursor-pointer border-0 border-l border-white/10 bg-white/[.03] px-3.5 py-2 text-xs font-semibold text-[#a6b1c7] transition duration-300 hover:text-white aria-pressed:bg-[#22d3ee]/15 aria-pressed:text-[#22d3ee]">50</button>
+              <button type="button" data-page-size="100" aria-pressed="false" class="page-size-btn cursor-pointer border-0 border-l border-white/10 bg-white/[.03] px-3.5 py-2 text-xs font-semibold text-[#a6b1c7] transition duration-300 hover:text-white aria-pressed:bg-[#22d3ee]/15 aria-pressed:text-[#22d3ee]">100</button>
+            </div>
+          </div>
+
+          <button type="button" id="refreshHistoryBtn" class="history-refresh cursor-pointer rounded-lg border border-[#22d3ee]/35 bg-[#22d3ee]/[.08] px-4 py-2.5 text-xs font-semibold text-[#22d3ee] transition duration-300 hover:bg-[#22d3ee]/15 disabled:cursor-wait disabled:opacity-60">↻ Refresh</button>
+        </div>
+      </div>
+
+      <div id="historyMessage" class="history-message px-[22px] py-[15px] text-[13px] text-[#a6b1c7]">Loading scan history...</div>
+
+      <div class="history-table-wrapper w-full overflow-x-auto">
+        <table class="history-table w-full min-w-[650px] border-collapse text-left">
+          <thead>
+            <tr>
+              <th class="border-b border-white/[.06] bg-white/[.025] px-5 py-[17px] text-[13px] font-semibold text-[#a6b1c7]">Scan ID</th>
+              <th class="border-b border-white/[.06] bg-white/[.025] px-5 py-[17px] text-[13px] font-semibold text-[#a6b1c7]">Scanner</th>
+              <th class="border-b border-white/[.06] bg-white/[.025] px-5 py-[17px] text-[13px] font-semibold text-[#a6b1c7]">Risk Level</th>
+              <th class="border-b border-white/[.06] bg-white/[.025] px-5 py-[17px] text-[13px] font-semibold text-[#a6b1c7]">Date &amp; Time</th>
+              <th class="border-b border-white/[.06] bg-white/[.025] px-5 py-[17px] text-[13px] font-semibold text-[#a6b1c7]">Status</th>
+            </tr>
+          </thead>
+          <tbody id="historyTableBody">
+            <tr><td colspan="5" class="border-b border-white/[.06] px-5 py-[17px] text-[13px] text-[#e5e7eb]">Loading records...</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PAGINATION -->
+      <nav id="historyPagination" class="history-pagination hidden flex-wrap items-center justify-center gap-1.5 border-t border-white/[.06] px-[22px] py-4" aria-label="Pagination"></nav>
+
+      <div class="history-footer flex justify-between gap-3 px-[22px] py-4 text-xs text-[#a6b1c7] max-[600px]:flex-col">
+        <span id="historyFooterText">Showing recent records</span>
+        <span id="historyLoadedText">Loaded 0 records</span>
+      </div>
+    </section>
+
+    <footer class="dashboard-footer mt-[35px] flex justify-between gap-3 border-t border-white/[.09] pt-5 text-[10px] text-[#68748c] max-[450px]:flex-col">
+      <p>© 2026 Cyber Security Spoiler Alert.</p><p class="text-[#22d3ee]">Stay Alert. Stay Protected. 🛡️</p>
+    </footer>
+  </div>
+</main>
+</div>
+
+<script src="../js/common.js"></script>
+
+<script>
+/* ---------- CONFIG ---------- */
+const HISTORY_API_BASE = "http://127.0.0.1:5000/api";   // same base as the dashboard
+const historyAPI = `${HISTORY_API_BASE}/history`;
+const statsAPI = `${HISTORY_API_BASE}/dashboard/stats`;  // exact totals from the database
+const REFRESH_INTERVAL = 5000;                           // live refresh every 5 seconds
+const FETCH_LIMIT = 100;                 // largest page size; sent as ?limit=
+const PAGE_SIZES = [10, 50, 100];
+const DEFAULT_PAGE_SIZE = 10;
+const PAGE_SIZE_KEY = "cyberalert_history_page_size";
+
+/* ---------- ELEMENTS ---------- */
+const searchInput = document.getElementById("historySearch");
+const scannerFilter = document.getElementById("scannerFilter");
+const riskFilter = document.getElementById("riskFilter");
+const clearFiltersBtn = document.getElementById("clearHistoryFilters");
+const filterResultCount = document.getElementById("filterResultCount");
+const tableBody = document.getElementById("historyTableBody");
+const messageBox = document.getElementById("historyMessage");
+const refreshButton = document.getElementById("refreshHistoryBtn");
+const footerText = document.getElementById("historyFooterText");
+const loadedText = document.getElementById("historyLoadedText");
+const pageSizeButtons = document.querySelectorAll("[data-page-size]");
+
+/* ---------- STATE ---------- */
+let allHistoryRecords = [];
+let pageSize = getSavedPageSize();
+let serverStats = null;
+let isLoading = false;
+let currentPage = 1;
+const paginationNav = document.getElementById("historyPagination");
+
+const liveDot = document.getElementById("liveDot");
+const liveText = document.getElementById("liveText");
+const LIVE_OK = "bg-[#36d99a] shadow-[0_0_10px_rgba(54,217,154,.7)]";
+const LIVE_BAD = "bg-[#ff6378] shadow-[0_0_10px_rgba(255,99,120,.7)]";
+
+/* ---------- TAILWIND CLASS STRINGS (kept as full literals so Tailwind can see them) ---------- */
+const TD = "border-b border-white/[.06] px-5 py-[17px] text-[13px] text-[#e5e7eb]";
+const TR = "transition duration-300 hover:bg-white/[.035]";
+const BADGE = "risk-badge inline-block whitespace-nowrap rounded-full px-2.5 py-1.5 text-[11px] font-bold";
+const STATUS = "record-status inline-block whitespace-nowrap rounded-full bg-[#10b981]/10 px-2.5 py-1.5 text-[11px] font-bold text-[#6ee7b7]";
+const RISK_STYLES = {
+    "high": "text-[#fca5a5] bg-[#ef4444]/[.13]",
+    "medium": "text-[#fcd34d] bg-[#f59e0b]/[.13]",
+    "low": "text-[#93c5fd] bg-[#3b82f6]/[.13]",
+    "no obvious indicators": "text-[#6ee7b7] bg-[#10b981]/[.13]"
+};
+const RISK_UNKNOWN = "text-[#d1d5db] bg-[#9ca3af]/[.13]";
+const PAGE_BTN = "cursor-pointer rounded-lg border border-white/10 bg-white/[.03] px-3 py-2 text-xs font-semibold text-[#a6b1c7] transition duration-300 hover:text-white disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:text-[#a6b1c7]";
+const PAGE_ACTIVE = "cursor-default rounded-lg border border-[#22d3ee]/35 bg-[#22d3ee]/15 px-3 py-2 text-xs font-semibold text-[#22d3ee]";
+const PAGE_DOTS = "px-1 text-xs text-[#68748c]";
+
+/* ---------- HELPERS ---------- */
+function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    })[char]);
+}
+
+function getRiskClass(risk) {
+    return RISK_STYLES[String(risk || "").toLowerCase()] || RISK_UNKNOWN;
+}
+
+function formatDate(dateValue) {
+    if (!dateValue) return "Unknown";
+    const date = new Date(String(dateValue).replace(" ", "T") + "Z");
+    if (Number.isNaN(date.getTime())) return String(dateValue);
+    return date.toLocaleString();
+}
+
+function getSavedPageSize() {
+    try {
+        const saved = Number(localStorage.getItem(PAGE_SIZE_KEY));
+        if (PAGE_SIZES.includes(saved)) return saved;
+    } catch (e) { /* storage unavailable */ }
+    return DEFAULT_PAGE_SIZE;
+}
+
+function savePageSize(size) {
+    try { localStorage.setItem(PAGE_SIZE_KEY, String(size)); } catch (e) { /* ignore */ }
+}
+
+function emptyRow(text) {
+    return `<tr><td colspan="5" class="${TD}">${escapeHTML(text)}</td></tr>`;
+}
+
+/* ---------- FILTER + RENDER ---------- */
+function getFilteredRecords() {
+    const searchValue = searchInput.value.trim().replace(/^#/, "").toLowerCase();
+    const scannerValue = scannerFilter.value;
+    const riskValue = riskFilter.value;
+
+    return allHistoryRecords.filter(record => {
+        const matchesSearch = String(record.scan_id).toLowerCase().includes(searchValue);
+        const matchesScanner = scannerValue === "all" || record.scan_type === scannerValue;
+        const matchesRisk = riskValue === "all" || record.risk_level === riskValue;
+        return matchesSearch && matchesScanner && matchesRisk;
+    });
+}
+
+function renderHistory() {
+    const filtered = getFilteredRecords();
+    const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+    if (currentPage > totalPages) currentPage = totalPages;
+    const startIndex = (currentPage - 1) * pageSize;
+    const visible = filtered.slice(startIndex, startIndex + pageSize);
+
+    if (allHistoryRecords.length === 0) {
+        tableBody.innerHTML = emptyRow("No scan records found. Run a scanner to create your first record.");
+    } else if (filtered.length === 0) {
+        tableBody.innerHTML = emptyRow("No matching scan records found.");
+    } else {
+        tableBody.innerHTML = visible.map(record => `
+            <tr class="${TR}">
+                <td class="${TD}">#${escapeHTML(record.scan_id)}</td>
+                <td class="${TD}">${escapeHTML(record.scan_type)}</td>
+                <td class="${TD}"><span class="${BADGE} ${getRiskClass(record.risk_level)}">${escapeHTML(record.risk_level)}</span></td>
+                <td class="${TD}">${escapeHTML(formatDate(record.created_at))}</td>
+                <td class="${TD}"><span class="${STATUS}">Saved</span></td>
+            </tr>
+        `).join("");
+    }
+
+    const isFiltered = filtered.length !== allHistoryRecords.length;
+    const rangeText = visible.length
+        ? `${startIndex + 1}–${startIndex + visible.length}`
+        : "0";
+    filterResultCount.textContent = `Showing ${rangeText} of ${filtered.length} records` +
+        (isFiltered ? ` (filtered from ${allHistoryRecords.length})` : "");
+    footerText.textContent = allHistoryRecords.length === 0
+        ? "No records available"
+        : `Showing ${rangeText} of ${filtered.length} ${isFiltered ? "matching " : ""}records · Page ${currentPage} of ${totalPages}`;
+    renderPagination(totalPages);
+    const totalScans = serverStats && typeof serverStats.total_scans === "number"
+        ? serverStats.total_scans : allHistoryRecords.length;
+    loadedText.textContent = totalScans > allHistoryRecords.length
+        ? `Loaded ${allHistoryRecords.length} of ${totalScans} total scans`
+        : `${totalScans} total scans`;
+}
+
+function countRisk(records, level) {
+    return records.filter(r => r.risk_level === level).length;
+}
+
+function setStat(id, value) {
+    document.getElementById(id).textContent = Number(value || 0).toLocaleString();
+}
+
+function updateStats(records, stats) {
+    const risk = stats && stats.risk_stats ? stats.risk_stats : null;
+    const total = stats && typeof stats.total_scans === "number" ? stats.total_scans : records.length;
+
+    setStat("historyTotal", total);
+    setStat("historyHigh", risk ? risk.high : countRisk(records, "High"));
+    setStat("historyMedium", risk ? risk.medium : countRisk(records, "Medium"));
+    setStat("historyClear", risk ? risk.no_obvious_indicators : countRisk(records, "No obvious indicators"));
+}
+
+/* ---------- PAGINATION (Previous | 1 2 3 | Next) ---------- */
+function getPageItems(current, total) {
+    if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+
+    const items = [1];
+    const start = Math.max(2, current - 1);
+    const end = Math.min(total - 1, current + 1);
+
+    if (start > 2) items.push("…");
+    for (let i = start; i <= end; i++) items.push(i);
+    if (end < total - 1) items.push("…");
+    items.push(total);
+    return items;
+}
+
+function renderPagination(totalPages) {
+    const show = totalPages > 1;
+    paginationNav.classList.toggle("hidden", !show);
+    paginationNav.classList.toggle("flex", show);
+
+    if (!show) {
+        paginationNav.innerHTML = "";
+        return;
+    }
+
+    const pages = getPageItems(currentPage, totalPages).map(item => {
+        if (item === "…") return `<span class="${PAGE_DOTS}">…</span>`;
+        if (item === currentPage) {
+            return `<button type="button" class="${PAGE_ACTIVE}" aria-current="page" disabled>${item}</button>`;
+        }
+        return `<button type="button" class="${PAGE_BTN}" data-page="${item}" aria-label="Page ${item}">${item}</button>`;
+    }).join("");
+
+    paginationNav.innerHTML =
+        `<button type="button" class="${PAGE_BTN}" data-page="${currentPage - 1}" ${currentPage === 1 ? "disabled" : ""}>← Previous</button>` +
+        pages +
+        `<button type="button" class="${PAGE_BTN}" data-page="${currentPage + 1}" ${currentPage === totalPages ? "disabled" : ""}>Next →</button>`;
+}
+
+paginationNav.addEventListener("click", event => {
+    const btn = event.target.closest("[data-page]");
+    if (!btn || btn.disabled) return;
+
+    currentPage = Number(btn.dataset.page);
+    renderHistory();
+    document.querySelector(".history-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+function resetAndRender() {
+    currentPage = 1;
+    renderHistory();
+}
+
+/* ---------- PAGE SIZE (10 / 50 / 100) ---------- */
+function syncPageSizeButtons() {
+    pageSizeButtons.forEach(btn => {
+        btn.setAttribute("aria-pressed", String(Number(btn.dataset.pageSize) === pageSize));
+    });
+}
+
+pageSizeButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+        pageSize = Number(btn.dataset.pageSize);
+        savePageSize(pageSize);
+        syncPageSizeButtons();
+        resetAndRender();
+    });
+});
+
+/* ---------- FILTER EVENTS (registered once) ---------- */
+searchInput.addEventListener("input", resetAndRender);
+scannerFilter.addEventListener("change", resetAndRender);
+riskFilter.addEventListener("change", resetAndRender);
+
+clearFiltersBtn.addEventListener("click", () => {
+    searchInput.value = "";
+    scannerFilter.value = "all";
+    riskFilter.value = "all";
+    resetAndRender();
+});
+
+/* ---------- LOAD (history + exact stats) ---------- */
+async function historyFetchJSON(url) {
+    const response = await fetch(url);
+    const data = await response.json();
+    if (!response.ok || (data.status && data.status !== "success")) {
+        throw new Error(data.message || `Request failed (${response.status})`);
+    }
+    return data;
+}
+
+function setLive(ok, text) {
+    liveDot.className = "inline-block h-[7px] w-[7px] rounded-full " + (ok ? LIVE_OK : LIVE_BAD);
+    liveText.textContent = text;
+}
+
+async function loadHistory({ silent = false } = {}) {
+    if (isLoading) return;
+    isLoading = true;
+
+    if (!silent) {
+        refreshButton.disabled = true;
+        refreshButton.textContent = "↻ Loading...";
+        messageBox.textContent = "Loading scan history...";
+        messageBox.classList.remove("hidden");
+    }
+
+    try {
+        const [historyResult, statsResult] = await Promise.allSettled([
+            historyFetchJSON(`${historyAPI}?limit=${FETCH_LIMIT}`),
+            historyFetchJSON(statsAPI)
+        ]);
+
+        if (historyResult.status === "rejected") throw historyResult.reason;
+
+        const list = historyResult.value.scans || historyResult.value.history;
+        allHistoryRecords = Array.isArray(list) ? list : [];
+        serverStats = statsResult.status === "fulfilled" ? statsResult.value : null;
+
+        updateStats(allHistoryRecords, serverStats);
+        renderHistory();
+        messageBox.classList.add("hidden");
+        setLive(true, `Live · updated ${new Date().toLocaleTimeString()}`);
+
+    } catch (error) {
+        console.error("History error:", error);
+
+        if (silent && allHistoryRecords.length) {
+            setLive(false, "Connection lost · retrying");
+        } else {
+            allHistoryRecords = [];
+            serverStats = null;
+            tableBody.innerHTML = emptyRow("History could not be loaded.");
+            messageBox.textContent = error.message || "Unable to load history.";
+            messageBox.classList.remove("hidden");
+            setLive(false, "Offline · retrying");
+        }
+
+    } finally {
+        isLoading = false;
+        if (!silent) {
+            refreshButton.disabled = false;
+            refreshButton.textContent = "↻ Refresh";
+        }
+    }
+}
+
+/* ---------- LIVE REFRESH ---------- */
+refreshButton.addEventListener("click", () => loadHistory());
+
+setInterval(() => {
+    if (!document.hidden) loadHistory({ silent: true });
+}, REFRESH_INTERVAL);
+
+document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) loadHistory({ silent: true });
+});
+
+syncPageSizeButtons();
+loadHistory();
+</script>
+
+</body>
+</html>

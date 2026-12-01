@@ -1,0 +1,18 @@
+
+// #ifndef CONFIG_H
+// #define CONFIG_H
+
+// #define WIFI_SSID "Naveen Maharaj"
+// #define WIFI_PASSWORD "password0"
+
+// #define SERVER_URL "http://192.168.100.150:5000"
+
+// #endif
+
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define SERVER_URL "http://192.168.100.150:5000"  
+
+#endif
+
